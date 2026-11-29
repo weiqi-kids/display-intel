@@ -1,0 +1,189 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T16:44:08.801967Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-11-29-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "WUS Printed Circuit eyes 50% AI revenue share by 2027",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261127PD219/wus-2027-revenue-hpc-2026.html"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-11-29-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "WinWay says 2027 capacity doubling still won't meet AI demand",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261127PD222/demand-capacity-2027-supplier-2026.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-11-29-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "KDIA Demonstrates 303-Inch MicroLED Media Wall - THE ELEC, Korea Electronics Industry Media",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "oled_penetration",
+        "mini_led"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Nand5el9IbENNaGE5Um5pclNNenRSZnZxT0hWdW1KRVlUajRQR2dWam52M3hkZXJtUE9PUkhETmtPRGdocTIxdEtWdC1rTDVBNFVVTlVaMWNQdE5CNTJXbDhBdWJESHM?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "jdi-2026-11-29-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Japan Display Inc. Stock Price Today | 6740/JPY Live Chart & News - Traders Union",
+      "companies": [
+        "jdi"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TVURfeGQtcWtKVGRhSUoyWDRQX0pRb1NiVGR5UG96c2xMMTZCTU5uaXI5d2lSZGpYa28tMl9UTnJUU2hJMXFzZ0JXSE44R1ZOTWhIM04tU3QtcERQdXRaaQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "oled_penetration": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "mini_led": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "jdi",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "oled_penetration",
+        "count": 1
+      },
+      {
+        "id": "mini_led",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 368,
+    "dup_title": 130,
+    "too_old": 182,
+    "gate1_blocked": 36,
+    "gate2_blocked": 13,
+    "passed": 7,
+    "pass_rate": "2.9%",
+    "gate2_block_rate": "5.5%",
+    "gate2_samples": [
+      "Why Jim Cramer Favors Corning Over Amphenol for Fiber - Yahoo Finance",
+      "Stadium antenna flop costs Corning its insurance coverage bid - Insurance Business",
+      "Corning carried higher by AI rally, advances 15% (GLW:NYSE) - Seeking Alpha",
+      "Corning stock: Mizuho cuts target, keeps Outperform - ad-hoc-news.de",
+      "Canon to debut Ultimion Photon-Counting CT at RSNA 2026, advancing clinical evidence - Canon Global"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為JDI相關動態：「WUS Printed Circuit eyes 50% AI revenue share by 2027」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "WUS Printed Circuit eyes 50% AI revenue share by 2027（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "WinWay says 2027 capacity doubling still won't meet AI demand（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "OLED 滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
