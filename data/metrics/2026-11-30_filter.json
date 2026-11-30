@@ -1,0 +1,16 @@
+{
+  "total_raw": 369,
+  "dup_title": 130,
+  "no_date": 0,
+  "too_old": 167,
+  "gate1_fail": 34,
+  "gate2_fail": 20,
+  "passed": 18,
+  "gate2_samples": [
+    "Why Jim Cramer Favors Corning Over Amphenol for Fiber - Yahoo Finance",
+    "Stadium antenna flop costs Corning its insurance coverage bid - Insurance Business",
+    "Form 424B5 Corning For: 29 November By Investing.com - Investing.com Nigeria",
+    "Corning carried higher by AI rally, advances 15% (GLW:NYSE) - Seeking Alpha",
+    "Corning Incorporated (GLW) Options Chain - Yahoo Finance - Yahoo! Finance Canada"
+  ]
+}

@@ -1,5 +1,209 @@
 [
   {
+    "id": "corning-2026-11-30-001",
+    "date": "2026-11-30",
+    "companies": [
+      "corning"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Corning shares rise as investors lean into AI-networking and fiber demand outlook - Quiver Quantitative",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNYUtzZzRmemsyYnZHTkJrU0dLdlZCU2s2ZWpyajktRGpGV3J1MDMtTjdxVm5XbFhnUExJSnpjeGJXd0FzS1ZDbC00b2tPbWtxcGtkc1JoSDNaeGtlVFFMbUdtRzJSTEVtWXJpdjd6ZV",
+    "sources": [
+      {
+        "name": "corning",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYUtzZzRmemsyYnZHTkJrU0dLdlZCU2s2ZWpyajktRGpGV3J1MDMtTjdxVm5XbFhnUExJSnpjeGJXd0FzS1ZDbC00b2tPbWtxcGtkc1JoSDNaeGtlVFFMbUdtRzJSTEVtWXJpdjd6ZVF5YzNRZ3lMM1RRSUdhZG5WZGh5OWctanRkTldwV3ZucHBTUDk0dld0OUFGR3NrUmZYLXR1dHRCT2xsLWRDR2FVMXcxRDc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-002",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "positive",
+    "title": "New on OLED-Info Pro: an OLED equipment market report, with fab-by-fab supplier data and a build-your-own spending forecast",
+    "summary": "<p>Building an OLED fab means buying hundreds of tools from dozens of suppliers, and the choice of supplier for each process step is rarely announced. It has to be pieced together from tender records,",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/new-oled-info-pro-oled-equipment-report-fab-fab-supplier-data-and-build-your",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-11-30-003",
+    "date": "2026-11-30",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung reportedly plans Galaxy AI subscription as paid mobile AI nears",
+    "summary": "Samsung Electronics is reportedly considering launching a paid \"Galaxy AI Premium\" subscription for mobile devices such as smartphones, with the service priced initially at US$5 per month and US$48 fo",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261130PD231/samsung-galaxy-smartphone-mobile-ai-applications.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-004",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "positive",
+    "title": "Compal partners with SemiAnalysis to expand B300 air-cooled deployment opportunities",
+    "summary": "Compal has announced a partnership with SemiAnalysis to expand deployment opportunities for Nvidia HGX B300-based air-cooled AI servers through its 10U SGX30-2 system, combining Compal's server engine",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261130PD233/compal-ai-server-cooling-nvidia-partnership-performance.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-11-30-005",
+    "date": "2026-11-30",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung reportedly starts building second Texas chip fab",
+    "summary": "Samsung Electronics has reportedly begun building its second semiconductor fabrication plant in Taylor, Texas, targeting volume production in 2030 as demand for advanced-node chips outpaces capacity e",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261130VL213/samsung-texas-fab-investment-production.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-11-30-006",
+    "date": "2026-11-30",
+    "companies": [
+      "samsung_elec",
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration",
+      "mini_led"
+    ],
+    "impact": "positive",
+    "title": "Samsung and LG raise TV factory utilization as premium demand offsets weak market",
+    "summary": "Samsung Electronics and LG Electronics increased utilization at their TV and monitor factories during the first three quarters of 2026, despite sluggish global demand, as both companies expanded premi",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261130PD207/samsung-lg-tv-demand.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "boe-2026-11-30-007",
+    "date": "2026-11-30",
+    "companies": [
+      "boe"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "BOE takeover speculation intensifies as panel maker Visionox plans to issue new shares",
+    "summary": "BOE Technology Group reportedly discussed acquiring Visionox with senior officials from the Hefei municipal government. At the same time, Visionox announced plans to issue new shares to selected inves",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261130PD202/boe-visionox-takeover-government-kunshan.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-11-30-008",
+    "date": "2026-11-30",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung eyes 2027 factory trials for its first humanoid robot",
+    "summary": "Samsung Electronics is reportedly planning to unveil its first internally developed humanoid robot at CES 2027 in January and begin factory trials in the second half of 2027.",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261130VL211/samsung-humanoid-robot-production-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "canon-2026-11-30-009",
+    "date": "2026-11-30",
+    "companies": [
+      "canon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Canon to re-enter ArF lithography market as semiconductor equipment demand rises",
+    "summary": "Canon will reenter the argon fluoride (ArF) semiconductor lithography market in early December, when it begins accepting orders for the new FPA-6300AS6 system. The Japanese optical equipment maker ann",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261130PD205/canon-arf-equipment-semiconductors-demand.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-11-30-010",
+    "date": "2026-11-30",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung says AI SSD demand exceeds expectations",
+    "summary": "Samsung Electronics said demand for enterprise solid-state drives (SSDs) used in artificial intelligence (AI) data centers has far exceeded its expectations, accelerating the adoption of faster storag",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261130VL205/samsung-ssd-pcie-demand-data.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-011",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "Redefining home entertainment with SQD-Mini LED technology - Khaleej Times",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGNRdGRfYkNWSDQ5Z2hyZXBYT3VYMmR2OGZkNVZIRktsR0FzbTNNY2JlQmh2VVFqNzhoOWlaUmFFajVqc1JwZkhwVlIyVGpJMmVyMTduQ2VUQzlCOXVxc3NKWGJ5d3NhRE5feUN0eH",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGNRdGRfYkNWSDQ5Z2hyZXBYT3VYMmR2OGZkNVZIRktsR0FzbTNNY2JlQmh2VVFqNzhoOWlaUmFFajVqc1JwZkhwVlIyVGpJMmVyMTduQ2VUQzlCOXVxc3NKWGJ5d3NhRE5feUN0eHJXT0lEU3FhaHFwMU4wbEdzZ2t5RWtLMTM2YU91NVBFSkhwckZ4YzNZdlROZ0hHS0lJcWxxeG1XeGhtbWpqQjU0MmR2SmTSAbwBQVVfeXFMT1NkQnRwZFc2QjU4Z2xncnRURDFsQllDaWxoLWdJbUJiN0gtTENuX2pMQWxvZFZNU2RBckdGV25hR3JUNm4xZlY4ZnYtaTlPYV95Nkw5Qng2WkJfbHNpUzZDa3MyMUltd1QzUnFmNkJxMnFsNi1HWERKQjMwNUtNb2NsY2pxM045U2tmQ1lVSkhyQWxxR1lrdG9Ocm9aNUwzLWZhRE01bHAxNldpSUo5RXY4dHc3NVhybzBhY0U?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-11-29-001",
     "date": "2026-11-29",
     "companies": [],
@@ -68,6 +272,67 @@
       {
         "name": "digitimes_display",
         "url": "https://www.digitimes.com/news/a20261127PD222/demand-capacity-2027-supplier-2026.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-11-29-005",
+    "date": "2026-11-29",
+    "companies": [
+      "samsung_elec",
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "positive",
+    "title": "Samsung Display expands as LG Display retreats, reflecting diverging OLED investment strategies - digitimes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQb1hGRm1UNWI5cV9aUVQ3eG9GVlFfZHpCaThqdml4anYxWDc5ZnNsUDJLMFZwcVJEb3lKZ20tOVNpdUIxLWFCR2xFWkJkYWdZMXVZRnQzYmhDMkh3eDRDMFZnRUItdXlmU3dRNHpBcE",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb1hGRm1UNWI5cV9aUVQ3eG9GVlFfZHpCaThqdml4anYxWDc5ZnNsUDJLMFZwcVJEb3lKZ20tOVNpdUIxLWFCR2xFWkJkYWdZMXVZRnQzYmhDMkh3eDRDMFZnRUItdXlmU3dRNHpBcEhTQXhSVDZLdHNTeVQtMTFnVXltY20wSnM1Z1dyZEptZV8temxKU0ZPZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "csot-2026-11-29-006",
+    "date": "2026-11-29",
+    "companies": [
+      "csot",
+      "tcl"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "TCL CSOT's Ming-Jong Jou shares why OLED isn't killing LCD anytime soon and what's next for displays - Notebookcheck",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmVFZnh6MzZ6QkgtZ3FWVXRYTjBYcWhwZ1FjQjZNZm5WNmlTQTM5Zk9KT0h5TUppMHJOaWJzSkJPQ2pUd3ZqenFCbXV6SEhZUW9jZmRnQldNV29QbXdIaHA4MktGUDM1LXdWVkhtSk",
+    "sources": [
+      {
+        "name": "csot",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmVFZnh6MzZ6QkgtZ3FWVXRYTjBYcWhwZ1FjQjZNZm5WNmlTQTM5Zk9KT0h5TUppMHJOaWJzSkJPQ2pUd3ZqenFCbXV6SEhZUW9jZmRnQldNV29QbXdIaHA4MktGUDM1LXdWVkhtSko4aXRHLUZ6Q0lKWnVQcEE1aktDRVlsdDRXd21NN2g0OTIzNEFzQUlocHFsbmtoOUhIZFE1d1dzc2FRQzJHMllJT2N1V3VibV9vZmZaamtvT1hFQkVLLUFCRTdzdmIwTjlUZmRuR00wUWxBTlpfcUE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-29-007",
+    "date": "2026-11-29",
+    "companies": [],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "Why RGB-Mini LED was always a compromise, and how SQD-Mini LED TV solves the problems it could never fix itself - TechCabal",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVzJ2Y2pvVzVGR3ZTR01odUs5ZGtTcWFNMTlENGtYTHoxZG1SNlV1ZmpHeXFpVG1ZeDU4ODUyYzBEZk5rSHRmaDZfaEZScVY5ZjBzdUFXa1Z5YkhuT1VpVGlCV2lpZi1uTnBqWi1pbH",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVzJ2Y2pvVzVGR3ZTR01odUs5ZGtTcWFNMTlENGtYTHoxZG1SNlV1ZmpHeXFpVG1ZeDU4ODUyYzBEZk5rSHRmaDZfaEZScVY5ZjBzdUFXa1Z5YkhuT1VpVGlCV2lpZi1uTnBqWi1pbHNPNllQTkY5dk5abFhFeC01d2pmQWRURzh4UFdFRm5meE40U3BtZ3VBZmpSMk5LcWdvSmVENThMc1lfNEJ6RjFCcW9LdFU5a3otNzltcnNMM1JDUWFoNGxUY3FaMHdJWklkY295SFRqNmJwdnZp?oc=5",
         "type": "rss"
       }
     ]
@@ -207,6 +472,42 @@
     ]
   },
   {
+    "id": "corning-2026-11-28-008",
+    "date": "2026-11-28",
+    "companies": [
+      "corning"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Corning Incorporated (GLW) options chain - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPeENKSXU3MzlfZ2Ric3RObWNFUmtPZmFDUHMxZFBqR042T1JVTzlPbElSMnA4TFNTTTdaaVFxM21kdWwwS2s4QzI0MWZTcVRYeldEOEtYT3VfMGZJR3lyd3lNWkU5MVpQSXNrZTE1OG",
+    "sources": [
+      {
+        "name": "corning",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeENKSXU3MzlfZ2Ric3RObWNFUmtPZmFDUHMxZFBqR042T1JVTzlPbElSMnA4TFNTTTdaaVFxM21kdWwwS2s4QzI0MWZTcVRYeldEOEtYT3VfMGZJR3lyd3lNWkU5MVpQSXNrZTE1OGpubVRrdXRic3pTTHp6aHhfZTFEVFk5c0YwZl9ISGFXYjA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "himax-2026-11-28-009",
+    "date": "2026-11-28",
+    "companies": [
+      "himax"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Himax Stock In Focus After Summit Raises Questions About AI Growth Plans - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRmVSWkowMk5TQktqczllaTQtNjBlaFJKNnJObmJHWG1PTzB3elVZM3JKYmlSMmpyaWFUTFd6UExGb1E4cXd6YVdhcFNDM2Q1dGJzY2poU2dQZktSUjdNZFZxek1DUUdYSGdqZjVFX3",
+    "sources": [
+      {
+        "name": "himax",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRmVSWkowMk5TQktqczllaTQtNjBlaFJKNnJObmJHWG1PTzB3elVZM3JKYmlSMmpyaWFUTFd6UExGb1E4cXd6YVdhcFNDM2Q1dGJzY2poU2dQZktSUjdNZFZxek1DUUdYSGdqZjVFX3RmSVJiN0FUNl83Vkd1NV9aNVd1X0dPVzJLVmQwbUM2N1pOX2R0eTlVeWY2Ri1HOVZtRzhBQlQzMmJVb205SFMwdVBsQkkxR0pGUWlmc1pfZnFmSFhOcWk5OFFFUTA4MFo0ZUgwdmZ5RWxHOHpUWWc00gHfAUFVX3lxTE9GZVJaSjAyTlNCS2pzOWVpNC02MGVoUko2ck5uYkdYbU9PMHd6VVkzckpiaVIyanJpYVRMV3pQTEZvUThxd3phV2FwU0MzZDV0YnNjamhTZ1BmS1JSN01kVnF6TUNRR1hIZ2pmNUVfdGZJUmI3QVQ2XzdWR3U1X1o1V3VfR09XMktWZDBtQzY3Wk5fZHR5OVV5ZjZGLUc5Vm1HOEFCVDMyYlVvbTlIUzB1UGxCSTFHSkZRaWZzWl9mcWZIWE5xaTk4UUVRMDgwWjRlSDB2ZnlFbEc4elRZZzQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "corning-2026-11-27-001",
     "date": "2026-11-27",
     "companies": [
@@ -315,6 +616,24 @@
       {
         "name": "digitimes_display",
         "url": "https://www.digitimes.com/news/a20261127PD220/smartphone-demand-recovery-2027-2028.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "corning-2026-11-27-007",
+    "date": "2026-11-27",
+    "companies": [
+      "corning"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Corning Incorporated (GLW80.BK) analyst ratings, estimates and forecasts - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UZGxWeUFwZkJEblF1TFA3RFFUS3kxWm10MlJzMDljdlNaUzFBVXlFRm5FNmhPUlNCZEk1QlNkWUw0MnFKZVI1THBidTRSWEVhd2NLRkVPR2VTMUR1bjZzamxYUQ?oc=5\" target=\"_",
+    "sources": [
+      {
+        "name": "corning",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UZGxWeUFwZkJEblF1TFA3RFFUS3kxWm10MlJzMDljdlNaUzFBVXlFRm5FNmhPUlNCZEk1QlNkWUw0MnFKZVI1THBidTRSWEVhd2NLRkVPR2VTMUR1bjZzamxYUQ?oc=5",
         "type": "rss"
       }
     ]
@@ -654,6 +973,24 @@
       {
         "name": "oled_info",
         "url": "https://www.oled-info.com/why-boe-interested-visionox",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "corning-2026-11-26-019",
+    "date": "2026-11-26",
+    "companies": [
+      "corning"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Corning Incorporated (GLW80.BK) stock major holders - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE85MFJLNE1CMzVwSHp3YXdwRHNvRXdnNGVrSXBPMzVzUV9WM1FGV3huTkVnLW5KVTNOTlBYNkVxdW5pS00yVS1iODJVYUJ4cFNXb0F6eWJQSEwwMUJnWExoZ2V3?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "corning",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85MFJLNE1CMzVwSHp3YXdwRHNvRXdnNGVrSXBPMzVzUV9WM1FGV3huTkVnLW5KVTNOTlBYNkVxdW5pS00yVS1iODJVYUJ4cFNXb0F6eWJQSEwwMUJnWExoZ2V3?oc=5",
         "type": "rss"
       }
     ]

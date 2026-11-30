@@ -1,0 +1,232 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T20:48:43.718924Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "corning-2026-11-30-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Corning shares rise as investors lean into AI-networking and fiber demand outlook - Quiver Quantitative",
+      "companies": [
+        "corning"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYUtzZzRmemsyYnZHTkJrU0dLdlZCU2s2ZWpyajktRGpGV3J1MDMtTjdxVm5XbFhnUExJSnpjeGJXd0FzS1ZDbC00b2tPbWtxcGtkc1JoSDNaeGtlVFFMbUdtRzJSTEVtWXJpdjd6ZVF5YzNRZ3lMM1RRSUdhZG5WZGh5OWctanRkTldwV3ZucHBTUDk0dld0OUFGR3NrUmZYLXR1dHRCT2xsLWRDR2FVMXcxRDc?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "samsung_elec-2026-11-30-006",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Samsung and LG raise TV factory utilization as premium demand offsets weak market",
+      "companies": [
+        "samsung_elec",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "oled_penetration",
+        "mini_led"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.25
+      },
+      "source_url": "https://www.digitimes.com/news/a20261130PD207/samsung-lg-tv-demand.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-11-30-002",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "New on OLED-Info Pro: an OLED equipment market report, with fab-by-fab supplier data and a build-your-own spending forecast",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.oled-info.com/new-oled-info-pro-oled-equipment-report-fab-fab-supplier-data-and-build-your"
+    },
+    {
+      "rank": 4,
+      "event_id": "samsung_elec-2026-11-30-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Samsung reportedly plans Galaxy AI subscription as paid mobile AI nears",
+      "companies": [
+        "samsung_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261130PD231/samsung-galaxy-smartphone-mobile-ai-applications.html"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-11-30-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Compal partners with SemiAnalysis to expand B300 air-cooled deployment opportunities",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261130PD233/compal-ai-server-cooling-nvidia-partnership-performance.html"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "oled_penetration": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.58,
+      "sentiment_7d_avg": null
+    },
+    "mini_led": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.12,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 11,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 8,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "samsung_elec",
+        "count": 5
+      },
+      {
+        "id": "corning",
+        "count": 1
+      },
+      {
+        "id": "lg_elec",
+        "count": 1
+      },
+      {
+        "id": "boe",
+        "count": 1
+      },
+      {
+        "id": "canon",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "oled_penetration",
+        "count": 3
+      },
+      {
+        "id": "mini_led",
+        "count": 2
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 369,
+    "dup_title": 130,
+    "too_old": 167,
+    "gate1_blocked": 34,
+    "gate2_blocked": 20,
+    "passed": 18,
+    "pass_rate": "7.5%",
+    "gate2_block_rate": "8.4%",
+    "gate2_samples": [
+      "Why Jim Cramer Favors Corning Over Amphenol for Fiber - Yahoo Finance",
+      "Stadium antenna flop costs Corning its insurance coverage bid - Insurance Business",
+      "Form 424B5 Corning For: 29 November By Investing.com - Investing.com Nigeria",
+      "Corning carried higher by AI rally, advances 15% (GLW:NYSE) - Seeking Alpha",
+      "Corning Incorporated (GLW) Options Chain - Yahoo Finance - Yahoo! Finance Canada"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 11 則事件，焦點為三星電子、康寧、LG電子相關動態：「Corning shares rise as investors lean into AI-networking ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Corning shares rise as investors lean into AI-networking and fiber demand out...（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "Samsung and LG raise TV factory utilization as premium demand offsets weak ma...（OLED 滲透率、Mini LED）",
+        "level": "yellow"
+      },
+      {
+        "text": "OLED 滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
