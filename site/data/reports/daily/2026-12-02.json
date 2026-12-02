@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:23:18.948991Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-02-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Bellwether Electronic builds NPI line for next-generation EBO optics",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261202PD214/bellwether-optics-supplier-injection-molding-demand.html"
+    },
+    {
+      "rank": 2,
+      "event_id": "lg_elec-2026-12-02-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "From Emitters to Inkjet Printing: OLED-Info Pro's latest premium articles",
+      "companies": [
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.oled-info.com/emitters-inkjet-printing-oled-info-pros-latest-premium-articles-2026-11"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-02-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "US praises Singapore for blocking chip rerouting, seeks trusted AI data centers",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "mini_led"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261202PD202/singapore-data-center-chips-shipments-usa.html"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-02-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Malaysia accepts US chip rules for American firms but rejects curbs on Chinese investors",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "automotive_display"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261202VL207/chips-nvidia-ai-chip.html"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "oled_penetration": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "mini_led": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "automotive_display": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "lg_elec",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "oled_penetration",
+        "count": 1
+      },
+      {
+        "id": "mini_led",
+        "count": 1
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      },
+      {
+        "id": "automotive_display",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 368,
+    "dup_title": 112,
+    "too_old": 178,
+    "gate1_blocked": 39,
+    "gate2_blocked": 18,
+    "passed": 21,
+    "pass_rate": "8.2%",
+    "gate2_block_rate": "7.0%",
+    "gate2_samples": [
+      "Can Corning's Healthcare Innovations Create New Growth Opportunities? - Yahoo Finance",
+      "Why Jim Cramer Favors Corning Over Amphenol for Fiber - Yahoo Finance",
+      "Canon Gives High School Students an Inside Look at Broadcast Media - The Cannata Report -",
+      "Canon Inc. (CNN.F) Seasonal returns chart - Yahoo Finance UK",
+      "Canon Inc. (CNN.F) valuation measures and financial statistics - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為LG電子相關動態：「Bellwether Electronic builds NPI line for next-generation...」。主要關注主題為OLED 滲透率、Mini LED、法說會，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Bellwether Electronic builds NPI line for next-generation EBO optics（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "From Emitters to Inkjet Printing: OLED-Info Pro's latest premium articles（OLED 滲透率）",
+        "level": "green"
+      },
+      {
+        "text": "OLED 滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

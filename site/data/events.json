@@ -1,5 +1,255 @@
 [
   {
+    "id": "lg_elec-2026-12-02-001",
+    "date": "2026-12-02",
+    "companies": [
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "From Emitters to Inkjet Printing: OLED-Info Pro's latest premium articles",
+    "summary": "<p><a href=\"https://www.oled-info.com/oled-info-pro\">OLED-Info Pro</a> continues to publish in-depth research and analysis on OLED technologies, markets and the companies that shape the industry. Sinc",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/emitters-inkjet-printing-oled-info-pros-latest-premium-articles-2026-11",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-002",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "US praises Singapore for blocking chip rerouting, seeks trusted AI data centers",
+    "summary": "US State Department Deputy Secretary for Economic Affairs Jacob Helberg said the US hopes Singapore will set a benchmark for trusted AI data centers, adding that Singapore's cooperation has impressed ",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261202PD202/singapore-data-center-chips-shipments-usa.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-003",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Bellwether Electronic builds NPI line for next-generation EBO optics",
+    "summary": "Bellwether Electronic, a supplier of connectors, cable harnesses, circuit board assemblies, metal injection molding (MIM) parts, and busbars, has seen profits rise in recent years in conjunction with ",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261202PD214/bellwether-optics-supplier-injection-molding-demand.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-004",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "automotive_display"
+    ],
+    "impact": "neutral",
+    "title": "Malaysia accepts US chip rules for American firms but rejects curbs on Chinese investors",
+    "summary": "Malaysia is drawing a line through Washington's tightened AI chip controls: it will police how US companies ship their chips, but will not let them decide which other countries' companies may invest a",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261202VL207/chips-nvidia-ai-chip.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "corning-2026-12-01-001",
+    "date": "2026-12-01",
+    "companies": [
+      "corning"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Anton A. Spycher Obituary (2026) - Corning, NY - Acly-Stover Funeral Home - Corning - Legacy obituary",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOMjJlQktIVkcydkVnWDBnM0toMVlhMEJHZVJjbEVVZjdfZFM3NUUzRTdWb29CQ1QwREZoRS1VSUZuUzhrM3cyeU1ZRDBTRmtLakxKRHFIRVA0Rkh3eG5PTGZadjVZcV9JS3VBeTUzOD",
+    "sources": [
+      {
+        "name": "corning",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMjJlQktIVkcydkVnWDBnM0toMVlhMEJHZVJjbEVVZjdfZFM3NUUzRTdWb29CQ1QwREZoRS1VSUZuUzhrM3cyeU1ZRDBTRmtLakxKRHFIRVA0Rkh3eG5PTGZadjVZcV9JS3VBeTUzODJRdmZzSExGS2I1cWJfczY4WFln?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-01-002",
+    "date": "2026-12-01",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "LG Display Co., Ltd. (LPL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE53a1ZZbmNiU0E5cnRybGUyZ2k1aFZ0OUZLZjFvNXNTQU1PZEktVHNtRHJvX3dwOVdaVWU2cTBTZEtVaVJzbHQ1WlVjRW5tNlpi?oc=5\" target=\"_blank\">LG Display Co., Ltd",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53a1ZZbmNiU0E5cnRybGUyZ2k1aFZ0OUZLZjFvNXNTQU1PZEktVHNtRHJvX3dwOVdaVWU2cTBTZEtVaVJzbHQ1WlVjRW5tNlpi?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-01-003",
+    "date": "2026-12-01",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Zacks Industry Outlook Highlights Logitech, LG Display, Turtle Beach and TransAct Technologies - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdVotX00xYVJnQlp0ODdvbUd3QUdZbllGRjdnelpHY1RUVlhPTEVfd29uV0FWSnRSWl81VTNidEh4eDc5NU9td1NIOS1xTmtFdm9RcmVrci1OcmR2U183bDNHcVNtZXpDQ1hIb3YtNX",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdVotX00xYVJnQlp0ODdvbUd3QUdZbllGRjdnelpHY1RUVlhPTEVfd29uV0FWSnRSWl81VTNidEh4eDc5NU9td1NIOS1xTmtFdm9RcmVrci1OcmR2U183bDNHcVNtZXpDQ1hIb3YtNXNfdEFmVHI4aTFFQkhLam9oWEx4NW1Pc1JMd2g2bTB2RkRWaGJvQjdlMjFMX0FfRmdlVmFMN3FyckdIZjN3ZmxxNzlMRFAtVGVUMVl1ZjlJUHNxUmFCYXhqNEQ5aktzNVlMSGZLMXdIbWpzZ1pBYWh6UVRB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-01-004",
+    "date": "2026-12-01",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display Scraps $2.25 Billion Gen 10.5 OLED Line - ChannelNews.com.au",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb3hWVk8yZC1TN29DUTJfUVQ2OWV1elg2ZW5kX29QZHJrR1A0aG5iSXBURkpuSmh1dXBnUFRFNG02QjRMZGctVU5UOFlyNm9mNHN6QnhuWnQ5NkpzZ0ZNa1J2QmhLSXJGdmU0NUJRSX",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb3hWVk8yZC1TN29DUTJfUVQ2OWV1elg2ZW5kX29QZHJrR1A0aG5iSXBURkpuSmh1dXBnUFRFNG02QjRMZGctVU5UOFlyNm9mNHN6QnhuWnQ5NkpzZ0ZNa1J2QmhLSXJGdmU0NUJRSXJtQVhOcXNnaXV1em1nME1UT25DakFXMmc5?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-01-005",
+    "date": "2026-12-01",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "SK Securities Cuts LG Display Profit Forecast, Sees Defensive IT Appeal - 파이낸셜뉴스",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OWFo1VWFkVWRCRVZHaVBETDFiUzY3T0ZKRU9SMTUwRzRHS1M2WU5zLWl0NlViajJHN0FOWnFNd2VhRnRMbFl3dFJDalp1TlplajNvSE5wMWM?oc=5\" target=\"_blank\">SK Secur",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OWFo1VWFkVWRCRVZHaVBETDFiUzY3T0ZKRU9SMTUwRzRHS1M2WU5zLWl0NlViajJHN0FOWnFNd2VhRnRMbFl3dFJDalp1TlplajNvSE5wMWM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-01-006",
+    "date": "2026-12-01",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Samsung Display to supply QD-OLED panels to EIZO for its first OLED ColorEdge professional monitor - OLED-Info",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQR3oxZ0prWG5kNjRZNklLN1RBSVBGMm9JaFMyYms5MTZhcWxjLTByMzVvTlRsVHYtdjIwak9GUF9hTV9qcDBnUWMydkxqNUd1b3JIU01YZEw3OGVsaE45c3pGOVdxSnlWcDItLXNhMG",
+    "sources": [
+      {
+        "name": "jdi",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR3oxZ0prWG5kNjRZNklLN1RBSVBGMm9JaFMyYms5MTZhcWxjLTByMzVvTlRsVHYtdjIwak9GUF9hTV9qcDBnUWMydkxqNUd1b3JIU01YZEw3OGVsaE45c3pGOVdxSnlWcDItLXNhMGF5RTk0NXMwcXhUTmRhR2JWNFdsSkdOVkdRbm4tazJSMmRuSG8wcGo5Rw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-01-007",
+    "date": "2026-12-01",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "FläktGroup Wins Trailblazer Award at 2026 Microsoft Supplier Prestige Awards",
+    "summary": "Samsung Electronics today announced that FläktGroup, a Samsung company, received the Trailblazer Award at the 2026 Microsoft Supplier Prestige Awards. It is an awards program led and managed by Micros",
+    "sources": [
+      {
+        "name": "samsung_elec",
+        "url": "https://news.samsung.com/global/flaktgroup-wins-trailblazer-award-at-2026-microsoft-supplier-prestige-awards",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-008",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "The new Audi Q7 adopts third-generation digital OLED rear lights powered by OLEDWorks",
+    "summary": "<p><a href=\"https://www.oled-info.com/oledworks\">OLEDWorks</a> announced that its Atala digital OLED technology powers the digital OLED rear lights in Audi's latest 2026 Q7 SUV. This is the second Q7 ",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/new-audi-q7-adopts-third-generation-digital-oled-rear-lights-powered-oledworks",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-01-009",
+    "date": "2026-12-01",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Samsung Display to supply QD-OLED panels to EIZO for its first OLED ColorEdge professional monitor",
+    "summary": "<p><a href=\"https://www.oled-info.com/samsung-oled\">Samsung Display</a> announced that it will supply 31.5\" 4K <a href=\"https://www.oled-info.com/qd-oled\">QD-OLED</a> panels to Japan's EIZO, for the C",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/samsung-display-supply-qd-oled-panels-eizo-its-first-oled-coloredge",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "corning-2026-11-30-001",
     "date": "2026-11-30",
     "companies": [
@@ -204,6 +454,66 @@
     ]
   },
   {
+    "id": "corning-2026-11-30-012",
+    "date": "2026-11-30",
+    "companies": [
+      "corning"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Corning stock rallies amid strong buyer interest and bullish technical signals - Traders Union",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOckRYaFJUeUpZX2IzdzgyQnlXZHhpUHljU3ZzV0UxNzgtVHIyY2NGTl8wYXdNaXQwUmpYTVFfUmlMSXBBVmkwUjJEZnU1NEE1VHB2QlNPa3J0Wi11Y1NjWWdodnoxQWhoR1FmWnhoRn",
+    "sources": [
+      {
+        "name": "corning",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOckRYaFJUeUpZX2IzdzgyQnlXZHhpUHljU3ZzV0UxNzgtVHIyY2NGTl8wYXdNaXQwUmpYTVFfUmlMSXBBVmkwUjJEZnU1NEE1VHB2QlNPa3J0Wi11Y1NjWWdodnoxQWhoR1FmWnhoRnBNTTI2M19TR1JUd3liSGRkamJwRmRBdTN5VFo4MUVMQWN5QUU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-11-30-013",
+    "date": "2026-11-30",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration",
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "LG Display Cancels $2.25 Billion OLED Factory Investment as Mini LED TV Competition Intensifies - eCoustics",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE0wTTdpU3RyRV9kZnFWMXYxR1dVWkRzQkNKR0RKN0dGTGwzb3hhTzJYdWdVUVYxSlpyTkREZjZPeUtaMlhsX0tITmJvY0txRERZZ0czYV9WUWtrNmF6YUdkUXVLQVdDT0FULXRyS2JKVW",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wTTdpU3RyRV9kZnFWMXYxR1dVWkRzQkNKR0RKN0dGTGwzb3hhTzJYdWdVUVYxSlpyTkREZjZPeUtaMlhsX0tITmJvY0txRERZZ0czYV9WUWtrNmF6YUdkUXVLQVdDT0FULXRyS2JKVWFsXzgzeXNCRWc3bjhmSnM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tcl-2026-11-30-014",
+    "date": "2026-11-30",
+    "companies": [
+      "tcl"
+    ],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "TCL’s 65-inch QM7L Mini LED TV scores a $700 discount on Amazon - PC Guide",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOWFZLazI0a2ZoVjE1ZzliR0VTa2pEMVN5Rk1IZnRXZVdPLXppY3k0UDNjRVBRalItOS1hMEZ5NnpPM3g2UnBGdVNBSnQybWhPY0hMelFGMXVaallJTVNvbTdBRllldGVYLUR2b0Q2Sm",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWFZLazI0a2ZoVjE1ZzliR0VTa2pEMVN5Rk1IZnRXZVdPLXppY3k0UDNjRVBRalItOS1hMEZ5NnpPM3g2UnBGdVNBSnQybWhPY0hMelFGMXVaallJTVNvbTdBRllldGVYLUR2b0Q2Sm5kNlhPQWJwX1loYk9qTTNuSGFsbUVoSzcwQUZfSXJnWjFJS3AxQUhv?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-11-29-001",
     "date": "2026-11-29",
     "companies": [],
@@ -333,6 +643,27 @@
       {
         "name": "google_news_mini_led",
         "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVzJ2Y2pvVzVGR3ZTR01odUs5ZGtTcWFNMTlENGtYTHoxZG1SNlV1ZmpHeXFpVG1ZeDU4ODUyYzBEZk5rSHRmaDZfaEZScVY5ZjBzdUFXa1Z5YkhuT1VpVGlCV2lpZi1uTnBqWi1pbHNPNllQTkY5dk5abFhFeC01d2pmQWRURzh4UFdFRm5meE40U3BtZ3VBZmpSMk5LcWdvSmVENThMc1lfNEJ6RjFCcW9LdFU5a3otNzltcnNMM1JDUWFoNGxUY3FaMHdJWklkY295SFRqNmJwdnZp?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tcl-2026-11-29-008",
+    "date": "2026-11-29",
+    "companies": [
+      "tcl",
+      "csot"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LCD to remain alongside OLED as TCL CSOT scales up new line - Mezha.net",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE5tQ2pFamFRLXBZelh1cGcydlZnSkJ1OWtocF9DVmhnajdyRlJkSXBFeEdkWjNpd1V4U2JqVEhHczRickNIWU5iamU3b29KVE5aQW5MVlJDWlpyUkVKOGZrTzlQdjRyOS11N0lBalJ5Mz",
+    "sources": [
+      {
+        "name": "csot",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tQ2pFamFRLXBZelh1cGcydlZnSkJ1OWtocF9DVmhnajdyRlJkSXBFeEdkWjNpd1V4U2JqVEhHczRickNIWU5iamU3b29KVE5aQW5MVlJDWlpyUkVKOGZrTzlQdjRyOS11N0lBalJ5MzM1VmFITGczZXFEMFg?oc=5",
         "type": "rss"
       }
     ]
@@ -508,6 +839,60 @@
     ]
   },
   {
+    "id": "canon-2026-11-28-010",
+    "date": "2026-11-28",
+    "companies": [
+      "canon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Canon Inc. (CNN.F) analyst ratings, estimates and forecasts - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMN3RlaFVKYUlINmQyVHdJM1E2VXhKbU5zOFRrckVXUW16cFYwdTA3SFVyMk5hZGZEOFJ1RlNxbjFpZHJkM21SX25Gc1I2WnpreHZnNGZ0ODdCVml0TExF?oc=5\" target=\"_blank\"",
+    "sources": [
+      {
+        "name": "canon",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMN3RlaFVKYUlINmQyVHdJM1E2VXhKbU5zOFRrckVXUW16cFYwdTA3SFVyMk5hZGZEOFJ1RlNxbjFpZHJkM21SX25Gc1I2WnpreHZnNGZ0ODdCVml0TExF?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "canon-2026-11-28-011",
+    "date": "2026-11-28",
+    "companies": [
+      "canon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Canon Inc. (CNN.F) income statement - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JV3VDVVY4UTdaWC1HLUF3M2ctRnZUVXJLYzZ4WlFxdFpfejk1am1lRUZzdXV0NEp1Sm9NZEJUSy1wUU1kdnRRZkFnX3cwaWdaNkNMTmVPN2RCNEo2N2l1RVlR?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "canon",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JV3VDVVY4UTdaWC1HLUF3M2ctRnZUVXJLYzZ4WlFxdFpfejk1am1lRUZzdXV0NEp1Sm9NZEJUSy1wUU1kdnRRZkFnX3cwaWdaNkNMTmVPN2RCNEo2N2l1RVlR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "canon-2026-11-28-012",
+    "date": "2026-11-28",
+    "companies": [
+      "canon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Canon Inc. (CNN.F) stock historical prices and data - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPR0xfT015RnJvY0Z5eDQyY3pUaDlDcmFUanZQSURhSE03cmdzNi1vX2xZZ0VxZ0JfXzBnblRrNmo1aV90NWhvaFFZV0tROFVLN1hQc3c1SUpIX2JXQVE?oc=5\" target=\"_blank\">",
+    "sources": [
+      {
+        "name": "canon",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPR0xfT015RnJvY0Z5eDQyY3pUaDlDcmFUanZQSURhSE03cmdzNi1vX2xZZ0VxZ0JfXzBnblRrNmo1aV90NWhvaFFZV0tROFVLN1hQc3c1SUpIX2JXQVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "corning-2026-11-27-001",
     "date": "2026-11-27",
     "companies": [
@@ -634,6 +1019,24 @@
       {
         "name": "corning",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UZGxWeUFwZkJEblF1TFA3RFFUS3kxWm10MlJzMDljdlNaUzFBVXlFRm5FNmhPUlNCZEk1QlNkWUw0MnFKZVI1THBidTRSWEVhd2NLRkVPR2VTMUR1bjZzamxYUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "canon-2026-11-27-008",
+    "date": "2026-11-27",
+    "companies": [
+      "canon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Canon Inc. (CNN.F) company profile and facts - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvN0xUZmFrbzA0VDJoUFVSbFpBd1N4MHlWQTVaR1FWQ2VlYklUZ2hkd0tnTjVweTZpX1hSTUtVSzNFamZrajg2VmpiSHVnR2VBRkJxQk9CdjBRYUtkeEE?oc=5\" target=\"_blank\">",
+    "sources": [
+      {
+        "name": "canon",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvN0xUZmFrbzA0VDJoUFVSbFpBd1N4MHlWQTVaR1FWQ2VlYklUZ2hkd0tnTjVweTZpX1hSTUtVSzNFamZrajg2VmpiSHVnR2VBRkJxQk9CdjBRYUtkeEE?oc=5",
         "type": "rss"
       }
     ]

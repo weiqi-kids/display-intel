@@ -1,0 +1,16 @@
+{
+  "total_raw": 368,
+  "dup_title": 112,
+  "no_date": 0,
+  "too_old": 178,
+  "gate1_fail": 39,
+  "gate2_fail": 18,
+  "passed": 21,
+  "gate2_samples": [
+    "Can Corning's Healthcare Innovations Create New Growth Opportunities? - Yahoo Finance",
+    "Why Jim Cramer Favors Corning Over Amphenol for Fiber - Yahoo Finance",
+    "Canon Gives High School Students an Inside Look at Broadcast Media - The Cannata Report -",
+    "Canon Inc. (CNN.F) Seasonal returns chart - Yahoo Finance UK",
+    "Canon Inc. (CNN.F) valuation measures and financial statistics - Yahoo Finance UK"
+  ]
+}
