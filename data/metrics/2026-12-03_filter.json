@@ -1,0 +1,16 @@
+{
+  "total_raw": 359,
+  "dup_title": 112,
+  "no_date": 0,
+  "too_old": 168,
+  "gate1_fail": 43,
+  "gate2_fail": 17,
+  "passed": 19,
+  "gate2_samples": [
+    "Corning Incorporated Appoints Daniel L. Eggers to Board of Directors - Nasdaq",
+    "Corning Stock Slides 41.1% in Six Months: Buy, Hold or Sell? - The Globe and Mail",
+    "Corning Appoints Daniel Eggers to Its Board of Directors - TMCnet",
+    "GLW: Corning Incorporated filed SEC Form 8-K: Leadership Update, Financial Statements and Exhibits -",
+    "Stadium antenna flop costs Corning its insurance coverage bid - Insurance Business"
+  ]
+}

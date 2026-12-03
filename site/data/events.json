@@ -1,5 +1,82 @@
 [
   {
+    "id": "samsung_elec-2026-12-03-001",
+    "date": "2026-12-03",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "[Invitation] Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’",
+    "summary": "Samsung Electronics will host “The First Look” ahead of CES® 2027, the world’s largest consumer electronics and IT trade show, to unveil a new vision for its Device eXperience (DX) Division and showca",
+    "sources": [
+      {
+        "name": "samsung_elec",
+        "url": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "csot-2026-12-03-002",
+    "date": "2026-12-03",
+    "companies": [
+      "csot",
+      "tcl"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Universal Display and TCL CSOT sign new long-term OLED material supply and license agreements",
+    "summary": "<p><a href=\"https://www.oled-info.com/universal-display\">Universal Display Corporation</a> (UDC) announced that it has signed new long-term OLED material supply and license agreements with <a href=\"ht",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/universal-display-and-tcl-csot-sign-new-long-term-oled-material-supply-and",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-003",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Marvell pivots scale-up strategy to Ethernet, sidelining UALink",
+    "summary": "During its earnings call for the third quarter of fiscal 2027, which covered the period through late October, Marvell Technology declared that \"there is no longer a market for dedicated UALink switche",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261203PD232/ethernet-marvell-2027-earnings-broadcom.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-03-004",
+    "date": "2026-12-03",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Samsung's NAND monetization outpaces YMTC by 1.4x as high-end SSDs widen revenue gap",
+    "summary": "A clear divergence between shipment volume and revenue performance has emerged in the global NAND flash market. In the third quarter of 2026, Yangtze Memory Technologies Corp. (YMTC) ranked third worl",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261203PD235/revenue-ymtc-samsung-nand-high-end.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "lg_elec-2026-12-02-001",
     "date": "2026-12-02",
     "companies": [
@@ -69,6 +146,275 @@
       {
         "name": "digitimes_display",
         "url": "https://www.digitimes.com/news/a20261202VL207/chips-nvidia-ai-chip.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-02-005",
+    "date": "2026-12-02",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Samsung Display to Be Sole Supplier of 13-Inch iPad Air OLED Panels - THE ELEC, Korea Electronics Industry Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55bm0wS1JQOXBFVHJUUEN4c05MaUZudHd4LTNOR1B0aVd3OERxOUlRb3o1S0RETEJmaWl3UEw3NGdnTjczNHVLSHlpdHVZYS1fYTdpMEhSeGw0U1oxa0hHLW9hZG9oTk0?oc=5\" targ",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55bm0wS1JQOXBFVHJUUEN4c05MaUZudHd4LTNOR1B0aVd3OERxOUlRb3o1S0RETEJmaWl3UEw3NGdnTjczNHVLSHlpdHVZYS1fYTdpMEhSeGw0U1oxa0hHLW9hZG9oTk0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-02-006",
+    "date": "2026-12-02",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Samsung Electronics, KAIST Design Driver Chip to Smooth Out Foldable Display Brightness Variations, to Present at ISSCC - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE55Zk53eFd2ZVdTdVhJZzR6enFIRVI0R2RMOGtuY2lxaXJmT09vdmJBNEtqaGZMSkF1ZVhRM2xkUXR0YzJMNFh4eUg1clFKYWthZkFRWlJfODJBRVk2R1o2dDl0ZHVMRjVBZmUtaTdkWG",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Zk53eFd2ZVdTdVhJZzR6enFIRVI0R2RMOGtuY2lxaXJmT09vdmJBNEtqaGZMSkF1ZVhRM2xkUXR0YzJMNFh4eUg1clFKYWthZkFRWlJfODJBRVk2R1o2dDl0ZHVMRjVBZmUtaTdkWGFCaU5SYmc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "csot-2026-12-02-007",
+    "date": "2026-12-02",
+    "companies": [
+      "csot",
+      "tcl"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Universal Display (OLED) Renews TCL CSOT OLED Materials and Patent License Pact - GuruFocus",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQZkpaZW92VmJNTkFLLWpNQ1BBTlVKUVM0Si15M0xVVUdubmxaT2FHRkpreDNGc2w3MjgxT0VPdHNLN3MtMU9USzNncUZTeFJpN25UbTVSNGdXbUwwbWd6VVJ0NTR1RC1IZ1g5Wkg1ND",
+    "sources": [
+      {
+        "name": "csot",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZkpaZW92VmJNTkFLLWpNQ1BBTlVKUVM0Si15M0xVVUdubmxaT2FHRkpreDNGc2w3MjgxT0VPdHNLN3MtMU9USzNncUZTeFJpN25UbTVSNGdXbUwwbWd6VVJ0NTR1RC1IZ1g5Wkg1NDdmUFZPWlBOTDlvLTVGSGRpaVpsRU5RSk11T2FnRXB4eC0tY1BPeV9SanRuRDljY2phaWJRY25zWldlbV9oUW9PMUxVbkZDaTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-02-008",
+    "date": "2026-12-02",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung Electronics Launches Newsrooms in Denmark and Finland",
+    "summary": "Samsung Electronics today announced the launch of Samsung Newsroom Denmark and Samsung Newsroom Finland to serve as the official news sources of the company for media and consumers in each country. Bo",
+    "sources": [
+      {
+        "name": "samsung_elec",
+        "url": "https://news.samsung.com/global/samsung-electronics-launches-newsrooms-in-denmark-and-finland",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-02-009",
+    "date": "2026-12-02",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Apple's iPad OLED panel demand to reach 13 million units in 2027, with Samsung Display taking around 60%",
+    "summary": "<p>According to a new report from Korea, Apple is expected to order 13 to 13.5 million OLED panels for its iPad tablets in 2027, as it switches the iPad Air from LCD to OLED. The iPad Air will be the ",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/apples-ipad-oled-panel-demand-reach-13-million-units-2027-samsung-display",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "boe-2026-12-02-010",
+    "date": "2026-12-02",
+    "companies": [
+      "boe"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "BOE reportedly starts producing OLED panels for Apple's 2027 iPad Air, before receiving Apple's final approval",
+    "summary": "<p>According to a new report from Korea, <a href=\"https://www.oled-info.com/boe-oled\">BOE</a> has started producing 11-inch OLED panels for Apple's next iPad Air, even though Apple has not yet given i",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/boe-reportedly-starts-producing-oled-panels-apples-2027-ipad-air-receiving",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-011",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Meta Muse Charm",
+    "summary": "<p>The Meta Muse Charm is a palm-sized, keychain-style device built around Meta's Muse personal AI agent. It sports a 2\" OLED touch display with a rounded-square shape, which shows the user's customiz",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/meta-muse-charm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-02-012",
+    "date": "2026-12-02",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "AP Systems starts operating an OLED module equipment plant in Vietnam, close to Samsung Display's module lines",
+    "summary": "<p>Korea-based <a href=\"https://www.oled-info.com/ap-systems\">AP Systems</a> announced that it has completed a new OLED back-end (module) equipment plant in Bac Ninh province, Vietnam, which starts op",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/ap-systems-starts-operating-oled-module-equipment-plant-vietnam-close-samsung",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sony-2026-12-02-013",
+    "date": "2026-12-02",
+    "companies": [
+      "sony"
+    ],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "Sony debuts 115-in Bravia and 98-in Mini LED displays - Inavate Magazine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNY1dacFFpSnZjcS1vTDJ5TmxhcEJCVWU0dXFaZVVCVUllMVFMNDQ3aHk2b3NIZ1FfYVlwWGV3eUt3OXJ0dk9BQjAta2hBMWFSWmhWakJRTnR4MUZheWZDRGNheWNxNE1LMFhzeEhQNG",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY1dacFFpSnZjcS1vTDJ5TmxhcEJCVWU0dXFaZVVCVUllMVFMNDQ3aHk2b3NIZ1FfYVlwWGV3eUt3OXJ0dk9BQjAta2hBMWFSWmhWakJRTnR4MUZheWZDRGNheWNxNE1LMFhzeEhQNGhlOURINlNUWjNTTU56ejRxeWN1dVhOT1Ewd1pSTVhDeFhCN1FFcXluSm4wX1lYcFVBS2c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sony-2026-12-02-014",
+    "date": "2026-12-02",
+    "companies": [
+      "sony"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Sony Unveils Three New 4K Pro BRAVIA Displays - TVTechnology",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQbDFXcUw1bUpqNmE1S2dwb2pRWDU4eXU5WXozR1JVcUZXWUZPVkN2SGs5NHUxUDBvUV8zMUhVOFJmblRFY3BKRU1kVVlFS2V1WElGeGJpUjlncExOQWg0ZHl5U0hmUGJxYVpQTFJoTH",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbDFXcUw1bUpqNmE1S2dwb2pRWDU4eXU5WXozR1JVcUZXWUZPVkN2SGs5NHUxUDBvUV8zMUhVOFJmblRFY3BKRU1kVVlFS2V1WElGeGJpUjlncExOQWg0ZHl5U0hmUGJxYVpQTFJoTHJvVWVvMTBScVZDTmlyaHY2bUQyLTlWZ0lLUVA1NnBn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sony-2026-12-02-015",
+    "date": "2026-12-02",
+    "companies": [
+      "sony"
+    ],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "Sony Introduces 115-Inch RGB LED and Two 98-Inch Mini LED BRAVIA Professional Displays - rAVe [PUBS]",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNYzZEbVg1OUJjMGtyQ2lCMkRweVlUWHBWTlpUWXFyNXZxVEZzcXFyZFlCXzY3N0tWZ2s2UDNPdzlkelNJTkFrclc5alJHT0h0WGk3X3JDb09MV2N2ZnA3NE5kTllsUXc1RmxBZERSTz",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYzZEbVg1OUJjMGtyQ2lCMkRweVlUWHBWTlpUWXFyNXZxVEZzcXFyZFlCXzY3N0tWZ2s2UDNPdzlkelNJTkFrclc5alJHT0h0WGk3X3JDb09MV2N2ZnA3NE5kTllsUXc1RmxBZERSTzdkS1BTRXd2UTFqQ1pGenhIOGFB0gGHAUFVX3lxTE1ILTRic205ZEc1TmFpUzc2WWhvdGwtbUc4NFNtNDA4Q2FyazdhTEpzUDNpb0FJd2YyUXpXMXpub2lVbkV4aFBOVU0zVzRBSmFnR3AwZ3BIaVFQV1FyWEoyM2N4TjVhS2tIS1p0VWNFaVN3SkV0N0RCNnU3T0M3bmhGLTJVTC1vRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-016",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "New 5K Mini LED gaming monitor combines 180Hz with 2,304 dimming zones and 330Hz mode - Notebookcheck",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPMGZBUlgwc2xvdkIzVE5CbUYyRlNwc0xNb1JnZmJzem9NTWVUYjlWSUwxdEdyb0dmUThuNHU0eVl5NGVUcVFwN2tSMFV3OFlyVFRCNjdreGJvckJpMllOSmNldEJraURvTEt6b1VsNX",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMGZBUlgwc2xvdkIzVE5CbUYyRlNwc0xNb1JnZmJzem9NTWVUYjlWSUwxdEdyb0dmUThuNHU0eVl5NGVUcVFwN2tSMFV3OFlyVFRCNjdreGJvckJpMllOSmNldEJraURvTEt6b1VsNXYyckcxbVVnUmxfdXZNeTBhdjNuZEh1emY4bWN4WS1SYXVsUmZfM1hsbzZuNWNwRUMwQTR5LTdoTE85eW9Gemp1Uk8xZFFJNDVLY2xOQzlxbkN5S3hLb242MFRB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-017",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "HKC launches 5K Mini LED gaming monitor with 180Hz and 330Hz modes - Mezha.net",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5RVGhWZHYxNThOSGRWalpmM3lHZVRLODEzOHJVdnZuU25UZWIxVzUtdFR6ZDMxRTVwY3E2eDdodEpIUHZIdXZGZHhib3pSR0haNHJCVUdfN0oyMEdraDRpMFpKckEya2MxaURPN213UD",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RVGhWZHYxNThOSGRWalpmM3lHZVRLODEzOHJVdnZuU25UZWIxVzUtdFR6ZDMxRTVwY3E2eDdodEpIUHZIdXZGZHhib3pSR0haNHJCVUdfN0oyMEdraDRpMFpKckEya2MxaURPN213UDl3b21xTlR1dDhkLWxla0U?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-018",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "Mini LED gaming monitor launched with 420 Hz peak refresh rate and 1152 dimming zones - Notebookcheck",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQaDhqSUtyMXItVjdHclB3RmtUTVRZY19oMFg0NHg3QzNuRUVMYnNYZFFzTnRHUlBGRU1vVUJJUVhKangtd3RkeHJVWkhKb0xzQVY5TlRqcFlYR1hlSXFwalFrdFlYOUx4bGlRa2FqcW",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaDhqSUtyMXItVjdHclB3RmtUTVRZY19oMFg0NHg3QzNuRUVMYnNYZFFzTnRHUlBGRU1vVUJJUVhKangtd3RkeHJVWkhKb0xzQVY5TlRqcFlYR1hlSXFwalFrdFlYOUx4bGlRa2FqcWpBeDFUSUdKRll6QlhMRXQ4eWJXRFdwcGxmaDdNdEFycy1HSVJ3OU82OEpjVzJCQzYxaU1VeF9BWVNzMXBMczFBWkFmNnlpRXNWblU3QVZsVzA2Y3hIRlJyUFV3?oc=5",
         "type": "rss"
       }
     ]
@@ -245,6 +591,27 @@
       {
         "name": "oled_info",
         "url": "https://www.oled-info.com/samsung-display-supply-qd-oled-panels-eizo-its-first-oled-coloredge",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-01-010",
+    "date": "2026-12-01",
+    "companies": [
+      "lg_elec",
+      "lg_display"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Zacks Industry Outlook Highlights Logitech, LG Display, Turtle Beach and TransAct Technologies - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUzVxZ0JENkZsUDFNbGtYY0hCVlBTdFBYV2ZpamZEalIyU1VyZk9jZzlFR0l3dnViQmctZFN4VTA1bU83VzEzZjVHeV9ueG1LRnhpcVVzUE8yeFZha2hGTGdTbEx6MGRrYjNJRXNRNX",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUzVxZ0JENkZsUDFNbGtYY0hCVlBTdFBYV2ZpamZEalIyU1VyZk9jZzlFR0l3dnViQmctZFN4VTA1bU83VzEzZjVHeV9ueG1LRnhpcVVzUE8yeFZha2hGTGdTbEx6MGRrYjNJRXNRNXFEM0lEVk51anB4VWl1MmJ4OHctWjlVRFZIM2hKVnRyZDUtNWhDZnRzMWh0TEtKdTY2RDlla3Rrelh0QXM?oc=5",
         "type": "rss"
       }
     ]

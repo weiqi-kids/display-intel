@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T09:48:33.972109Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "csot-2026-12-03-002",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Universal Display and TCL CSOT sign new long-term OLED material supply and license agreements",
+      "companies": [
+        "csot",
+        "tcl"
+      ],
+      "related": {
+        "customers": [
+          "tcl"
+        ],
+        "suppliers": [
+          "csot"
+        ]
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.oled-info.com/universal-display-and-tcl-csot-sign-new-long-term-oled-material-supply-and"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-03-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Marvell pivots scale-up strategy to Ethernet, sidelining UALink",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261203PD232/ethernet-marvell-2027-earnings-broadcom.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "samsung_elec-2026-12-03-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Samsung's NAND monetization outpaces YMTC by 1.4x as high-end SSDs widen revenue gap",
+      "companies": [
+        "samsung_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261203PD235/revenue-ymtc-samsung-nand-high-end.html"
+    },
+    {
+      "rank": 4,
+      "event_id": "samsung_elec-2026-12-03-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "[Invitation] Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’",
+      "companies": [
+        "samsung_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "oled_penetration": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "samsung_elec",
+        "count": 2
+      },
+      {
+        "id": "csot",
+        "count": 1
+      },
+      {
+        "id": "tcl",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "oled_penetration",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 359,
+    "dup_title": 112,
+    "too_old": 168,
+    "gate1_blocked": 43,
+    "gate2_blocked": 17,
+    "passed": 19,
+    "pass_rate": "7.7%",
+    "gate2_block_rate": "6.9%",
+    "gate2_samples": [
+      "Corning Incorporated Appoints Daniel L. Eggers to Board of Directors - Nasdaq",
+      "Corning Stock Slides 41.1% in Six Months: Buy, Hold or Sell? - The Globe and Mail",
+      "Corning Appoints Daniel Eggers to Its Board of Directors - TMCnet",
+      "GLW: Corning Incorporated filed SEC Form 8-K: Leadership Update, Financial Statements and Exhibits -",
+      "Stadium antenna flop costs Corning its insurance coverage bid - Insurance Business"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為三星電子、CSOT、TCL Technology相關動態：「Universal Display and TCL CSOT sign new long-term OLED ma...」。主要關注主題為法說會、OLED 滲透率，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Universal Display and TCL CSOT sign new long-term OLED material supply and li...（OLED 滲透率）",
+        "level": "red"
+      },
+      {
+        "text": "Marvell pivots scale-up strategy to Ethernet, sidelining UALink（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "OLED 滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
