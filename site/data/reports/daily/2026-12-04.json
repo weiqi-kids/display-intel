@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T16:40:04.330322Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lg_display-2026-12-04-003",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display Executive Receives Industrial Service Medal for Export Contributions - THE ELEC, Korea Electronics Industry Media",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95UWNxRlN3amJyLVZFMUxrRVk0YzVYb1F3MG9GVjFjWFdQMHJnR1hFaUJTdnBTZ0w1b0hmSXdXSWgwOUZqa0NOT3QxLTl6X1hwa0t2eVhCeDkyZzdLVlhrZ2ZqaEktVGs?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "lg_display-2026-12-04-004",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display executive honored at Trade Day ceremony for OLED export contributions - 헤럴드경제",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yVTRxbklGMkhQT0pwanhDZ2pxZU95VXlOSWVubWVQSk5iNnN4UjFNeVBROVdkRG5iNi15TnpmamJCeGkySkt3dnR2Xzg0MHBicWRzUklSYw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "lg_display-2026-12-04-005",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display Managing Director Kang Taewook Recognized for 25 Years in Overseas Sales... Receives Iron Tower Order of Industrial Service Merit - 아시아경제",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yZ25oLXhKXzZNV2tTMEhIQUY3dFdtaHpDbHpUV2dpRkVING11SWl1TWlPSzNpVkR6WjlTQnhGYmhGVGJJSjZnLU5jenVSRGpLVzUzc1hoXzdWYXI0bGF2NUpCQTA4cTJUMWV1LTVKcFlGLVIzNkt0bQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "lg_display-2026-12-04-006",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display Executive Kang Tae-wook Receives Iron Tower Merit on Trade Day - 파이낸셜뉴스",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vYkZIenVla0dnY0I0NWJxZzd5M3VPMFB0VmpSLTRrT1QwNXcyemJoQVh6WmE2eEEyelRtcW1TY2MtUU5kaEItVDJLVnY1UTMtelFkMnQySy0?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-04-008",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Qisda November revenue rises 21% YoY; four AI businesses grow",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261204PD222/qisda-revenue-business-2026-growth.html"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "oled_penetration": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "lg_display",
+      "to": "lg_elec",
+      "relation": "supplier_customer",
+      "co_mention_count": 4,
+      "topics": [
+        "oled_penetration"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 11,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 8,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "lg_display",
+        "count": 4
+      },
+      {
+        "id": "lg_elec",
+        "count": 4
+      },
+      {
+        "id": "corning",
+        "count": 1
+      },
+      {
+        "id": "canon",
+        "count": 1
+      },
+      {
+        "id": "samsung_elec",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "oled_penetration",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 377,
+    "dup_title": 124,
+    "too_old": 183,
+    "gate1_blocked": 40,
+    "gate2_blocked": 11,
+    "passed": 19,
+    "pass_rate": "7.5%",
+    "gate2_block_rate": "4.3%",
+    "gate2_samples": [
+      "Corning adds Constellation Energy's Data Economy chief Daniel Eggers to board - MLQ.ai",
+      "Corning Appoints Daniel Eggers to Its Board of Directors - Quantisnow",
+      "Why Jim Cramer Favors Corning Over Amphenol for Fiber - Yahoo Finance",
+      "Canon Inc. (7751.T) stock price, news, quote and history - Yahoo Finance Singapore",
+      "Canon and Eastport South-Manor School District Celebrate the Future Authors Project and Release of \""
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 11 則事件，焦點為LGD、LG電子、康寧相關動態：「LG Display Executive Receives Industrial Service Medal fo...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "LG Display Executive Receives Industrial Service Medal for Export Contributio...",
+        "level": "red"
+      },
+      {
+        "text": "LG Display executive honored at Trade Day ceremony for OLED export contributi...（OLED 滲透率）",
+        "level": "red"
+      },
+      {
+        "text": "OLED 滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

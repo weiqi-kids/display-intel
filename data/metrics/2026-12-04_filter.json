@@ -1,0 +1,16 @@
+{
+  "total_raw": 377,
+  "dup_title": 124,
+  "no_date": 0,
+  "too_old": 183,
+  "gate1_fail": 40,
+  "gate2_fail": 11,
+  "passed": 19,
+  "gate2_samples": [
+    "Corning adds Constellation Energy's Data Economy chief Daniel Eggers to board - MLQ.ai",
+    "Corning Appoints Daniel Eggers to Its Board of Directors - Quantisnow",
+    "Why Jim Cramer Favors Corning Over Amphenol for Fiber - Yahoo Finance",
+    "Canon Inc. (7751.T) stock price, news, quote and history - Yahoo Finance Singapore",
+    "Canon and Eastport South-Manor School District Celebrate the Future Authors Project and Release of \""
+  ]
+}
