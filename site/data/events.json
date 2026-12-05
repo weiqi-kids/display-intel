@@ -1,5 +1,23 @@
 [
   {
+    "id": "unknown-2026-12-05-001",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Sidtek's 12-inch OLED microdisplay fab in Nanchong to start equipment move-in by the end of 2026",
+    "summary": "<p>China-based OLED microdisplay maker <a href=\"https://www.oled-info.com/sidtek\">Sidtek</a> announced that the lithography tool for its upcoming 12-inch OLED microdisplay (OLEDoS) fab in Nanchong, Si",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/sidteks-12-inch-oled-microdisplay-fab-nanchong-start-equipment-move-end-2026",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "corning-2026-12-04-001",
     "date": "2026-12-04",
     "companies": [
@@ -199,6 +217,79 @@
       {
         "name": "digitimes_display",
         "url": "https://www.digitimes.com/news/a20261204PD200/iphone-duo-apple-foldable-production-forecast.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "auo-2026-12-04-012",
+    "date": "2026-12-04",
+    "companies": [
+      "auo"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "AU Optronics Unveils a Solar Keyboard for Laptops - NeoTeo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9GQ2NTMjh3M2I1Skd6YnB5WWZMVThJTS1ETXA5NnlFZ20wSF9GZzhXamh5cHpqY2ZXU1JhU1NxMTF2a2FNV0xTdEd0dnU3VnhRTzBnWUh1cXVoblg3ZklOdThrTnB3VXZQMGpjekZScw",
+    "sources": [
+      {
+        "name": "auo",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GQ2NTMjh3M2I1Skd6YnB5WWZMVThJTS1ETXA5NnlFZ20wSF9GZzhXamh5cHpqY2ZXU1JhU1NxMTF2a2FNV0xTdEd0dnU3VnhRTzBnWUh1cXVoblg3ZklOdThrTnB3VXZQMGpjekZScw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-013",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Tech Forum 2027: AI-centered supply chain restructuring makes choosing the right side decisive",
+    "summary": "DIGITIMES Intelligence Deputy Director Jason Tsai said at DIGITIMES' technology trends forum on December 1 that demand for AI markets and infrastructure will continue to heat up in 2027, while profit ",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261202PD233/digitimes-2027-supply-chain-market-technology.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-04-014",
+    "date": "2026-12-04",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung, SK Hynix face new risks from US curbs on Nvidia chips",
+    "summary": "Tighter US export controls on advanced artificial intelligence (AI) chips are complicating financing for Asian data centers and disrupting Chinese infrastructure investment, exposing Samsung Electroni",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261204VL234/chips-sk-hynix-samsung-nvidia-data.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-015",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "oled_penetration",
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "TV Technology in 2026: LED, Mini LED, OLED and Micro LED - Techaeris",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE8xZjhMVzZINU5HS0kwR0dwZFI1cFdUZkZCVU1kZU9HTXNVLU11b00yX2Yya3paWlNPQUMxRlBtTF9ZdjVYYmZwQy1yTnRDLUNXRHZ0WVBIb3VhX2I0RW9JVEpuN1pKdVVxWk9VcVgzYw",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xZjhMVzZINU5HS0kwR0dwZFI1cFdUZkZCVU1kZU9HTXNVLU11b00yX2Yya3paWlNPQUMxRlBtTF9ZdjVYYmZwQy1yTnRDLUNXRHZ0WVBIb3VhX2I0RW9JVEpuN1pKdVVxWk9VcVgzYw?oc=5",
         "type": "rss"
       }
     ]
@@ -739,6 +830,42 @@
     ]
   },
   {
+    "id": "corning-2026-12-02-021",
+    "date": "2026-12-02",
+    "companies": [
+      "corning"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Corning Incorporated (0R2X.L) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE14ajlVTVI0TnJYVHA3RkN5emF2U3hmVVZTSWRqbXpOR0poeWtBMVBPc2tNcjJjMVpjbE80V091TW0ySFNvMjVjODdiazRFOTlnODVENHpQNl9yQmI3enBWWWlWZG8?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "corning",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14ajlVTVI0TnJYVHA3RkN5emF2U3hmVVZTSWRqbXpOR0poeWtBMVBPc2tNcjJjMVpjbE80V091TW0ySFNvMjVjODdiazRFOTlnODVENHpQNl9yQmI3enBWWWlWZG8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sony-2026-12-02-022",
+    "date": "2026-12-02",
+    "companies": [
+      "sony"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Sony Unveils Three Premium Ultra-Large BRAVIA Professional Displays - AVNetwork",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNaXFCLWZROWpCQUZ1SUZOcmQxcmdPM1ZjbmV2ejh0eFYzend2SnJVaWJkSjZqRmlRVS1rSndRRC1BS2U4MEhxU3ZUUHJqZ1NVLXFvNjl3NkliamRvdV8wamZxdGRmLXVMUEVLLXdoYl",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaXFCLWZROWpCQUZ1SUZOcmQxcmdPM1ZjbmV2ejh0eFYzend2SnJVaWJkSjZqRmlRVS1rSndRRC1BS2U4MEhxU3ZUUHJqZ1NVLXFvNjl3NkliamRvdV8wamZxdGRmLXVMUEVLLXdoYllxRFgtN05kRW0tOWlPNk5CR3lGTi1zeDRYeTJSZEw4cmMwNVVBQ0FIbWt5WjNsRzQ5VDF1VGRtMERJR0xKREtz?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "corning-2026-12-01-001",
     "date": "2026-12-01",
     "companies": [
@@ -970,6 +1097,24 @@
       {
         "name": "lg_display",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wTTdpU3RyRV9kZnFWMXYxR1dVWkRzQkNKR0RKN0dGTGwzb3hhTzJYdWdVUVYxSlpyTkREZjZPeUtaMlhsX0tITmJvY0txRERZZ0czYV9WUWtrNmF6YUdkUXVLQVdDT0FULXRyS2JKVWFsXzgzeXNCRWc3bjhmSnM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "corning-2026-12-01-013",
+    "date": "2026-12-01",
+    "companies": [
+      "corning"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "Can Corning's Healthcare Innovations Create New Growth Opportunities? - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNWUJ2RVFUclpFSWNRcTlfTlJVTTkxWkpaX0U4TGNrc0xoSE1NZ3ZEU3pXN0phNXltX0E3YS16dnRRU0psRWpWWUZuTUQwV0RGb3IyS2c0UGFvT2MxcW85TXVsVENqcG9lTTZxd2cyaE",
+    "sources": [
+      {
+        "name": "corning",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWUJ2RVFUclpFSWNRcTlfTlJVTTkxWkpaX0U4TGNrc0xoSE1NZ3ZEU3pXN0phNXltX0E3YS16dnRRU0psRWpWWUZuTUQwV0RGb3IyS2c0UGFvT2MxcW85TXVsVENqcG9lTTZxd2cyaEMzRV9hN1d1MUhXaDRab0JPalA4dDVlVmhyWC1IVVhhd1VKT0FBaG43UHJucVhSdUhX?oc=5",
         "type": "rss"
       }
     ]

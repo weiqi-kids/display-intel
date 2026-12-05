@@ -1,0 +1,16 @@
+{
+  "total_raw": 366,
+  "dup_title": 133,
+  "no_date": 0,
+  "too_old": 157,
+  "gate1_fail": 41,
+  "gate2_fail": 27,
+  "passed": 8,
+  "gate2_samples": [
+    "Corning Incorporated (GLW.MX) Seasonal returns chart - Yahoo Finance UK",
+    "Corning Incorporated Appoints Daniel L. Eggers to Board of Directors - Nasdaq",
+    "Corning Stock Slides 41.1% in Six Months: Buy, Hold or Sell? - The Globe and Mail",
+    "Corning Incorporated (GLW.VI) Seasonal returns chart - Yahoo Finance UK",
+    "Corning (GLW) Shares Pulled Back in Q3 Following a Strong Run - Yahoo Finance"
+  ]
+}

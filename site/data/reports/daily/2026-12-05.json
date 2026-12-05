@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:49:30.316382Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-05-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Sidtek's 12-inch OLED microdisplay fab in Nanchong to start equipment move-in by the end of 2026",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.oled-info.com/sidteks-12-inch-oled-microdisplay-fab-nanchong-start-equipment-move-end-2026"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "oled_penetration": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "oled_penetration",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 366,
+    "dup_title": 133,
+    "too_old": 157,
+    "gate1_blocked": 41,
+    "gate2_blocked": 27,
+    "passed": 8,
+    "pass_rate": "3.4%",
+    "gate2_block_rate": "11.6%",
+    "gate2_samples": [
+      "Corning Incorporated (GLW.MX) Seasonal returns chart - Yahoo Finance UK",
+      "Corning Incorporated Appoints Daniel L. Eggers to Board of Directors - Nasdaq",
+      "Corning Stock Slides 41.1% in Six Months: Buy, Hold or Sell? - The Globe and Mail",
+      "Corning Incorporated (GLW.VI) Seasonal returns chart - Yahoo Finance UK",
+      "Corning (GLW) Shares Pulled Back in Q3 Following a Strong Run - Yahoo Finance"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為OLED 滲透率相關動態：「Sidtek's 12-inch OLED microdisplay fab in Nanchong to sta...」。主要關注主題為OLED 滲透率，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Sidtek's 12-inch OLED microdisplay fab in Nanchong to start equipment move-in...（OLED 滲透率）",
+        "level": "green"
+      },
+      {
+        "text": "OLED 滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
