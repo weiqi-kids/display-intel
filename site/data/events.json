@@ -1,5 +1,119 @@
 [
   {
+    "id": "corning-2026-12-07-001",
+    "date": "2026-12-07",
+    "companies": [
+      "corning"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Will Corning stock hold $101.6 support as seller momentum persists? - Traders Union",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQdDlocnE1eHJPWFlkZTBwNUFPSV91R1g2Z1QtZ25pMVJDQ2hIa3lGVHpUU3FzTXF6QzRlLVlJS1JrOU5JUzkzaDZncnpjMnBQOEd4SGNiRUlnazAzUFJPSGZfX01tZzhzNnZDckNzUF",
+    "sources": [
+      {
+        "name": "corning",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdDlocnE1eHJPWFlkZTBwNUFPSV91R1g2Z1QtZ25pMVJDQ2hIa3lGVHpUU3FzTXF6QzRlLVlJS1JrOU5JUzkzaDZncnpjMnBQOEd4SGNiRUlnazAzUFJPSGZfX01tZzhzNnZDckNzUFVnMFJaSVc1alNnal9IQXNmRDdPQ2FtelY5c1lFRy1Ncw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "boe-2026-12-07-002",
+    "date": "2026-12-07",
+    "companies": [
+      "boe",
+      "samsung_elec",
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "H1 OLED Revenue: Samsung Display 45.6%, LG Display 22.7% — In Small and Mid-Sized Panels, China's BOE Overtakes LG Display - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9laXhSSzVWajF6UDdKc0JGV3dORGhMcFFLY1pxamZZMGU1Mno3N0tucVVOQjk5UzdEb0NiT0Z0cmVBWktZSjdYMjRTTGRxT29tUV9PM2N0SU5VT1lVSktfYk14UTA2dXU5RUZkU0szcn",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9laXhSSzVWajF6UDdKc0JGV3dORGhMcFFLY1pxamZZMGU1Mno3N0tucVVOQjk5UzdEb0NiT0Z0cmVBWktZSjdYMjRTTGRxT29tUV9PM2N0SU5VT1lVSktfYk14UTA2dXU5RUZkU0szcnVQNVFGcXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-07-003",
+    "date": "2026-12-07",
+    "companies": [
+      "lg_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Cyberattack disrupts LG Energy Solution's global production, puts LG Group on alert - The Korea Herald",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SMmRmOTBOZGs2V0tIeHRIbExXbTlId0xVVno2ZUQyOVVkZFJQZ005VDhPeGRfaUs3Y2N3YmhCNlR0RTVyTXJiMC12UmtVWkpnVlBOemhvWQ?oc=5\" target=\"_blank\">Cyberatta",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SMmRmOTBOZGs2V0tIeHRIbExXbTlId0xVVno2ZUQyOVVkZFJQZ005VDhPeGRfaUs3Y2N3YmhCNlR0RTVyTXJiMC12UmtVWkpnVlBOemhvWQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-004",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "positive",
+    "title": "LORDIN reports major lifetime and efficiency gains for its blue phosphorescent OLED emitter, in talks with panel makers",
+    "summary": "<p>Korea-based OLED material developer <a href=\"https://www.oled-info.com/lordin\">LORDIN</a> presented new results for its platinum-based blue phosphorescent OLED emitter at the IDW 2026 conference (t",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/lordin-reports-major-lifetime-and-efficiency-gains-its-blue-phosphorescent-oled",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-005",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Adata expects DRAM supply to remain short throughout 2027, NAND to recover in 2Q27",
+    "summary": "Memory module maker Adata Technology reported consolidated revenue of NT$15.69 billion (approx. US$476.39 million) in November 2026, up 180.2% year-over-year. Consolidated revenue for the first 11 mon",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261207PD237/adata-dram-nand-flash-revenue-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-006",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Winbond's silicon capacitors emerge as second growth engine, long-term deals set to drive 2027&ndash;2028 revenue surge",
+    "summary": "As rising power consumption in AI chips elevates silicon capacitors (Si-Cap) to the status of critical power-delivery components for high-performance computing, Winbond Electronics has been steadily e",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261207PD223/silicon-winbond-revenue-2027-growth.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "corning-2026-12-06-001",
     "date": "2026-12-06",
     "companies": [
@@ -384,6 +498,24 @@
       {
         "name": "google_news_mini_led",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xZjhMVzZINU5HS0kwR0dwZFI1cFdUZkZCVU1kZU9HTXNVLU11b00yX2Yya3paWlNPQUMxRlBtTF9ZdjVYYmZwQy1yTnRDLUNXRHZ0WVBIb3VhX2I0RW9JVEpuN1pKdVVxWk9VcVgzYw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "corning-2026-12-04-016",
+    "date": "2026-12-04",
+    "companies": [
+      "corning"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Here's How Much a $1000 Investment in Corning Made 10 Years Ago Would Be Worth Today - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNX1ZPQWRMOGU2ZnZzMWgzaEpDdGVRblkyTUNDUTUwNDYydi02TnNwSU94b285SEdOdl8tcWdtc3VCMEg4ekFiR0JCa0pjanlHQlF1ZmlmRGtrajFKTXZlU1FBTDMxNTR4ZzR2WkhkdU",
+    "sources": [
+      {
+        "name": "corning",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX1ZPQWRMOGU2ZnZzMWgzaEpDdGVRblkyTUNDUTUwNDYydi02TnNwSU94b285SEdOdl8tcWdtc3VCMEg4ekFiR0JCa0pjanlHQlF1ZmlmRGtrajFKTXZlU1FBTDMxNTR4ZzR2WkhkdUVSQkdyVDdhS0kwc1BWS1c5Vy1nY0ZkZ0ZwanZuUTNxbVFwQ3FMa1dOSkJFZWl0TW5t?oc=5",
         "type": "rss"
       }
     ]

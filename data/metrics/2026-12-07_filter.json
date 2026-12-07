@@ -1,0 +1,16 @@
+{
+  "total_raw": 367,
+  "dup_title": 127,
+  "no_date": 0,
+  "too_old": 164,
+  "gate1_fail": 41,
+  "gate2_fail": 28,
+  "passed": 7,
+  "gate2_samples": [
+    "Corning Is Down More Than 35% Since Early June, but $1,000 From Five Years Ago Is Still Worth More T",
+    "Corning Stock Slides 41.1% in Six Months: Buy, Hold or Sell? - The Globe and Mail",
+    "Corning Incorporated (GLW.MX) Seasonal returns chart - Yahoo Finance UK",
+    "Corning Incorporated (GLW80.BK) interactive stock chart - Yahoo Finance UK",
+    "Corning Incorporated (GLW.VI) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}

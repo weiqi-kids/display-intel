@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:24:12.077871Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "boe-2026-12-07-002",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "H1 OLED Revenue: Samsung Display 45.6%, LG Display 22.7% — In Small and Mid-Sized Panels, China's BOE Overtakes LG Display - BigGo Finance",
+      "companies": [
+        "boe",
+        "samsung_elec",
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "samsung_elec",
+          "lg_elec"
+        ],
+        "suppliers": [
+          "boe",
+          "lg_display"
+        ]
+      },
+      "topics": [
+        "oled_penetration",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9laXhSSzVWajF6UDdKc0JGV3dORGhMcFFLY1pxamZZMGU1Mno3N0tucVVOQjk5UzdEb0NiT0Z0cmVBWktZSjdYMjRTTGRxT29tUV9PM2N0SU5VT1lVSktfYk14UTA2dXU5RUZkU0szcnVQNVFGcXc?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-07-005",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Adata expects DRAM supply to remain short throughout 2027, NAND to recover in 2Q27",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261207PD237/adata-dram-nand-flash-revenue-2027.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-07-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Winbond's silicon capacitors emerge as second growth engine, long-term deals set to drive 2027&ndash;2028 revenue surge",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261207PD223/silicon-winbond-revenue-2027-growth.html"
+    },
+    {
+      "rank": 4,
+      "event_id": "corning-2026-12-07-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Will Corning stock hold $101.6 support as seller momentum persists? - Traders Union",
+      "companies": [
+        "corning"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdDlocnE1eHJPWFlkZTBwNUFPSV91R1g2Z1QtZ25pMVJDQ2hIa3lGVHpUU3FzTXF6QzRlLVlJS1JrOU5JUzkzaDZncnpjMnBQOEd4SGNiRUlnazAzUFJPSGZfX01tZzhzNnZDckNzUFVnMFJaSVc1alNnal9IQXNmRDdPQ2FtelY5c1lFRy1Ncw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "lg_elec-2026-12-07-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Cyberattack disrupts LG Energy Solution's global production, puts LG Group on alert - The Korea Herald",
+      "companies": [
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SMmRmOTBOZGs2V0tIeHRIbExXbTlId0xVVno2ZUQyOVVkZFJQZ005VDhPeGRfaUs3Y2N3YmhCNlR0RTVyTXJiMC12UmtVWkpnVlBOemhvWQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "oled_penetration": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "lg_elec",
+        "count": 2
+      },
+      {
+        "id": "corning",
+        "count": 1
+      },
+      {
+        "id": "boe",
+        "count": 1
+      },
+      {
+        "id": "samsung_elec",
+        "count": 1
+      },
+      {
+        "id": "lg_display",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "oled_penetration",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 367,
+    "dup_title": 127,
+    "too_old": 164,
+    "gate1_blocked": 41,
+    "gate2_blocked": 28,
+    "passed": 7,
+    "pass_rate": "2.9%",
+    "gate2_block_rate": "11.7%",
+    "gate2_samples": [
+      "Corning Is Down More Than 35% Since Early June, but $1,000 From Five Years Ago Is Still Worth More T",
+      "Corning Stock Slides 41.1% in Six Months: Buy, Hold or Sell? - The Globe and Mail",
+      "Corning Incorporated (GLW.MX) Seasonal returns chart - Yahoo Finance UK",
+      "Corning Incorporated (GLW80.BK) interactive stock chart - Yahoo Finance UK",
+      "Corning Incorporated (GLW.VI) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為LG電子、康寧、BOE Technology相關動態：「H1 OLED Revenue: Samsung Display 45.6%, LG Display 22.7% ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "H1 OLED Revenue: Samsung Display 45.6%, LG Display 22.7% — In Small and Mid-S...（OLED 滲透率、法說會）",
+        "level": "red"
+      },
+      {
+        "text": "Adata expects DRAM supply to remain short throughout 2027, NAND to recover in...（法說會）",
+        "level": "red"
+      },
+      {
+        "text": "OLED 滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
