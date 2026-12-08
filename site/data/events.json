@@ -1,5 +1,134 @@
 [
   {
+    "id": "unknown-2026-12-08-001",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Taiwan's AI cooling makers hit record revenue and bet on ASICs to keep 2027 running hot",
+    "summary": "Taiwan's AI thermal suppliers Asia Vital Components (AVC), Jentech Precision Industrial, Auras Technology, and Fositek all reported record revenue for November 2026, and all are positive about 2027. B",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261208PD230/revenue-taiwan-cooling-2027-fositek.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-002",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "WinWay Technology' November revenue rises 87.89% YoY",
+    "summary": "WinWay Technology said continued orders for its final test (FT), system-level test (SLT), and chip probing (CP) product lines, driven by AI, high-performance computing (HPC), and networking applicatio",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261208PD237/revenue-2026-testing-chips-packaging.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-003",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Phison stocks up for 2027 as AI server demand outpaces a retail SSD slump",
+    "summary": "Phison Electronics, the NAND flash controller maker, reported consolidated revenue of NT$30.216 billion (about US$915 million) for November 2026. That was down 4.17% from October but up 330% year on y",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261208PD233/phison-demand-2027-retail-ssd.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-08-004",
+    "date": "2026-12-08",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung, SK Hynix step up chipmaking tool orders",
+    "summary": "Samsung Electronics is considering moving up the delivery of key manufacturing equipment to its new Pyeongtaek P5 fab by about two months, while SK Hynix is accelerating equipment orders for its first",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261208VL211/equipment-samsung-sk-hynix-fab-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-005",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "automotive_display"
+    ],
+    "impact": "positive",
+    "title": "Why a Taiwan chip-fab battery recycler is expanding into lithium",
+    "summary": "Jin Lian Cheng Resources, a Taiwanese recycled-lead producer that has entered the uninterruptible power supply (UPS) battery recycling supply chain of semiconductor wafer fabs, plans to acquire Ming R",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261208PD213/recycling-ups-lithium-taiwan-vehicle.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-08-006",
+    "date": "2026-12-08",
+    "companies": [
+      "samsung_elec",
+      "boe"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "positive",
+    "title": "BOE-Visionox deal could close Samsung Display's AMOLED lead to 4 points",
+    "summary": "BOE Technology Group's potential acquisition of Visionox could create a 32% share of global AMOLED panel shipments, bringing the Chinese manufacturers within 4pp of Samsung Display. The possible trans",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261208PD207/boe-visionox-amoled-sdc-production.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-08-007",
+    "date": "2026-12-08",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung clears regulatory milestone for MD310 CXL memory ahead of 2027 sampling",
+    "summary": "Samsung Electronics completed South Korea's radio-wave conformity registration for its MD310 Compute Express Link (CXL) memory module on November 26, 2026, moving the product closer to commercializati",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261208PD206/samsung-cxl-2027-dram-2026.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "corning-2026-12-07-001",
     "date": "2026-12-07",
     "companies": [
@@ -144,6 +273,27 @@
     "impact": "neutral",
     "title": "The OLED Marketplace now offers AUO's transparent microLED displays, from 16.1\" to 64\"",
     "summary": "<p>The <a href=\"https://marketplace.oled-info.com/\">OLED Marketplace</a>, OLED-Info's catalog of commercial displays, now offers AUO's range of transparent microLED displays. Five panels have been add",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/oled-marketplace-now-offers-auos-transparent-microled-displays-161-64",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "auo-2026-12-06-003",
+    "date": "2026-12-06",
+    "companies": [
+      "auo"
+    ],
+    "topics": [
+      "oled_penetration",
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "The OLED Marketplace now offers transparent microLED displays, from 16.1\" to 64\"",
+    "summary": "<p>The <a href=\"https://marketplace.oled-info.com/\">OLED Marketplace</a>, OLED-Info's catalog of commercial displays, now offers a range of transparent microLED displays. Five panels have been added, ",
     "sources": [
       {
         "name": "oled_info",

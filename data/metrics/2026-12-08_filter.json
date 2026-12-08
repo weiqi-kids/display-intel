@@ -1,0 +1,13 @@
+{
+  "total_raw": 160,
+  "dup_title": 46,
+  "no_date": 0,
+  "too_old": 70,
+  "gate1_fail": 34,
+  "gate2_fail": 2,
+  "passed": 8,
+  "gate2_samples": [
+    "Novatek Microelectronics Corp. (3034.TW) Seasonal returns chart - Yahoo Finance UK",
+    "[Infographic] European Masterpieces From Kunsthistorisches Museum Vienna Come to Life on Samsung Art"
+  ]
+}
