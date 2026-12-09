@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T23:04:19.101720Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lg_display-2026-12-09-002",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display Wins Prime Minister’s Award for Automotive Slidable OLED - THE ELEC, Korea Electronics Industry Media",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIZWNNR0RaX01HRHF4NjN5WWdrREhsd3VNdGpXLS16OFltVFN2clVLWmhKRVh4ZURyQUoyb3lwYlV5RzZtZllqT2t1ckVXaFh4WkNXNUprR0ZmdlNaa1JPLUFyS2NnZVk?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "lg_display-2026-12-09-003",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display wins Korea Tech Award for automotive slidable OLED - 헤럴드경제",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aeVdNRkd2bzhGMFFBTjNGZUlvc3BpZUVGTkFqNjRCU1lXRUhESGdhQ2dmMkp0aWVOcFRNbGxTOUxJaHdENG00b0JjWHdqbTlfNmJVMDFPMA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "samsung_elec-2026-12-09-004",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Samsung Display VP Lee Ju-hyung Receives Silver Tower Order... Samsung SDI and LG Display Earn Korea Technology Grand Prize Honors - 매일경제",
+      "companies": [
+        "samsung_elec",
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "samsung_elec",
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vR0JwN3NxdWtTMVFUUVc3NTRJX3ZseWRLRHUxdGx4N25qemM4a1lKQ3hHOENMUGdVNm50bVI0X3lHdERSd3hPRXRTMWJGN3M0Rk5R?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "lg_display-2026-12-09-005",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display wins prime minister’s award for automotive slidable OLED - Chosunbiz",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiZnBsdzNiTVZjU0VWZ1JpV0ppRUo2MWRia0JXLW9WN0hldS1hVHVMaWVBUVpNLWZxU2tmOWxPVVRCRlAta0xUR0hYZHBIeE0xOGFlbTRzd0ZIWWM5T05Nc05kOUNOakhsb1pzM1QwU2FzRUdIWUdIdld30gGOAUFVX3lxTE5rbUJkZUtONUlPQXQ5VG9jZElyX2R4NXRyUlF5N0FTZ1hyYmEyX0FKQWZHUXFFSDQ3WWJXUDNzZ0pwbXZBNnNpMDhKMzhHenpmSjk4NzFnZkdfaVNZMkV0X3M4b2dVUGtySFlRekFETERCREVISHc4RXU2U0NpSHVpdW5EMmZmclJ3UDR5WlE?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "lg_display-2026-12-09-006",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display Wins South Korea Prime Minister’s Award for Slidable Automotive OLED - 파이낸셜뉴스",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TcWgybXRQNFZkdEtYUUJPN3NiYkJPbWNRUzBRcHZyZHIzbVJYWXpMMWt2cFhDakFHNmxyYjJ1NEN6U3lQXzd6S3pucThJYjd2U2dWV2ZsVjY?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "oled_penetration": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "lg_display",
+      "to": "lg_elec",
+      "relation": "supplier_customer",
+      "co_mention_count": 5,
+      "topics": [
+        "oled_penetration"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 11,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 11,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "lg_display",
+        "count": 5
+      },
+      {
+        "id": "lg_elec",
+        "count": 5
+      },
+      {
+        "id": "samsung_elec",
+        "count": 3
+      },
+      {
+        "id": "corning",
+        "count": 1
+      },
+      {
+        "id": "boe",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "oled_penetration",
+        "count": 7
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 345,
+    "dup_title": 124,
+    "too_old": 161,
+    "gate1_blocked": 25,
+    "gate2_blocked": 20,
+    "passed": 15,
+    "pass_rate": "6.8%",
+    "gate2_block_rate": "9.0%",
+    "gate2_samples": [
+      "Corning Incorporated (GLW.MX) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "Corning Is Down More Than 35% Since Early June, but $1,000 From Five Years Ago Is Still Worth More T",
+      "Corning Stock Slides 41.1% in Six Months: Buy, Hold or Sell? - TradingView",
+      "Corning Incorporated (GLW.VI) Seasonal returns chart - Yahoo Finance UK",
+      "Corning (GLW) Shares Pulled Back in Q3 Following a Strong Run - Yahoo Finance"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 11 則事件，焦點為LGD、LG電子、三星電子相關動態：「LG Display Wins Prime Minister’s Award for Automotive Sli...」。主要關注主題為OLED 滲透率，市場情緒中性。",
+    "signals": [
+      {
+        "text": "LG Display Wins Prime Minister’s Award for Automotive Slidable OLED - THE ELE...（OLED 滲透率）",
+        "level": "red"
+      },
+      {
+        "text": "LG Display wins Korea Tech Award for automotive slidable OLED - 헤럴드경제（OLED 滲透率）",
+        "level": "red"
+      },
+      {
+        "text": "OLED 滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
