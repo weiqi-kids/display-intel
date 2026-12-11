@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "total_events": 6,
+  "by_company": {
+    "samsung_elec": {
+      "count": 1,
+      "sentiment_avg": 0.5
+    }
+  },
+  "by_topic": {
+    "earnings": {
+      "count": 5,
+      "sentiment_avg": 0.2
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

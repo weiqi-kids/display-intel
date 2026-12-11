@@ -1,0 +1,16 @@
+{
+  "total_raw": 368,
+  "dup_title": 125,
+  "no_date": 0,
+  "too_old": 173,
+  "gate1_fail": 29,
+  "gate2_fail": 17,
+  "passed": 24,
+  "gate2_samples": [
+    "Corning Incorporated (GLW.MX) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "Viavi vs. Corning: Which Optical Networking Stock is a Better Buy? - TradingView",
+    "Corning Is Down More Than 35% Since Early June, but $1,000 From Five Years Ago Is Still Worth More T",
+    "Corning slides as optical and AI infrastructure stocks remain under pressure - Quiver Quantitative",
+    "Canon U.S.A. Introduces the CX-G7400 Card & Badge Printer, - GlobeNewswire"
+  ]
+}
