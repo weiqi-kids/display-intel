@@ -1,8 +1,46 @@
 {
   "date": "2026-12-12",
-  "total_events": 0,
-  "by_company": {},
-  "by_topic": {},
+  "total_events": 8,
+  "by_company": {
+    "lg_elec": {
+      "count": 1,
+      "sentiment_avg": 0.5
+    },
+    "samsung_elec": {
+      "count": 1,
+      "sentiment_avg": 0.5
+    },
+    "raydium": {
+      "count": 1,
+      "sentiment_avg": -0.38
+    },
+    "novatek": {
+      "count": 1,
+      "sentiment_avg": -0.38
+    }
+  },
+  "by_topic": {
+    "oled_penetration": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    },
+    "earnings": {
+      "count": 2,
+      "sentiment_avg": 0.06
+    },
+    "panel_price": {
+      "count": 1,
+      "sentiment_avg": -0.5
+    },
+    "it_panel_demand": {
+      "count": 1,
+      "sentiment_avg": -0.5
+    },
+    "mini_led": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    }
+  },
   "baselines_used": {
     "companies": {},
     "topics": {}

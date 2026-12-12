@@ -1,5 +1,155 @@
 [
   {
+    "id": "unknown-2026-12-12-001",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "positive",
+    "title": "Universal Display Sees Big OLED Growth in Laptops and Tablets as Costs Rise - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcXZ6cjBFczVtNkxMd2VQSTFNMW9CejQwbjhfNUtKdmtTcG1NUW9oQ2tYOVFZY2QwdkhrRXY5WTItYURXelAxeDU2NFRTRWUyRHI1M1czNVB3b054Tkc1VG5qb3UzVDVocGNHLThMc2",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcXZ6cjBFczVtNkxMd2VQSTFNMW9CejQwbjhfNUtKdmtTcG1NUW9oQ2tYOVFZY2QwdkhrRXY5WTItYURXelAxeDU2NFRTRWUyRHI1M1czNVB3b054Tkc1VG5qb3UzVDVocGNHLThMc2hkVGI3eUFoUDUyYWNfUHFEWGhiNGt0SWcyWjdQZmVYVWU2RzEtVUJNd1FDLTZYV0dCWU1VOFVuN1ByekxpQ2drdXJHLThHNFJvaWxVTnlaYXVvQXpESWV1b2FXa3ZpSk40bFE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-002",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Technology spotlight: SEL's indium oxide OLED backplanes offer LTPS-class mobility using standard sputtering",
+    "summary": "<p>Earlier this year, at SID Display Week 2026, researchers from Japan's <a href=\"https://www.oled-info.com/semiconductor-energy-laboratory\">Semiconductor Energy Laboratory</a> (SEL) presented a proce",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/technology-spotlight-sels-indium-oxide-oled-backplanes-offer-ltps-class-mobility",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-12-003",
+    "date": "2026-12-12",
+    "companies": [
+      "lg_elec"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "LG Innotek reportedly ships PC CPU substrates to North American tech giant",
+    "summary": "LG Innotek has begun mass production of flip-chip ball grid array (FC-BGA) substrates for PC processors and is reportedly supplying them to a major North American technology company as established sub",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261211VL217/lg-innotek-production-pc-cpu-fc-bga.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-12-004",
+    "date": "2026-12-12",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Samsung, TSMC, Tesla compete for engineers in Texas",
+    "summary": "Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and T",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-005",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "panel_price",
+      "it_panel_demand"
+    ],
+    "impact": "negative",
+    "title": "Open-cell monitor panels edge up while notebook panels slip in December",
+    "summary": "Global LCD panel prices are heading in three directions in December 2026. Monitor panel prices are edging up, TV panel prices have stalled, and notebook panel prices are still falling. Panel makers ar",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261211VL210/monitor-lcd-panel-2026-panel-tv.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "raydium-2026-12-12-006",
+    "date": "2026-12-12",
+    "companies": [
+      "raydium",
+      "novatek"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "DDI firms post November 2026 revenue growth on base effects as outlook remains tough",
+    "summary": "Five of six Taiwanese display driver IC (DDI) firms &ndash; Novatek Microelectronics, Raydium, Fitipower, Sitronix and ITH-KY &ndash; reported year-over-year revenue growth in November 2026, while Foc",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261211PD230/revenue-2026-driver-ic-ddi-growth.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-007",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "positive",
+    "title": "Macroblock targets scale-up AI optical communications, LED display growth by 2027",
+    "summary": "LED display driver IC (DDI) maker Macroblock expects to benefit in 2027 from growth in both China and overseas LED display shipments, despite severe \"involution\" in China's LED display market. Its lon",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261211PD221/display-macroblock-2027-communications-growth.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-008",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "The ₹65,000 TV dilemma is real. QLED offers value, but QD-Mini LED could deliver the picture you want | Technology News\n(HT Tech) - Hindustan Times",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMDljQm1JM1NTQUdNSzBPWjJQR0FwQi1qTjRMRFlmOFBZX0ItcC0xdjhSQldYbnRmekpvQ3hNSlE2STRoV3BjSGI5ZUt5YWFWLTRuX3VUdXJoYTBVV09ENXhUeFZkY1h2VGlCZGRwaV",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMDljQm1JM1NTQUdNSzBPWjJQR0FwQi1qTjRMRFlmOFBZX0ItcC0xdjhSQldYbnRmekpvQ3hNSlE2STRoV3BjSGI5ZUt5YWFWLTRuX3VUdXJoYTBVV09ENXhUeFZkY1h2VGlCZGRwaVFNTTk1ZUhMSzhOSm1seEYxUXExZHhyM0dvcWl5aUJlQ1p5SlB4Q05zVVBVQUE5RkRiQ3lwM3Rta0F1UkdIRmlvZGpEckctaUJxVXVMeVNPS2NucEt1bEJwdzdrdXh3MUJzaVROdTB6bS1KWUlwNFNReWxJaVg1ajVFSzRFdjZFaVJLSnPSAfgBQVVfeXFMT3RCcVA2M0Ryck5SbnZOZkpvOUVoZ2l5NDZ3My1CLUZZeHdJTFZPZEJjdzZWZmF2ZWpQUWlibTF3WWFqcFdFNkxUdV96M3VoT1doamw3Z3ZvektLSldJcmQ5T2ZwaXNUdFY5WHhqNjFCZzBiSW9YR3NvOXJDb3psa3h5cFhiM2JISFFXdmNDWHJ1dWtra1EwcVVFQUJzbTdyUjM2cWs0VmVNYlRhWmNkSTEzdkpYckhPNFY4SVg4RWlxbHZtTXhDZmZITFRHbVJCMEg0U1R4Ri03aGN4V05hTkVTTlZ5REdqWGZEOFpBUTZzd2xpc3FpdXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "samsung_elec-2026-12-11-001",
     "date": "2026-12-11",
     "companies": [
@@ -963,6 +1113,24 @@
       {
         "name": "lg_display",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xcG1GWXBkREhqTG1RczZ0ajlKc21iRmI3Vk9oc0NPbHRoRFRXUFZwYXJmcXA0Y3V6dm43Q2NUX19wNF9FMl9uTUlURTlhbURuLUNYWkpRa3d2WHFlcUFVM01wOG52WHltTkd1VUs3ZXRoSmphX1FjOE5YNEsxZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "corning-2026-12-09-015",
+    "date": "2026-12-09",
+    "companies": [
+      "corning"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Here is Why Investors Should Not Ignore Corning’s (GLW) Hidden Semiconductor Supply Chain Role - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNbS04Y1hTbGFZdlItdTVVbWpKMEo5dmVBQ1RLY0RzYzc3Ul9pd2NaUTVORXZ1ZmZsamN6VmZtRkhBNDNVOWZkRnR1MTd4UTFZT3FzMWdQd29nNTNmTWVna3NUeFVITTIyS05rYnhfN3",
+    "sources": [
+      {
+        "name": "corning",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbS04Y1hTbGFZdlItdTVVbWpKMEo5dmVBQ1RLY0RzYzc3Ul9pd2NaUTVORXZ1ZmZsamN6VmZtRkhBNDNVOWZkRnR1MTd4UTFZT3FzMWdQd29nNTNmTWVna3NUeFVITTIyS05rYnhfN3ZFRmdrNmN3MXNmSXZ4blFqMXc5d3lVSmNfUlBraVZKbUo0VS1yQkJQREFENy0?oc=5",
         "type": "rss"
       }
     ]

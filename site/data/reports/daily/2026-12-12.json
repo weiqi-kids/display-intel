@@ -1,29 +1,229 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T01:09:42.326879Z",
-  "top_events": [],
+  "generated_at": "2026-12-12T23:42:02.294433Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "raydium-2026-12-12-006",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "DDI firms post November 2026 revenue growth on base effects as outlook remains tough",
+      "companies": [
+        "raydium",
+        "novatek"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.38
+      },
+      "source_url": "https://www.digitimes.com/news/a20261211PD230/revenue-2026-driver-ic-ddi-growth.html"
+    },
+    {
+      "rank": 2,
+      "event_id": "lg_elec-2026-12-12-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "LG Innotek reportedly ships PC CPU substrates to North American tech giant",
+      "companies": [
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261211VL217/lg-innotek-production-pc-cpu-fc-bga.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-12-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Universal Display Sees Big OLED Growth in Laptops and Tablets as Costs Rise - TradingView",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcXZ6cjBFczVtNkxMd2VQSTFNMW9CejQwbjhfNUtKdmtTcG1NUW9oQ2tYOVFZY2QwdkhrRXY5WTItYURXelAxeDU2NFRTRWUyRHI1M1czNVB3b054Tkc1VG5qb3UzVDVocGNHLThMc2hkVGI3eUFoUDUyYWNfUHFEWGhiNGt0SWcyWjdQZmVYVWU2RzEtVUJNd1FDLTZYV0dCWU1VOFVuN1ByekxpQ2drdXJHLThHNFJvaWxVTnlaYXVvQXpESWV1b2FXa3ZpSk40bFE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-12-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Technology spotlight: SEL's indium oxide OLED backplanes offer LTPS-class mobility using standard sputtering",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.oled-info.com/technology-spotlight-sels-indium-oxide-oled-backplanes-offer-ltps-class-mobility"
+    },
+    {
+      "rank": 5,
+      "event_id": "samsung_elec-2026-12-12-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Samsung, TSMC, Tesla compete for engineers in Texas",
+      "companies": [
+        "samsung_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html"
+    }
+  ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "oled_penetration": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.06,
+      "sentiment_7d_avg": null
+    },
+    "panel_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    },
+    "it_panel_demand": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    },
+    "mini_led": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 0,
+    "total_events": 8,
     "sentiment_distribution": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 0
+      "positive": 4,
+      "neutral": 2,
+      "negative": 2
     },
-    "top_companies": [],
-    "top_topics": []
+    "top_companies": [
+      {
+        "id": "lg_elec",
+        "count": 1
+      },
+      {
+        "id": "samsung_elec",
+        "count": 1
+      },
+      {
+        "id": "raydium",
+        "count": 1
+      },
+      {
+        "id": "novatek",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "oled_penetration",
+        "count": 2
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "mini_led",
+        "count": 2
+      },
+      {
+        "id": "panel_price",
+        "count": 1
+      },
+      {
+        "id": "it_panel_demand",
+        "count": 1
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 300,
-    "dup_title": 97,
-    "too_old": 137,
-    "gate1_blocked": 34,
-    "gate2_blocked": 15,
-    "passed": 17,
-    "pass_rate": "8.4%",
-    "gate2_block_rate": "7.4%",
+    "total_raw": 667,
+    "dup_title": 241,
+    "too_old": 307,
+    "gate1_blocked": 67,
+    "gate2_blocked": 26,
+    "passed": 26,
+    "pass_rate": "6.1%",
+    "gate2_block_rate": "6.1%",
     "gate2_samples": [
       "Is Corning Stock Outperforming the Dow? - Barchart.com",
       "Viavi vs. Corning: Which Optical Networking Stock is a Better Buy? - TradingView",
@@ -34,14 +234,18 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-12 無面板產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 8 則事件，焦點為LG電子、三星電子、Raydium Semiconductor相關動態：「DDI firms post November 2026 revenue growth on base effec...」。整體情緒偏正面，市場信心回溫。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
-        "level": "green"
+        "text": "DDI firms post November 2026 revenue growth on base effects as outlook remain...（法說會）",
+        "level": "red"
       },
       {
-        "text": "建議持續監控後續發展動態。",
+        "text": "LG Innotek reportedly ships PC CPU substrates to North American tech giant（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "OLED 滲透率持續受關注，產業趨勢帶動需求成長。",
         "level": "green"
       }
     ]

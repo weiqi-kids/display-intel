@@ -4,7 +4,7 @@
     "start": "2026-12-06",
     "end": "2026-12-12"
   },
-  "generated_at": "2026-12-12T01:09:42.415071Z",
+  "generated_at": "2026-12-12T23:42:02.401748Z",
   "highlights": [
     {
       "rank": 1,
@@ -25,28 +25,40 @@
   "anomalies_7d": [],
   "topic_7d_summary": {
     "oled_penetration": {
-      "this_week": 11,
+      "this_week": 13,
       "last_week": 9,
-      "week_over_week_change": "+22%",
-      "sentiment_this_week": 0.09
+      "week_over_week_change": "+44%",
+      "sentiment_this_week": 0.12
     },
     "mini_led": {
-      "this_week": 1,
+      "this_week": 3,
       "last_week": 4,
-      "week_over_week_change": "-75%",
-      "sentiment_this_week": 0.0
+      "week_over_week_change": "-25%",
+      "sentiment_this_week": 0.17
     },
     "earnings": {
-      "this_week": 11,
+      "this_week": 13,
       "last_week": 9,
-      "week_over_week_change": "+22%",
-      "sentiment_this_week": 0.41
+      "week_over_week_change": "+44%",
+      "sentiment_this_week": 0.36
     },
     "automotive_display": {
       "this_week": 1,
       "last_week": 1,
       "week_over_week_change": "N/A",
       "sentiment_this_week": 0.5
+    },
+    "panel_price": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": -0.5
+    },
+    "it_panel_demand": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": -0.5
     }
   },
   "company_7d_summary": {
@@ -66,8 +78,8 @@
       "rank": 5
     },
     "samsung_elec": {
-      "event_count": 8,
-      "sentiment_avg": 0.13,
+      "event_count": 9,
+      "sentiment_avg": 0.17,
       "rank": 1
     },
     "lg_display": {
@@ -76,17 +88,27 @@
       "rank": 3
     },
     "lg_elec": {
-      "event_count": 7,
-      "sentiment_avg": 0.0,
+      "event_count": 8,
+      "sentiment_avg": 0.06,
       "rank": 2
+    },
+    "raydium": {
+      "event_count": 1,
+      "sentiment_avg": -0.38,
+      "rank": 7
+    },
+    "novatek": {
+      "event_count": 1,
+      "sentiment_avg": -0.38,
+      "rank": 8
     }
   },
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 71,
+        "this": 80,
         "last": 89,
-        "change_pct": -20.2
+        "change_pct": -10.1
       }
     }
   },
@@ -108,7 +130,7 @@
     },
     {
       "date": "2026-12-09",
-      "event_count": 14,
+      "event_count": 15,
       "sentiment_avg": -0.02
     },
     {
@@ -123,24 +145,24 @@
     },
     {
       "date": "2026-12-12",
-      "event_count": 0,
-      "sentiment_avg": 0.0
+      "event_count": 8,
+      "sentiment_avg": 0.14
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-06 ~ 2026-12-12）共 71 則事件，重點為「H1 OLED Revenue: Samsung Display 45.6%, LG Disp...」。OLED 滲透率、法說會、Mini LED為本週焦點話題。",
+    "summary": "本週（2026-12-06 ~ 2026-12-12）共 80 則事件，重點為「H1 OLED Revenue: Samsung Display 45.6%, LG Disp...」。Raydium Semiconductor、Novatek Microelectronics情緒偏負面，建議留意相關風險。",
     "watchlist": [
+      {
+        "company": "Raydium Semiconductor",
+        "reason": "本週情緒偏負面（-0.4），共 1 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "Novatek Microelectronics",
+        "reason": "本週情緒偏負面（-0.4），共 1 則相關事件，需關注後續發展。"
+      },
       {
         "company": "康寧",
         "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
-      },
-      {
-        "company": "BOE Technology",
-        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
-      },
-      {
-        "company": "三星電子",
-        "reason": "本週出現 8 則相關事件，為高關注企業，動態頻繁。"
       }
     ]
   },
