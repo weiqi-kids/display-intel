@@ -1,0 +1,16 @@
+{
+  "total_raw": 300,
+  "dup_title": 97,
+  "no_date": 0,
+  "too_old": 137,
+  "gate1_fail": 34,
+  "gate2_fail": 15,
+  "passed": 17,
+  "gate2_samples": [
+    "Is Corning Stock Outperforming the Dow? - Barchart.com",
+    "Viavi vs. Corning: Which Optical Networking Stock is a Better Buy? - TradingView",
+    "Corning Is Down More Than 35% Since Early June, but $1,000 From Five Years Ago Is Still Worth More T",
+    "CANON INC (CAJFF) Stock Price and Data - Business Insider",
+    "Price to book forward of Canon Inc. – TSE:7751 - TradingView"
+  ]
+}
