@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T23:29:47.789036Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lg_display-2026-12-13-002",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "情緒極端",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display brings breakthrough 'robot face' to CES 2027, unveiling next-generation mobility display solutions - Ledger Dispatch",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPLUpkYWJleDVNTHZMNFBHNkgyRjhzTjQ1TmZWZUdYTUhSc1J1bTlhTFY3Yy1PcHVOekhhajBjTVNMRE5qc2FIVjRIbURlNWQzd3ZjV21lMExQZHY3bEpzbUI0M1NWbkZNcXNYVy1tb0hFYVF3WlNrbHlLOGt5QTFDa3B5ZzhrN1gtVjNQTFJ0UkUwOEZBSU1KaXVZT3hPZ2plNGxJQzVvWEU1R2ZyRzB0eThDR3VQN3hRYTVmLURvT0xESzJVZWNNMndUTVI2M0JJekFQYVZ1UHNzcVdXYkd0clZXRGxNWmRidnZibGM5M2VUdUlHY2gwbmxLVmRmUFdHNHdleUtISkNaelNwaU1idEE3dFJheFprV1ZRRTJaWUZleHFsejZHdElMYVNQLUhEUk5SUS1n?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "lg_display-2026-12-13-001",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display To Unveil Humanoid Robot Face Display At CES 2027 - Nasdaq",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDh4Z2hSUzlORkI2X3dCMzdxVlpjREI2ZXlyNWd0R2VuQ3FHUGFFbnprRGxyOVBZMVNLUWN1SEJNbXFQSmdsXzQ5dWsxWDNwdm8yVzZQUHNHYkdYMmVIUzJEVFBwSFZPeTB0Z1BJQzR1TWFYUGRRQmtqaEtiMjhJMDVDcVF4UjhiUzNleVQ4Zw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "lg_display-2026-12-13-003",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display Unveils Industry-First 'Robot Face' Display With Software-Controlled Expressions, to Debut at CES 2027 - BigGo Finance",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MdG85OXZ5SzNWandPb21jQjVCdnM5cHV0Z0RPXzg5X3RUc1FudXFuakpuNjhBSER5MHdJTlFZdTBudzhYOGJfT2VyTWFIVkRISlRZdU5aOXF6R0xjblVHbUhrZUdURGoxZVF5RWZPQVRoMTdjWmc?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "lg_display-2026-12-13-004",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display Unveils World’s First ‘Real-Face Display’ for Humanoid Robots - 더글로벌기빙뉴스",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qYndLXzA4QlVfSnhmYWc3WjZUY1VPMmswallYQklkOE9IM2poWWMxX3VBbElGUVhYV0Y0LXQzaThzNDRKMTBSZHhkRXVma2NmZWMtWg?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "lg_display-2026-12-13-005",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display to unveil humanoid robot 'Real Face Display' at CES 2027 - 헤럴드경제",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HYmExTlRoY0tqQWEtcGxLT1AyZURGX25JcE5wUm5SY2FvczhwUnZaa19rVkFSWHIwQ3VGZmpnYnIyRnRHMGdtek53Rm1YLVBXWDlKWFZuMA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "oled_penetration": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "lg_display",
+      "to": "lg_elec",
+      "relation": "supplier_customer",
+      "co_mention_count": 8,
+      "topics": [
+        "oled_penetration"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 11,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 10,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "lg_display",
+        "count": 8
+      },
+      {
+        "id": "lg_elec",
+        "count": 8
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "oled_penetration",
+        "count": 4
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 370,
+    "dup_title": 134,
+    "too_old": 175,
+    "gate1_blocked": 35,
+    "gate2_blocked": 15,
+    "passed": 11,
+    "pass_rate": "4.7%",
+    "gate2_block_rate": "6.4%",
+    "gate2_samples": [
+      "Is Corning Stock Outperforming the Dow? - Barchart.com",
+      "Corning Is Down More Than 35% Since Early June, but $1,000 From Five Years Ago Is Still Worth More T",
+      "David Truman Breon Obituary (2026) - Corning, NY - Haughey Funeral Home, Inc. - Legacy | Obituary",
+      "Price to book forward of Canon Inc. – TSE:7751 - TradingView",
+      "Canon Budget PowerShot DS126991 Expected Before Jan 18: Price, Specs and FCC Details - NEW CAMERA"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 11 則事件，焦點為LGD、LG電子相關動態：「LG Display brings breakthrough 'robot face' to CES 2027, ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "LG Display brings breakthrough 'robot face' to CES 2027, unveiling next-gener...",
+        "level": "red"
+      },
+      {
+        "text": "LG Display To Unveil Humanoid Robot Face Display At CES 2027 - Nasdaq",
+        "level": "red"
+      },
+      {
+        "text": "OLED 滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

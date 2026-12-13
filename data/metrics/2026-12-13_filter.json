@@ -1,0 +1,16 @@
+{
+  "total_raw": 370,
+  "dup_title": 134,
+  "no_date": 0,
+  "too_old": 175,
+  "gate1_fail": 35,
+  "gate2_fail": 15,
+  "passed": 11,
+  "gate2_samples": [
+    "Is Corning Stock Outperforming the Dow? - Barchart.com",
+    "Corning Is Down More Than 35% Since Early June, but $1,000 From Five Years Ago Is Still Worth More T",
+    "David Truman Breon Obituary (2026) - Corning, NY - Haughey Funeral Home, Inc. - Legacy | Obituary",
+    "Price to book forward of Canon Inc. – TSE:7751 - TradingView",
+    "Canon Budget PowerShot DS126991 Expected Before Jan 18: Price, Specs and FCC Details - NEW CAMERA"
+  ]
+}
