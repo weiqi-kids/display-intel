@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:27:37.499101Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lg_display-2026-12-15-001",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display to Unveil Humanoid Robot Face Display at CES - THE ELEC, Korea Electronics Industry Media",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLZ09sRjE5MFJPQnJBZFItbVNQWE5Lck5OSE9NMFV3UUhWUWs1c3dyY3JsN0taMVh0Q0dfTjNHaGllLVN3YXNtVkJsNzZTUXJqdGJweE5EY082d3d5TnZnaFVzQk13TmM?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-15-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Taiwan-based Hu Lane targets double-digit 2027 growth as ADAS connector demand accelerates",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261215PD205/hu-lane-2027-growth-revenue-adas.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-15-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Panasonic abandons Blue Yonder IPO to prioritize AI integration, profitability",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261215PD201/panasonic-supply-chain-business-software-equipment.html"
+    },
+    {
+      "rank": 4,
+      "event_id": "samsung_elec-2026-12-15-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Samsung Foundry's No. 2 lead shrinks to 0.3pp in 3Q26, SMIC closes in",
+      "companies": [
+        "samsung_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "panel_price",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261215VL201/samsung-smic-samsung-foundry-revenue-2nm.html"
+    },
+    {
+      "rank": 5,
+      "event_id": "samsung_elec-2026-12-15-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Broadcom, Toppan plan Singapore glass substrate pilot line for 2027",
+      "companies": [
+        "samsung_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261215PD217/broadcom-glass-substrate-toppan-2027-ast.html"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    },
+    "panel_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "samsung_elec",
+        "count": 3
+      },
+      {
+        "id": "lg_display",
+        "count": 1
+      },
+      {
+        "id": "lg_elec",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "panel_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 379,
+    "dup_title": 130,
+    "too_old": 186,
+    "gate1_blocked": 34,
+    "gate2_blocked": 16,
+    "passed": 13,
+    "pass_rate": "5.2%",
+    "gate2_block_rate": "6.4%",
+    "gate2_samples": [
+      "Is Corning Stock Outperforming the Dow? - Yahoo Finance",
+      "Price to book forward of Canon Inc. – TSE:7751 - TradingView",
+      "LG Display Co., Ltd. Record Date for Voting Rights - Nasdaq",
+      "LG Is Adding Screens to Robots to Make Them Seem 'Human' - Gizmodo",
+      "LG Display’s Real Face Adds Software-Driven Expressions to Humanoids - Unite.AI"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為三星電子、LGD、LG電子相關動態：「LG Display to Unveil Humanoid Robot Face Display at CES -...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "LG Display to Unveil Humanoid Robot Face Display at CES - THE ELEC, Korea Ele...",
+        "level": "red"
+      },
+      {
+        "text": "Taiwan-based Hu Lane targets double-digit 2027 growth as ADAS connector deman...（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "面板價格話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,5 +1,251 @@
 [
   {
+    "id": "lg_display-2026-12-15-001",
+    "date": "2026-12-15",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "LG Display to Unveil Humanoid Robot Face Display at CES - THE ELEC, Korea Electronics Industry Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLZ09sRjE5MFJPQnJBZFItbVNQWE5Lck5OSE9NMFV3UUhWUWs1c3dyY3JsN0taMVh0Q0dfTjNHaGllLVN3YXNtVkJsNzZTUXJqdGJweE5EY082d3d5TnZnaFVzQk13TmM?oc=5\" targ",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLZ09sRjE5MFJPQnJBZFItbVNQWE5Lck5OSE9NMFV3UUhWUWs1c3dyY3JsN0taMVh0Q0dfTjNHaGllLVN3YXNtVkJsNzZTUXJqdGJweE5EY082d3d5TnZnaFVzQk13TmM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-15-002",
+    "date": "2026-12-15",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Broadcom, Toppan plan Singapore glass substrate pilot line for 2027",
+    "summary": "Broadcom and Japanese materials manufacturer Toppan reportedly plan to launch a semiconductor glass substrate pilot production line in Singapore in 2027, targeting growing demand for next-generation a",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261215PD217/broadcom-glass-substrate-toppan-2027-ast.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-15-003",
+    "date": "2026-12-15",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Samsung SDI secures 10GWh US energy storage battery order",
+    "summary": "Samsung SDI secured a US energy storage system (ESS) battery contract worth more than KRW3 trillion (about US$2 billion) and began preparing production at its StarPlus Energy plant in Kokomo, Indiana.",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261215PD206/samsung-sdi-production-materials-plant-tesla.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-004",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Taiwan-based Hu Lane targets double-digit 2027 growth as ADAS connector demand accelerates",
+    "summary": "Taiwan-based automotive part manufacturer Hu Lane expects revenue growth to exceed 2026 levels in 2027 as shipments of advanced driver assistance system (ADAS) high-frequency connectors, intelligent e",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261215PD205/hu-lane-2027-growth-revenue-adas.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-005",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Panasonic abandons Blue Yonder IPO to prioritize AI integration, profitability",
+    "summary": "Panasonic Holdings withdrew plans on December 14 to publicly list its US-based supply chain software subsidiary Blue Yonder, choosing instead to focus on integrating the business with its equipment an",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261215PD201/panasonic-supply-chain-business-software-equipment.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-15-006",
+    "date": "2026-12-15",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Samsung Foundry's No. 2 lead shrinks to 0.3pp in 3Q26, SMIC closes in",
+    "summary": "Samsung Electronics' foundry revenue grew in the third quarter of 2026, yet it still lost ground. Revenue rose 5.2% quarter on quarter to US$3.43 billion, but its global market share slipped from 5.9%",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261215VL201/samsung-smic-samsung-foundry-revenue-2nm.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "canon-2026-12-14-001",
+    "date": "2026-12-14",
+    "companies": [
+      "canon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Canon’s Next Full-Frame Camera Could Ditch the Viewfinder to Hit a Sub-$1,500 Price - Canon Rumors",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQaVc5RHpQMVY0TFNuVlU5YjZDVXZsaUYzQVJVSGk3bG9HTkFndW5xdDBYNThlRjNiYTU2Z2ktNUJvdjNqWXhfX1hxVThaZjhfc0FFQ0hSZWozandrUDVMLU9Gb0ktclpVMEgyT3pxUm",
+    "sources": [
+      {
+        "name": "canon",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaVc5RHpQMVY0TFNuVlU5YjZDVXZsaUYzQVJVSGk3bG9HTkFndW5xdDBYNThlRjNiYTU2Z2ktNUJvdjNqWXhfX1hxVThaZjhfc0FFQ0hSZWozandrUDVMLU9Gb0ktclpVMEgyT3pxUmtJYVppUnJTNjhMMlZzRWM3U1pUNjBPdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-14-002",
+    "date": "2026-12-14",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "LG Display unveils Real-Face Display for humanoid robots ahead of CES 2027 - The Luxe Review",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPSTF5UmJZLUpHbjlZYk15Vnl1OTdXSU5yNURYMVM0N3BaX2FtWWpqZHJYYk1UU2wtSkFGd0pYOXh1RzEyRkpybUxGZlg1YUYtbGQyY2pVNzgyTkpVSHd4YjVRUzEyT0VIclo5SklzT1",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSTF5UmJZLUpHbjlZYk15Vnl1OTdXSU5yNURYMVM0N3BaX2FtWWpqZHJYYk1UU2wtSkFGd0pYOXh1RzEyRkpybUxGZlg1YUYtbGQyY2pVNzgyTkpVSHd4YjVRUzEyT0VIclo5SklzT1ctOTZZTlhxb193YW5TaTN2UUxmdkkybzd6MFhDc0lZYjJEVUx0NzVtUEhkTmpBNmNBTzRfMFZTTVdyOUNzRlBqMjJn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "csot-2026-12-14-003",
+    "date": "2026-12-14",
+    "companies": [
+      "csot",
+      "tcl"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "TCL CSOT's printed OLED panel reaches its first buyers in a new MSI monitor - Notebookcheck",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNTE5veERVSUpsdmpvQnVQYzFUZjl2WkVNZHdCR2NYUlFjeHRUX2d5RF83UUVCT1pzR09taFBtSUtkSHRmNER0VmtTLUxOZG1rOFlwNnh4cVZwLXJQdHQxNks3d3dBUDNxMk1hb29ucl",
+    "sources": [
+      {
+        "name": "csot",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTE5veERVSUpsdmpvQnVQYzFUZjl2WkVNZHdCR2NYUlFjeHRUX2d5RF83UUVCT1pzR09taFBtSUtkSHRmNER0VmtTLUxOZG1rOFlwNnh4cVZwLXJQdHQxNks3d3dBUDNxMk1hb29uclRmalZjTFUtZXUzWHdscEN0MmNoTGNoSE96R25NYU5KdkRzc3R4QjZWZkNQVm1rTnFyVkoyNlFEbVZGSUZ5OVVpNEk5WEF2ZW9xcjdxdA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "csot-2026-12-14-004",
+    "date": "2026-12-14",
+    "companies": [
+      "csot",
+      "tcl"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "MSI launches Pro Max OLED 271UPJW12 4K 120Hz monitor with TCL CSOT’s inkjet-printed panel - Gizmochina",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOZXhLb0oxUlI2VzNVRHhLNUVpdVd2bU1DY2NCdnBqNUIzMUg4LUVNWF84TDlRY1M2VDhVWWc5ZTZ3V0p5VkZhRmlwRXNUbWNOR0FEQ3o2ZE1keTZhNFFRa1dsbnIwRi03elg0emJHMk",
+    "sources": [
+      {
+        "name": "csot",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZXhLb0oxUlI2VzNVRHhLNUVpdVd2bU1DY2NCdnBqNUIzMUg4LUVNWF84TDlRY1M2VDhVWWc5ZTZ3V0p5VkZhRmlwRXNUbWNOR0FEQ3o2ZE1keTZhNFFRa1dsbnIwRi03elg0emJHMkwxVHdJWXZ2a3lZTVhoellmckRCUmFpVDVIaXBoZUI3bmlTWkRVMEJpY2h3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-005",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "New on OLED-Info: the OLED Audio Brief, the latest OLED news in a few minutes",
+    "summary": "<p>You can now listen to the OLED news on our website. The OLED Audio Brief is a short spoken summary of our latest stories, with a new edition every Monday and Thursday morning. You will find the pla",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/new-oled-info-oled-audio-brief-latest-oled-news-few-minutes",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-006",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "The 3 Best RGB Mini LED TVs of 2026 - RTINGS.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2a1R2bDJrNmRfZzYtcFNVa1JCVkJnY3ZQdFBWU0hrR0FxTTF0TDR4TmxhelhER1k2VmNxX2FZVVpwcmRPWHV4ZkpvbHB6NWR1bDZpdEFVbFcyWXF1aU5lTQ?oc=5\" target=\"_blan",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2a1R2bDJrNmRfZzYtcFNVa1JCVkJnY3ZQdFBWU0hrR0FxTTF0TDR4TmxhelhER1k2VmNxX2FZVVpwcmRPWHV4ZkpvbHB6NWR1bDZpdEFVbFcyWXF1aU5lTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-007",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "oled_penetration",
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
+    "summary": "<p>Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic light-emitting diode integration by fluidic self-assembly.” Abstract excerpt “Here we pre",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "lg_display-2026-12-13-001",
     "date": "2026-12-13",
     "companies": [

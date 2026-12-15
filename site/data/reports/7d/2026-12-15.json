@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-15",
+  "date_range": {
+    "start": "2026-12-09",
+    "end": "2026-12-15"
+  },
+  "generated_at": "2026-12-15T04:27:37.584824Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "lg_display-2026-12-13-002",
+      "date": "2026-12-13",
+      "title": "LG Display brings breakthrough 'robot face' to CES 2027, unveiling next-generation mobility display solutions - Ledger Dispatch",
+      "importance_score": 1.0
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "oled_penetration": {
+      "this_week": 13,
+      "last_week": 9,
+      "week_over_week_change": "+44%",
+      "sentiment_this_week": 0.04
+    },
+    "earnings": {
+      "this_week": 10,
+      "last_week": 12,
+      "week_over_week_change": "-17%",
+      "sentiment_this_week": 0.16
+    },
+    "panel_price": {
+      "this_week": 2,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": -0.25
+    },
+    "it_panel_demand": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": -0.5
+    },
+    "mini_led": {
+      "this_week": 2,
+      "last_week": 2,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.25
+    }
+  },
+  "company_7d_summary": {
+    "corning": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "lg_display": {
+      "event_count": 14,
+      "sentiment_avg": 0.07,
+      "rank": 2
+    },
+    "lg_elec": {
+      "event_count": 15,
+      "sentiment_avg": 0.1,
+      "rank": 1
+    },
+    "samsung_elec": {
+      "event_count": 8,
+      "sentiment_avg": 0.25,
+      "rank": 3
+    },
+    "boe": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "raydium": {
+      "event_count": 1,
+      "sentiment_avg": -0.38,
+      "rank": 6
+    },
+    "novatek": {
+      "event_count": 1,
+      "sentiment_avg": -0.38,
+      "rank": 7
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 84,
+        "last": 74,
+        "change_pct": 13.5
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-09",
+      "event_count": 15,
+      "sentiment_avg": -0.02
+    },
+    {
+      "date": "2026-12-10",
+      "event_count": 15,
+      "sentiment_avg": 0.1
+    },
+    {
+      "date": "2026-12-11",
+      "event_count": 22,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-12",
+      "event_count": 8,
+      "sentiment_avg": 0.14
+    },
+    {
+      "date": "2026-12-13",
+      "event_count": 11,
+      "sentiment_avg": 0.09
+    },
+    {
+      "date": "2026-12-14",
+      "event_count": 7,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 6,
+      "sentiment_avg": 0.25
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-09 ~ 2026-12-15）共 84 則事件，重點為「LG Display brings breakthrough 'robot face' to ...」。Raydium Semiconductor、Novatek Microelectronics情緒偏負面，建議留意相關風險。",
+    "watchlist": [
+      {
+        "company": "Raydium Semiconductor",
+        "reason": "本週情緒偏負面（-0.4），共 1 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "Novatek Microelectronics",
+        "reason": "本週情緒偏負面（-0.4），共 1 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "LGD",
+        "reason": "本週出現 14 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

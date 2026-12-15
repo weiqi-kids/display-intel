@@ -1,0 +1,16 @@
+{
+  "total_raw": 379,
+  "dup_title": 130,
+  "no_date": 0,
+  "too_old": 186,
+  "gate1_fail": 34,
+  "gate2_fail": 16,
+  "passed": 13,
+  "gate2_samples": [
+    "Is Corning Stock Outperforming the Dow? - Yahoo Finance",
+    "Price to book forward of Canon Inc. – TSE:7751 - TradingView",
+    "LG Display Co., Ltd. Record Date for Voting Rights - Nasdaq",
+    "LG Is Adding Screens to Robots to Make Them Seem 'Human' - Gizmodo",
+    "LG Display’s Real Face Adds Software-Driven Expressions to Humanoids - Unite.AI"
+  ]
+}
