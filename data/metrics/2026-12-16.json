@@ -1,29 +1,77 @@
 {
   "date": "2026-12-16",
-  "total_events": 4,
+  "total_events": 14,
   "by_company": {
     "lg_elec": {
-      "count": 1,
+      "count": 3,
       "sentiment_avg": 0.0
     },
     "samsung_elec": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    },
+    "corning": {
+      "count": 2,
+      "sentiment_avg": -0.5
+    },
+    "lg_display": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "boe": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "jdi": {
       "count": 1,
       "sentiment_avg": 0.0
     }
   },
   "by_topic": {
     "oled_penetration": {
-      "count": 1,
-      "sentiment_avg": -0.5
+      "count": 5,
+      "sentiment_avg": -0.1
     },
     "earnings": {
       "count": 1,
       "sentiment_avg": 0.5
+    },
+    "automotive_display": {
+      "count": 1,
+      "sentiment_avg": 0.0
     }
   },
   "baselines_used": {
     "companies": {},
     "topics": {}
   },
-  "supply_chain_activity": []
+  "supply_chain_activity": [
+    {
+      "from": "lg_display",
+      "to": "samsung_elec",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "oled_penetration"
+      ]
+    },
+    {
+      "from": "lg_elec",
+      "to": "samsung_elec",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "oled_penetration"
+      ]
+    },
+    {
+      "from": "lg_display",
+      "to": "lg_elec",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "oled_penetration"
+      ]
+    }
+  ]
 }

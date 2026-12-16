@@ -1,11 +1,11 @@
 {
-  "total_raw": 370,
-  "dup_title": 122,
+  "total_raw": 719,
+  "dup_title": 247,
   "no_date": 0,
-  "too_old": 173,
-  "gate1_fail": 42,
-  "gate2_fail": 19,
-  "passed": 14,
+  "too_old": 342,
+  "gate1_fail": 63,
+  "gate2_fail": 42,
+  "passed": 25,
   "gate2_samples": [
     "Viavi vs. Corning: Which Optical Networking Stock is a Better Buy? - TradingView",
     "Is Corning Stock Outperforming the Dow? - Yahoo Finance",

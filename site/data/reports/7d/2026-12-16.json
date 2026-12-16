@@ -4,7 +4,7 @@
     "start": "2026-12-10",
     "end": "2026-12-16"
   },
-  "generated_at": "2026-12-16T03:28:10.826393Z",
+  "generated_at": "2026-12-16T18:39:59.669012Z",
   "highlights": [
     {
       "rank": 1,
@@ -24,9 +24,9 @@
       "sentiment_this_week": 0.19
     },
     "oled_penetration": {
-      "this_week": 7,
+      "this_week": 11,
       "last_week": 15,
-      "week_over_week_change": "-53%",
+      "week_over_week_change": "-27%",
       "sentiment_this_week": 0.0
     },
     "panel_price": {
@@ -46,41 +46,62 @@
       "last_week": 1,
       "week_over_week_change": "+100%",
       "sentiment_this_week": 0.25
+    },
+    "automotive_display": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
     }
   },
   "company_7d_summary": {
     "samsung_elec": {
-      "event_count": 6,
-      "sentiment_avg": 0.33,
+      "event_count": 10,
+      "sentiment_avg": 0.2,
       "rank": 3
     },
     "lg_elec": {
-      "event_count": 11,
-      "sentiment_avg": 0.13,
+      "event_count": 13,
+      "sentiment_avg": 0.11,
       "rank": 1
     },
     "raydium": {
       "event_count": 1,
       "sentiment_avg": -0.38,
-      "rank": 4
+      "rank": 5
     },
     "novatek": {
       "event_count": 1,
       "sentiment_avg": -0.38,
-      "rank": 5
+      "rank": 6
     },
     "lg_display": {
-      "event_count": 9,
-      "sentiment_avg": 0.11,
+      "event_count": 11,
+      "sentiment_avg": 0.09,
       "rank": 2
+    },
+    "corning": {
+      "event_count": 2,
+      "sentiment_avg": -0.5,
+      "rank": 4
+    },
+    "boe": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "jdi": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
     }
   },
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 83,
+        "this": 94,
         "last": 66,
-        "change_pct": 25.8
+        "change_pct": 42.4
       }
     }
   },
@@ -107,7 +128,7 @@
     },
     {
       "date": "2026-12-14",
-      "event_count": 7,
+      "event_count": 8,
       "sentiment_avg": 0.0
     },
     {
@@ -117,12 +138,12 @@
     },
     {
       "date": "2026-12-16",
-      "event_count": 4,
-      "sentiment_avg": 0.0
+      "event_count": 14,
+      "sentiment_avg": -0.07
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-10 ~ 2026-12-16）共 83 則事件，重點為「LG Display brings breakthrough 'robot face' to ...」。Raydium Semiconductor、Novatek Microelectronics情緒偏負面，建議留意相關風險。",
+    "summary": "本週（2026-12-10 ~ 2026-12-16）共 94 則事件，重點為「LG Display brings breakthrough 'robot face' to ...」。康寧、Raydium Semiconductor情緒偏負面，建議留意相關風險。",
     "watchlist": [
       {
         "company": "Raydium Semiconductor",
@@ -133,8 +154,8 @@
         "reason": "本週情緒偏負面（-0.4），共 1 則相關事件，需關注後續發展。"
       },
       {
-        "company": "三星電子",
-        "reason": "本週出現 6 則相關事件，為高關注企業，動態頻繁。"
+        "company": "康寧",
+        "reason": "本週情緒偏負面（-0.5），共 2 則相關事件，需關注後續發展。"
       }
     ]
   },
