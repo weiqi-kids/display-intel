@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:28:10.728830Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-16-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Altek plans first-quarter 2027 mass production of 3-axis gimbal camera",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261216PD206/altek-camera-drones-business-production-2027.html"
+    },
+    {
+      "rank": 2,
+      "event_id": "lg_elec-2026-12-16-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "LG's Most Anticipated Display At CES 2027 Might Not Be A Smart TV - BGR",
+      "companies": [
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wcEo3SC00Q0U0YXB3QV9BQ2xUM3JEeUgtZUdObUVteWtoc3JVRVc1ME9jdmRXbE5YN2V0RTdSaV9wRVZsX29Fc2t1Z2MxVEVOZ3c3UnItcWc1N2p3ZEFsTTl2RzdGMVNkYWlycW5qdDIwdw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "samsung_elec-2026-12-16-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
+      "companies": [
+        "samsung_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.samsung.com/global/samsung-and-meritage-homes-partner-to-bring-samsung-appliances-to-new-homes-in-select-us-markets"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-16-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Visionox to light up its 8.6-Gen ViP maskless OLED line on December 20, aims to start mass production in 2027",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://www.oled-info.com/visionox-light-its-86-gen-vip-maskless-oled-line-december-20-aims-start-mass"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "oled_penetration": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 2,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "lg_elec",
+        "count": 1
+      },
+      {
+        "id": "samsung_elec",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "oled_penetration",
+        "count": 1
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 370,
+    "dup_title": 122,
+    "too_old": 173,
+    "gate1_blocked": 42,
+    "gate2_blocked": 19,
+    "passed": 14,
+    "pass_rate": "5.6%",
+    "gate2_block_rate": "7.7%",
+    "gate2_samples": [
+      "Viavi vs. Corning: Which Optical Networking Stock is a Better Buy? - TradingView",
+      "Is Corning Stock Outperforming the Dow? - Yahoo Finance",
+      "Canon U.S.A. Introduces the CX-G7400 Card & Badge Printer - The Cannata Report -",
+      "Price to book forward of Canon Inc. – TSE:7751 - TradingView",
+      "Himax Technologies, Inc. (HIMX) Stock Price, News, Quote & History - Yahoo! Finance Canada"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為LG電子、三星電子相關動態：「Altek plans first-quarter 2027 mass production of 3-axis ...」。主要關注主題為OLED 滲透率、法說會，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Altek plans first-quarter 2027 mass production of 3-axis gimbal camera（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "LG's Most Anticipated Display At CES 2027 Might Not Be A Smart TV - BGR",
+        "level": "green"
+      },
+      {
+        "text": "OLED 滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

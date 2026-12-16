@@ -1,5 +1,77 @@
 [
   {
+    "id": "lg_elec-2026-12-16-001",
+    "date": "2026-12-16",
+    "companies": [
+      "lg_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "LG's Most Anticipated Display At CES 2027 Might Not Be A Smart TV - BGR",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE4wcEo3SC00Q0U0YXB3QV9BQ2xUM3JEeUgtZUdObUVteWtoc3JVRVc1ME9jdmRXbE5YN2V0RTdSaV9wRVZsX29Fc2t1Z2MxVEVOZ3c3UnItcWc1N2p3ZEFsTTl2RzdGMVNkYWlycW5qdD",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wcEo3SC00Q0U0YXB3QV9BQ2xUM3JEeUgtZUdObUVteWtoc3JVRVc1ME9jdmRXbE5YN2V0RTdSaV9wRVZsX29Fc2t1Z2MxVEVOZ3c3UnItcWc1N2p3ZEFsTTl2RzdGMVNkYWlycW5qdDIwdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-16-002",
+    "date": "2026-12-16",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
+    "summary": "Samsung Electronics today announced that it has entered into a strategic partnership with Meritage Homes Corporation, one of the largest homebuilders in the United States. Samsung will be the exclusiv",
+    "sources": [
+      {
+        "name": "samsung_elec",
+        "url": "https://news.samsung.com/global/samsung-and-meritage-homes-partner-to-bring-samsung-appliances-to-new-homes-in-select-us-markets",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-16-003",
+    "date": "2026-12-16",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "negative",
+    "title": "Visionox to light up its 8.6-Gen ViP maskless OLED line on December 20, aims to start mass production in 2027",
+    "summary": "<p>Visionox announced that it will hold a lighting ceremony for its 8.6-Gen V5 AMOLED production line in Hefei, China, on December 20. Visionox says that this will be the world's first 8.6-Gen AMOLED ",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/visionox-light-its-86-gen-vip-maskless-oled-line-december-20-aims-start-mass",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-16-004",
+    "date": "2026-12-16",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Altek plans first-quarter 2027 mass production of 3-axis gimbal camera",
+    "summary": "Altek expects to begin mass production of its 3-axis gimbal camera in the first quarter of 2027, with drone and robot imaging modules set to be its biggest growth drivers next year, vice president Ste",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261216PD206/altek-camera-drones-business-production-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "lg_display-2026-12-15-001",
     "date": "2026-12-15",
     "companies": [
@@ -107,6 +179,163 @@
       {
         "name": "digitimes_display",
         "url": "https://www.digitimes.com/news/a20261215VL201/samsung-smic-samsung-foundry-revenue-2nm.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-15-007",
+    "date": "2026-12-15",
+    "companies": [
+      "lg_elec",
+      "lg_display"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Asus becomes LG Display's top monitor OLED customer as shipments surge - digitimes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPRFpobkE3MEtXSGpzbWxGZUtJemZVLWg4dHB0ZVAwbjU5NTZrdnV5eFBSbUhjeFU2WXo1VFh4QjllZHN2ZjcxRnFuTktQUVpzWWJBTjhpTkVlSy1rbVBXTzVsQUQwazJJMDBRaWxZWl",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRFpobkE3MEtXSGpzbWxGZUtJemZVLWg4dHB0ZVAwbjU5NTZrdnV5eFBSbUhjeFU2WXo1VFh4QjllZHN2ZjcxRnFuTktQUVpzWWJBTjhpTkVlSy1rbVBXTzVsQUQwazJJMDBRaWxZWlhhUlNUWVlpRUZSaGREa1hhaUxpRUxhMEhRVjdoYVlFckhUUW8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-15-008",
+    "date": "2026-12-15",
+    "companies": [
+      "lg_elec"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "LG to showcase ‘breakthrough’ robot face display at CES - AV Magazine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQeW8tTjVqVTVvbE5JWDNaejVoQWVnVi1NX0Y4ZnVfbkI1ZmJjdDg5UzhQbkNrcTRuaTRfcFRZRE5sUVZXOXJzX3pzVDZTSUM4Z2FGM082VWd2b2JJOUh5b3BIbEZuYVVwdk56NzM0UD",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeW8tTjVqVTVvbE5JWDNaejVoQWVnVi1NX0Y4ZnVfbkI1ZmJjdDg5UzhQbkNrcTRuaTRfcFRZRE5sUVZXOXJzX3pzVDZTSUM4Z2FGM082VWd2b2JJOUh5b3BIbEZuYVVwdk56NzM0UDZpQkxCdmlrSUtROGFkVnk5MDVPSmdzRkQ3UXVnS05ITFVSQmMxTE5SYndVZXNOcktIYk9PSlc2QnBzX0gzQ3c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-15-009",
+    "date": "2026-12-15",
+    "companies": [
+      "lg_elec",
+      "lg_display"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "LG Display to unveil 'robot face' display for humanoid robots at CES 2027 - digitimes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNVlFFRElRSjVOLTVHOUhXZVhnZXl3QjlQU0xQUUN4Q1dwbHJvWVBsMkRxYk5VYjUwS29XbHRDRVZhWWotQ0x3ZWM5c01lOExlUmRaZ3d2RGZ3Q3dRekNaejlfdTVYNjE4RERBN2FPRH",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVlFFRElRSjVOLTVHOUhXZVhnZXl3QjlQU0xQUUN4Q1dwbHJvWVBsMkRxYk5VYjUwS29XbHRDRVZhWWotQ0x3ZWM5c01lOExlUmRaZ3d2RGZ3Q3dRekNaejlfdTVYNjE4RERBN2FPRHVPTjlzWDBnSGotc0JtNExCUGhHaFVDdWNnLTVEcERB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "csot-2026-12-15-010",
+    "date": "2026-12-15",
+    "companies": [
+      "csot",
+      "tcl"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "MSI's PRO MAX OLED 271UPJW12, the first monitor with TCL CSOT's inkjet printed OLED panel, goes on sale in China for $750 - OLED-Info",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0V3UnFUNVVFTFBWTlZfLWc2cDhpSHg5OEljUWRKV0V6SC0tdWxwY2tpVVpaSjlxc3lMTlFRYnJLT3VPZEFZbWliTWU3d0VmZHFQbDdybXFsdmZiRWhRQWxWUndaTEcyc0t4UjN4RX",
+    "sources": [
+      {
+        "name": "csot",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0V3UnFUNVVFTFBWTlZfLWc2cDhpSHg5OEljUWRKV0V6SC0tdWxwY2tpVVpaSjlxc3lMTlFRYnJLT3VPZEFZbWliTWU3d0VmZHFQbDdybXFsdmZiRWhRQWxWUndaTEcyc0t4UjN4RXRLWjNtUnVBY1dibURTVmd2ckhQSGJfVG1IRVdrczAxTUN4UktobVNwX0JpZ09wY2hpc0Fsd2N3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-15-011",
+    "date": "2026-12-15",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Beyond the Global Goals App: Young Leaders Turn Galaxy Users’ Support Into Real-World Change",
+    "summary": "Every day, Galaxy users turn a few spare moments into support for causes that matter. Through the Samsung Global Goals app, launched in partnership with the United Nations Development Programme (UNDP)",
+    "sources": [
+      {
+        "name": "samsung_elec",
+        "url": "https://news.samsung.com/global/beyond-the-global-goals-app-young-leaders-turn-galaxy-users-support-into-real-world-change",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "csot-2026-12-15-012",
+    "date": "2026-12-15",
+    "companies": [
+      "csot",
+      "tcl"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "MSI's PRO MAX OLED 271UPJW12, the first monitor with TCL CSOT's inkjet printed OLED panel, goes on sale in China for $750",
+    "summary": "<p>MSI started selling its <a href=\"https://www.oled-info.com/msi-pro-max-oled-271upjw12\">PRO MAX OLED 271UPJW12</a> in China - the first monitor to use TCL CSOT's inkjet printed OLED panel. The monit",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/msis-pro-max-oled-271upjw12-first-monitor-tcl-csots-inkjet-printed-oled-panel",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-013",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Researchers stack an OLED and a perovskite QD-LED to reach 35% efficiency in the near-infrared",
+    "summary": "<p>Researchers from China's Soochow University, with partners from Macau, Taiwan and Hong Kong, have developed a hybrid tandem device that stacks a near-infrared (NIR) OLED on top of a <a href=\"https:",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/researchers-stack-oled-and-perovskite-qd-led-reach-35-efficiency-near-infrared",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-014",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "oled_penetration",
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "Chip Industry Technical Paper Roundup: Dec. 15",
+    "summary": "<p>Gain-cell memory for 2.5D AI accelerators; low-k boron nitride dielectrics; wafer-scale RTL simulation; HBF for LLM inference; faster processing-using-DRAM;  microLED chiplet self-assembly; GPU har",
+    "sources": [
+      {
+        "name": "semi_engineering",
+        "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-15/",
         "type": "rss"
       }
     ]
@@ -449,6 +678,44 @@
       {
         "name": "google_news_mini_led",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObkZvdEM5cC14VXh4c25yYkFjQzN5VTlFVDJ5NUtZNkVRU09GZWdlTlN6eFY5YXg2a1AtTGVpQWZmazZXR2hkWEFCU3l0elAwNnQ5MFB5bWRMX1ZsYVRfZ0hUN18yVEdfZWoxVGNqaWRLVXAyTGgyOFprS2JmYkI4SVY2Q1h0SkV2WW5JWWNzNTBWd2xS?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-13-012",
+    "date": "2026-12-13",
+    "companies": [
+      "lg_elec",
+      "lg_display"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "LG Display brings breakthrough 'robot face' to CES 2027, unveiling next-generation mobility display solutions - PR Newswire",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxOem9wX2d3NzVUM1ZCZGtlZ3pReVJadWtZSi1SWkVwYk1BdkZUOVJXa201TkliWW9RMmRYZ0xrTGlTVTFvZTM1WGw1c2ZiYXNKMVhpUThhejZ1VG9HNTdVRjJqX1JMY0VOY21UbGo1cl",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOem9wX2d3NzVUM1ZCZGtlZ3pReVJadWtZSi1SWkVwYk1BdkZUOVJXa201TkliWW9RMmRYZ0xrTGlTVTFvZTM1WGw1c2ZiYXNKMVhpUThhejZ1VG9HNTdVRjJqX1JMY0VOY21UbGo1clJjeVdXWUFmbmU3eEoybGJzYlJaNFJPQzFkMmExYW5uRDVBY1Z1cXd3WGpLS0FMQ1dkWUlWZVc4Z0hvaFd3WU1obEwzd05ySFdDay1obVJKajFtbjgtVndVcWl3ekxpNUF5bC1QV0NlVFBsdHgyc085RzBFc2tyWW5vc3RaMEtXRVFxZHh1?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-13-013",
+    "date": "2026-12-13",
+    "companies": [
+      "lg_elec",
+      "lg_display"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "LG Display brings breakthrough 'robot face' to CES 2027, unveiling next-generation mobility display solutions - Yucaipa/Calimesa News Mirror",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugJBVV95cUxNUy1fejZhUUdVWDRsQ0ExanJuaVBxQm1kY0RlZUVtRjJaN2hoMFg5SmdiSGRQNDFXVGxleXk0MzZlMDFSZGVHU3BGWm9hVXhrTXhfTnRzZEYzb1VTa2tsOE1hVGhvUDhRNDAwNFJnTU",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNUy1fejZhUUdVWDRsQ0ExanJuaVBxQm1kY0RlZUVtRjJaN2hoMFg5SmdiSGRQNDFXVGxleXk0MzZlMDFSZGVHU3BGWm9hVXhrTXhfTnRzZEYzb1VTa2tsOE1hVGhvUDhRNDAwNFJnTUhuVHNvTFFIb1JVSE9RM19FbmNhT2NONFVWR0JUVFo2Mk5UcjUyTkY3OEFtZVVlUVJ5SzN5Y240QXNxaDZtb0lSWFU1dHl0YW1UYlE1S0U2ZU5Sand6NWQ5T1pmNDRTNjJHdUxCVkJoVlVhSDYtbVlBX3FoSUU3RDZabFdzanBRXzdpR1pIWTRHUm5ObjloM3NBZXBGVUVoSEFaRUhobkp5dmE1M1cyN2xCbXpGM2FCWExwYVRrQjI5eE9DX2FyeGdoeUtLU0JSZHUxZw?oc=5",
         "type": "rss"
       }
     ]

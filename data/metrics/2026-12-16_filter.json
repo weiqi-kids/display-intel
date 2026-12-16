@@ -1,0 +1,16 @@
+{
+  "total_raw": 370,
+  "dup_title": 122,
+  "no_date": 0,
+  "too_old": 173,
+  "gate1_fail": 42,
+  "gate2_fail": 19,
+  "passed": 14,
+  "gate2_samples": [
+    "Viavi vs. Corning: Which Optical Networking Stock is a Better Buy? - TradingView",
+    "Is Corning Stock Outperforming the Dow? - Yahoo Finance",
+    "Canon U.S.A. Introduces the CX-G7400 Card & Badge Printer - The Cannata Report -",
+    "Price to book forward of Canon Inc. – TSE:7751 - TradingView",
+    "Himax Technologies, Inc. (HIMX) Stock Price, News, Quote & History - Yahoo! Finance Canada"
+  ]
+}
