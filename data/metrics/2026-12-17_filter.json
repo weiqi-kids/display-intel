@@ -1,0 +1,16 @@
+{
+  "total_raw": 369,
+  "dup_title": 118,
+  "no_date": 0,
+  "too_old": 169,
+  "gate1_fail": 41,
+  "gate2_fail": 24,
+  "passed": 17,
+  "gate2_samples": [
+    "At US$102, Is It Time To Put Corning Incorporated (NYSE:GLW) On Your Watch List? - Moomoo",
+    "What Really Drove Corning Stock’s Five-Year Rise? - Trefis",
+    "Corning or Nokia: Which AI Fiber Buildout Play Will Outperform the Other? - 24/7 Wall St.",
+    "Kevin Sidney Newman Obituary (2026) - Corning, NY - Haughey Funeral Home, Inc. - Legacy | Obituary",
+    "Corning Chief Tech. Officer Amin Sells 27,806 Shares - StockTitan"
+  ]
+}
