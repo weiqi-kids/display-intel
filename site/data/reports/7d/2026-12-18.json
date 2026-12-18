@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-18",
+  "date_range": {
+    "start": "2026-12-12",
+    "end": "2026-12-18"
+  },
+  "generated_at": "2026-12-18T14:41:41.234667Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "lg_display-2026-12-13-002",
+      "date": "2026-12-13",
+      "title": "LG Display brings breakthrough 'robot face' to CES 2027, unveiling next-generation mobility display solutions - Ledger Dispatch",
+      "importance_score": 1.0
+    },
+    {
+      "type": "sentiment_reversal",
+      "subject": "earnings",
+      "subject_type": "topic",
+      "this_week_sentiment": -0.03,
+      "last_week_sentiment": 0.41,
+      "delta": -0.44,
+      "rank": 2
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "oled_penetration": {
+      "this_week": 21,
+      "last_week": 12,
+      "week_over_week_change": "+75%",
+      "sentiment_this_week": -0.05
+    },
+    "earnings": {
+      "this_week": 13,
+      "last_week": 11,
+      "week_over_week_change": "+18%",
+      "sentiment_this_week": -0.03
+    },
+    "panel_price": {
+      "this_week": 2,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": -0.25
+    },
+    "it_panel_demand": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": -0.5
+    },
+    "mini_led": {
+      "this_week": 2,
+      "last_week": 1,
+      "week_over_week_change": "+100%",
+      "sentiment_this_week": 0.25
+    },
+    "automotive_display": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "lg_elec": {
+      "event_count": 20,
+      "sentiment_avg": 0.05,
+      "rank": 1
+    },
+    "samsung_elec": {
+      "event_count": 17,
+      "sentiment_avg": 0.09,
+      "rank": 2
+    },
+    "raydium": {
+      "event_count": 1,
+      "sentiment_avg": -0.38,
+      "rank": 5
+    },
+    "novatek": {
+      "event_count": 1,
+      "sentiment_avg": -0.38,
+      "rank": 6
+    },
+    "lg_display": {
+      "event_count": 14,
+      "sentiment_avg": 0.03,
+      "rank": 3
+    },
+    "corning": {
+      "event_count": 2,
+      "sentiment_avg": -0.5,
+      "rank": 4
+    },
+    "boe": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "jdi": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "csot": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "tcl": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 86,
+        "last": 76,
+        "change_pct": 13.2
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-12",
+      "event_count": 8,
+      "sentiment_avg": 0.14
+    },
+    {
+      "date": "2026-12-13",
+      "event_count": 14,
+      "sentiment_avg": 0.29
+    },
+    {
+      "date": "2026-12-14",
+      "event_count": 8,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 15,
+      "sentiment_avg": 0.17
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 16,
+      "sentiment_avg": -0.06
+    },
+    {
+      "date": "2026-12-17",
+      "event_count": 16,
+      "sentiment_avg": -0.12
+    },
+    {
+      "date": "2026-12-18",
+      "event_count": 9,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-12 ~ 2026-12-18）共 86 則事件，重點為「LG Display brings breakthrough 'robot face' to ...」。康寧、Raydium Semiconductor情緒偏負面，建議留意相關風險。",
+    "watchlist": [
+      {
+        "company": "Raydium Semiconductor",
+        "reason": "本週情緒偏負面（-0.4），共 1 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "Novatek Microelectronics",
+        "reason": "本週情緒偏負面（-0.4），共 1 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "康寧",
+        "reason": "本週情緒偏負面（-0.5），共 2 則相關事件，需關注後續發展。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

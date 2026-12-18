@@ -1,5 +1,173 @@
 [
   {
+    "id": "samsung_elec-2026-12-18-001",
+    "date": "2026-12-18",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+    "summary": "Samsung Electronics today announced that Grand Theft Auto VI is now playable on Samsung Smart TVs through XBOX Cloud Gaming on Samsung Gaming Hub, making Samsung the first Smart TV brand to offer the ",
+    "sources": [
+      {
+        "name": "samsung_elec",
+        "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-18-002",
+    "date": "2026-12-18",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW",
+    "summary": "Samsung Electronics today announced a collaboration with NVIDIA to bring HDR10+ GAMING and HDR10+ ADAPTIVE to NVIDIA GeForce NOW, with plans to launch in the first half of 2027. GeForce NOW is NVIDIA’",
+    "sources": [
+      {
+        "name": "samsung_elec",
+        "url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-18-003",
+    "date": "2026-12-18",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Korea awards up to $14.9 million to SN Display's hybrid perovskite-OLED microdisplay project",
+    "summary": "<p>Korea's Ministry of SMEs and Startups has selected <a href=\"https://www.perovskite-info.com/sn-display\">SN Display</a> to lead the main research phase of a project to develop hybrid microdisplays, ",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/korea-awards-149-million-sn-displays-hybrid-perovskite-oled-microdisplay",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "csot-2026-12-18-004",
+    "date": "2026-12-18",
+    "companies": [
+      "csot",
+      "tcl"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "China's NITE ships an 8.6-Gen vacuum drying system for TCL CSOT's T8 inkjet printed OLED line",
+    "summary": "<p>China-based display equipment maker <a href=\"https://www.oled-info.com/nite\">NITE</a> (Wuhan National Innovation Technology Optoelectronics Equipment) has shipped an 8.6-Gen vacuum drying (VCD) sys",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/chinas-nite-ships-86-gen-vacuum-drying-system-tcl-csots-t8-inkjet-printed-oled",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-18-005",
+    "date": "2026-12-18",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Micron says it has no strategic memory deals with China-based customers",
+    "summary": "Micron Technology said it has no strategic customer agreements (SCAs) with China-based customers, as Chinese technology giants reportedly seek to reduce memory purchase commitments under multiyear con",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261218VL225/micron-earnings-2027-demand-samsung.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-18-006",
+    "date": "2026-12-18",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Exclusive: Darwin Precisions brings manufacturing expertise to biotech as MicroDoctor Biomedical OOC shipments take off",
+    "summary": "As the global healthcare industry accelerates its shift toward precision medicine, preventive medicine and new drug development, Darwin Precisions subsidiary MicroDoctor Biomedical is entering the bio",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261218PD224/healthcare-darwin-precisions-shipments-manufacturing-technology.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-18-007",
+    "date": "2026-12-18",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung says KV cache demand could rise 150% a year",
+    "summary": "Samsung Electronics expects demand for key-value (KV) cache capacity to rise 150% annually as artificial intelligence (AI) inference workloads become more complex, creating new opportunities for low-p",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-18-008",
+    "date": "2026-12-18",
+    "companies": [
+      "lg_elec",
+      "samsung_elec"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Samsung Electro-Mechanics, LG Innotek bet US$7.3 billion on AI chip substrates",
+    "summary": "In less than three months, Samsung Electro-Mechanics and LG Innotek have announced semiconductor substrate investments totaling about KRW9.78 trillion (approx. US$7.3 billion), betting on sustained de",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261218VL217/semco-lg-innotek-substrate-production-capacity.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-18-009",
+    "date": "2026-12-18",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Alibaba's AI model service revenue run rate tops CNY30 billion on HappyWan launch",
+    "summary": "Alibaba's annualized recurring revenue from AI models and application services has passed CNY30 billion (US$4.47 billion), meeting its target for the fiscal year ending March 2027 three months early, ",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261218VL202/alibaba-revenue-launch-qwen-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "lg_display-2026-12-17-001",
     "date": "2026-12-17",
     "companies": [
@@ -279,6 +447,24 @@
       {
         "name": "digitimes_display",
         "url": "https://www.digitimes.com/news/a20261217PD225/bytedance-revenue-chips-ceo-capacity.html?chid=10",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "auo-2026-12-17-016",
+    "date": "2026-12-17",
+    "companies": [
+      "auo"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Beyond Borders: The Reach Of Motorola Mobility LLC v. AU Optronics Corp. Et Al. - Legal 500",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcFhBNWw1QVB0VnE0V0FnRllKdUVsbURQSjBxUDRPNlR0Z3ZKMWZ0cnI0ZGhYZlB0SEVLMjBFZHYxU0dJZmsyMFFZMkQyRXlWeTdEbWJ0N3J0UWo5MU1zSnh6WVJRSGNYdmFHWndUVH",
+    "sources": [
+      {
+        "name": "auo",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcFhBNWw1QVB0VnE0V0FnRllKdUVsbURQSjBxUDRPNlR0Z3ZKMWZ0cnI0ZGhYZlB0SEVLMjBFZHYxU0dJZmsyMFFZMkQyRXlWeTdEbWJ0N3J0UWo5MU1zSnh6WVJRSGNYdmFHWndUVHdHNEo1eWpGMlN0MDBMOUgxYWV2QU90VVVnUjE3eVFnUXdVS1Y4RDNKeW9RakdPUGpwTFphMkRMTkpfYi1ILVZvcWs3ZVlZS3NNRzdEY2JiTU1wXzU0VUFRMWFtQnpSM1NiMGhrSGMwN2lIb1FZTlVnX2pxdThwQmpG?oc=5",
         "type": "rss"
       }
     ]
@@ -564,6 +750,24 @@
     ]
   },
   {
+    "id": "lg_elec-2026-12-16-016",
+    "date": "2026-12-16",
+    "companies": [
+      "lg_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "LG Shows Off Its 'Robot Face' Ahead Of CES 2027 — The Real-Face Display Tracks Eyes And Promises To Make Humanoids More 'Life-Like' - Roastbrief US",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQXzE5bzBPY1dUXzg4RlR0X2xHVGVhUlIyMUdwR196X3RtMVdpcG1VZ0w4bXJQNThlcFR5SGMtNUg0Tldjb3RPQnhaLUJkN2hQUzdSQjE2SGJveHRkbExuRXpWZW4wMjZvb2E3Y1U2Rk",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQXzE5bzBPY1dUXzg4RlR0X2xHVGVhUlIyMUdwR196X3RtMVdpcG1VZ0w4bXJQNThlcFR5SGMtNUg0Tldjb3RPQnhaLUJkN2hQUzdSQjE2SGJveHRkbExuRXpWZW4wMjZvb2E3Y1U2RkdYYnQ0MFE2TFluS3VtMElfb085NHA0UUY3MTg0elh0MVZmREJCN2VlWUxyMDRmaEdiaUtJLTFrcGlFdldINWgyUTZYR2wtcU95eFNBd2k5em8zUUtMV1lrR0poamN6MklHZ3Q0Y2NKT05QRDhvQUoyTUZB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "lg_display-2026-12-15-001",
     "date": "2026-12-15",
     "companies": [
@@ -828,6 +1032,24 @@
       {
         "name": "semi_engineering",
         "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-15/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-015",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Rumor: Apple may discontinue mini-LED MacBook Pro displays next fall, switch over to OLED displays for its high-end models - O’Grady’s PowerPage",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxONVdWT3pON1ljbmE2TUJJY3ZSYUFFc0liVlRBTXNLNXBBWUx6NzlHMU0yX19zd041X3NvMGI0MkhTVXlmY3RsaGQyUnRzTTdqQUdQUXVWUTZNdER3Q2ZPbVd2XzhqOE5fVXRZdGRqNl",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONVdWT3pON1ljbmE2TUJJY3ZSYUFFc0liVlRBTXNLNXBBWUx6NzlHMU0yX19zd041X3NvMGI0MkhTVXlmY3RsaGQyUnRzTTdqQUdQUXVWUTZNdER3Q2ZPbVd2XzhqOE5fVXRZdGRqNlhHS0Yzb1lvd2REUkpyMlFDQ1lGLUlFYmQySHhFeWdYelhGcWFrR3l5NWhYLXZ0YkVqeHJOLXNQTlVlRG9fX2U1MWtRcnh5UndNemZxR2c4NlQ1NktnVFhpaE5qNmJCd19kVGlSMEtxb1gzaEdnZnk4RQ?oc=5",
         "type": "rss"
       }
     ]

@@ -1,0 +1,16 @@
+{
+  "total_raw": 370,
+  "dup_title": 128,
+  "no_date": 0,
+  "too_old": 164,
+  "gate1_fail": 38,
+  "gate2_fail": 28,
+  "passed": 12,
+  "gate2_samples": [
+    "Corning climbs 6% amid broad market rally (GLW) - Seeking Alpha",
+    "At US$102, Is It Time To Put Corning Incorporated (NYSE:GLW) On Your Watch List? - Moomoo",
+    "What Really Drove Corning Stock’s Five-Year Rise? - Trefis",
+    "Corning or Nokia: Which AI Fiber Buildout Play Will Outperform the Other? - 24/7 Wall St.",
+    "Kevin Sidney Newman Obituary (2026) - Corning, NY - Haughey Funeral Home, Inc. - Legacy | Obituary"
+  ]
+}
