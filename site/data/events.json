@@ -1,5 +1,62 @@
 [
   {
+    "id": "lg_elec-2026-12-19-001",
+    "date": "2026-12-19",
+    "companies": [
+      "lg_elec",
+      "lg_display"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "LG Display unveils Real-Face Display, a screen designed to give robots expressive faces and natural eye contact - KarloBag.eu",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGZhS0tGSFZkTHFtbVg0Z1pwZFlaYm5GOWlhNkIxVDdXcURYR0pFanpVendaNGZZdkQtLUh2eHVBY0VSZURicVRYSTRIQXItcWVSdXYtRE5BQjU1UUVlQURZeTh5VHBXbEZibXh4d0",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGZhS0tGSFZkTHFtbVg0Z1pwZFlaYm5GOWlhNkIxVDdXcURYR0pFanpVendaNGZZdkQtLUh2eHVBY0VSZURicVRYSTRIQXItcWVSdXYtRE5BQjU1UUVlQURZeTh5VHBXbEZibXh4d0VJYlZuM0hnclVHLUhvZy1KbFJDNC1acDRiMnMzLWhDaXU3d29uOG1DLWk5U0txZm5JQ05ZQXpFbXRXV1lNaWJheGhqdGRIQmEyakhQRGNR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-19-002",
+    "date": "2026-12-19",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Samsung freezes pay for 600 executives as memory costs soar",
+    "summary": "Samsung Electronics will freeze the 2027 salaries of approximately 600 executives in its Device eXperience (DX) division as soaring memory chip prices squeeze profitability in its smartphone, televisi",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261218VL228/samsung-2027-production-operating-profit-2026.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-19-003",
+    "date": "2026-12-19",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "Samsung reportedly plans faster V8, V9 NAND amid V10 investment delays",
+    "summary": "Samsung Electronics is reportedly developing faster versions of its eighth- and ninth-generation NAND flash chips to meet demand for high-performance storage as large-scale investment in its next-gene",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261216VL219/samsung-nand-investment-equipment-technology.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "samsung_elec-2026-12-18-001",
     "date": "2026-12-18",
     "companies": [
@@ -163,6 +220,45 @@
       {
         "name": "digitimes_display",
         "url": "https://www.digitimes.com/news/a20261218VL202/alibaba-revenue-launch-qwen-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "corning-2026-12-18-010",
+    "date": "2026-12-18",
+    "companies": [
+      "corning"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Corning Incorporated (GLW) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2tiRUduS0o2LU4yc0pNVVlocjA3c1lGdTNMRnNXUE1kM0tlal9Icm1yWDlEWGJyU0ROUVl0SWNpaDJDWjY5NlVtbFVuVjVBaDRDX1RBT2Q0ZGJvaE5YWkhpRWhER1l6MG5mVWxRRl",
+    "sources": [
+      {
+        "name": "corning",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2tiRUduS0o2LU4yc0pNVVlocjA3c1lGdTNMRnNXUE1kM0tlal9Icm1yWDlEWGJyU0ROUVl0SWNpaDJDWjY5NlVtbFVuVjVBaDRDX1RBT2Q0ZGJvaE5YWkhpRWhER1l6MG5mVWxRRlNaSUE1dzF4MUxCQnhUbFhsQS14X0dBdEFhTGc2WjdJVkQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-18-011",
+    "date": "2026-12-18",
+    "companies": [
+      "samsung_elec",
+      "auo"
+    ],
+    "topics": [
+      "panel_price"
+    ],
+    "impact": "neutral",
+    "title": "Samsung sources 32-in LCD TV panels from CMO, AUO - Telecompaper",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQRGJWY0NuUXYxLUNvREttMFlMVjlmYVBXd3dQQlc1RnRMdHhrSHlTRkVEOG1XUlgyV3dXS3FMekEyYUtaaXB3T2JpYmpvZ2dXNF9senZnMW1Nd0NrU1NMcFpOMWlLSG03MmdBb0JaN3",
+    "sources": [
+      {
+        "name": "auo",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRGJWY0NuUXYxLUNvREttMFlMVjlmYVBXd3dQQlc1RnRMdHhrSHlTRkVEOG1XUlgyV3dXS3FMekEyYUtaaXB3T2JpYmpvZ2dXNF9senZnMW1Nd0NrU1NMcFpOMWlLSG03MmdBb0JaN3RMS2ZDVEFhbjAtYUFfRHBmOFdJUjNHc3QzRmMxMXJoQkhNRUlH?oc=5",
         "type": "rss"
       }
     ]
@@ -465,6 +561,27 @@
       {
         "name": "auo",
         "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcFhBNWw1QVB0VnE0V0FnRllKdUVsbURQSjBxUDRPNlR0Z3ZKMWZ0cnI0ZGhYZlB0SEVLMjBFZHYxU0dJZmsyMFFZMkQyRXlWeTdEbWJ0N3J0UWo5MU1zSnh6WVJRSGNYdmFHWndUVHdHNEo1eWpGMlN0MDBMOUgxYWV2QU90VVVnUjE3eVFnUXdVS1Y4RDNKeW9RakdPUGpwTFphMkRMTkpfYi1ILVZvcWs3ZVlZS3NNRzdEY2JiTU1wXzU0VUFRMWFtQnpSM1NiMGhrSGMwN2lIb1FZTlVnX2pxdThwQmpG?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-17-017",
+    "date": "2026-12-17",
+    "companies": [
+      "lg_elec",
+      "lg_display"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "据业内人士称，LG Display 在2026年的显示器OLED面板出货有望达150~160万块 - Webull",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VMGJjQm1KdkgwbjU0Ry1rUzdfcFRpSTF2NmVpclhfUHlpS2wwdjNHZGRocFVGaXdRd2ZEVEc3RDdQd21nYndZcUFxbnh1TXN5MjVaMkMxZkY?oc=5\" target=\"_blank\">据业内人士称，L",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VMGJjQm1KdkgwbjU0Ry1rUzdfcFRpSTF2NmVpclhfUHlpS2wwdjNHZGRocFVGaXdRd2ZEVEc3RDdQd21nYndZcUFxbnh1TXN5MjVaMkMxZkY?oc=5",
         "type": "rss"
       }
     ]
@@ -1050,6 +1167,24 @@
       {
         "name": "google_news_mini_led",
         "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONVdWT3pON1ljbmE2TUJJY3ZSYUFFc0liVlRBTXNLNXBBWUx6NzlHMU0yX19zd041X3NvMGI0MkhTVXlmY3RsaGQyUnRzTTdqQUdQUXVWUTZNdER3Q2ZPbVd2XzhqOE5fVXRZdGRqNlhHS0Yzb1lvd2REUkpyMlFDQ1lGLUlFYmQySHhFeWdYelhGcWFrR3l5NWhYLXZ0YkVqeHJOLXNQTlVlRG9fX2U1MWtRcnh5UndNemZxR2c4NlQ1NktnVFhpaE5qNmJCd19kVGlSMEtxb1gzaEdnZnk4RQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "auo-2026-12-15-016",
+    "date": "2026-12-15",
+    "companies": [
+      "auo"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Au Optronics Stock Price Forecast. Should You Buy AUOTY? - StockInvest.us",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE9qTnRXRmRsWERWZTM1X2pIczhWYmUwaTNvZEt1d0k5a1VYdF9LQ21QWjg4dkU1aGtBZXNZOFdMVnRQTFJMX0ZpVXFB?oc=5\" target=\"_blank\">Au Optronics Stock Price Fo",
+    "sources": [
+      {
+        "name": "auo",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9qTnRXRmRsWERWZTM1X2pIczhWYmUwaTNvZEt1d0k5a1VYdF9LQ21QWjg4dkU1aGtBZXNZOFdMVnRQTFJMX0ZpVXFB?oc=5",
         "type": "rss"
       }
     ]

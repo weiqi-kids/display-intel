@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:51:22.709628Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lg_elec-2026-12-19-001",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display unveils Real-Face Display, a screen designed to give robots expressive faces and natural eye contact - KarloBag.eu",
+      "companies": [
+        "lg_elec",
+        "lg_display"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGZhS0tGSFZkTHFtbVg0Z1pwZFlaYm5GOWlhNkIxVDdXcURYR0pFanpVendaNGZZdkQtLUh2eHVBY0VSZURicVRYSTRIQXItcWVSdXYtRE5BQjU1UUVlQURZeTh5VHBXbEZibXh4d0VJYlZuM0hnclVHLUhvZy1KbFJDNC1acDRiMnMzLWhDaXU3d29uOG1DLWk5U0txZm5JQ05ZQXpFbXRXV1lNaWJheGhqdGRIQmEyakhQRGNR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "samsung_elec-2026-12-19-002",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Samsung freezes pay for 600 executives as memory costs soar",
+      "companies": [
+        "samsung_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261218VL228/samsung-2027-production-operating-profit-2026.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "samsung_elec-2026-12-19-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Samsung reportedly plans faster V8, V9 NAND amid V10 investment delays",
+      "companies": [
+        "samsung_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261216VL219/samsung-nand-investment-equipment-technology.html"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 1,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "samsung_elec",
+        "count": 2
+      },
+      {
+        "id": "lg_elec",
+        "count": 1
+      },
+      {
+        "id": "lg_display",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 349,
+    "dup_title": 135,
+    "too_old": 143,
+    "gate1_blocked": 39,
+    "gate2_blocked": 25,
+    "passed": 7,
+    "pass_rate": "3.3%",
+    "gate2_block_rate": "11.7%",
+    "gate2_samples": [
+      "Corning climbs 6% amid broad market rally (GLW) - Seeking Alpha",
+      "At US$102, Is It Time To Put Corning Incorporated (NYSE:GLW) On Your Watch List? - Moomoo",
+      "What Really Drove Corning Stock’s Five-Year Rise? - Trefis",
+      "Corning or Nokia: Which AI Fiber Buildout Play Will Outperform the Other? - 24/7 Wall St.",
+      "Kevin Sidney Newman Obituary (2026) - Corning, NY - Haughey Funeral Home, Inc. - Legacy | Obituary"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為三星電子、LG電子、LGD相關動態：「LG Display unveils Real-Face Display, a screen designed t...」。主要關注主題為法說會，市場情緒中性。",
+    "signals": [
+      {
+        "text": "LG Display unveils Real-Face Display, a screen designed to give robots expres...",
+        "level": "red"
+      },
+      {
+        "text": "Samsung freezes pay for 600 executives as memory costs soar（法說會）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-19",
+  "date_range": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "generated_at": "2026-12-19T13:51:22.816341Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "lg_display-2026-12-13-002",
+      "date": "2026-12-13",
+      "title": "LG Display brings breakthrough 'robot face' to CES 2027, unveiling next-generation mobility display solutions - Ledger Dispatch",
+      "importance_score": 1.0
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "oled_penetration": {
+      "this_week": 19,
+      "last_week": 13,
+      "week_over_week_change": "+46%",
+      "sentiment_this_week": -0.08
+    },
+    "earnings": {
+      "this_week": 12,
+      "last_week": 13,
+      "week_over_week_change": "-8%",
+      "sentiment_this_week": 0.04
+    },
+    "panel_price": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "automotive_display": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "lg_display": {
+      "event_count": 15,
+      "sentiment_avg": 0.03,
+      "rank": 3
+    },
+    "lg_elec": {
+      "event_count": 20,
+      "sentiment_avg": 0.02,
+      "rank": 1
+    },
+    "samsung_elec": {
+      "event_count": 18,
+      "sentiment_avg": 0.08,
+      "rank": 2
+    },
+    "corning": {
+      "event_count": 2,
+      "sentiment_avg": -0.5,
+      "rank": 4
+    },
+    "boe": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "jdi": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "csot": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "tcl": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 85,
+        "last": 80,
+        "change_pct": 6.2
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-13",
+      "event_count": 14,
+      "sentiment_avg": 0.29
+    },
+    {
+      "date": "2026-12-14",
+      "event_count": 8,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 16,
+      "sentiment_avg": 0.16
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 16,
+      "sentiment_avg": -0.06
+    },
+    {
+      "date": "2026-12-17",
+      "event_count": 17,
+      "sentiment_avg": -0.12
+    },
+    {
+      "date": "2026-12-18",
+      "event_count": 11,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-19",
+      "event_count": 3,
+      "sentiment_avg": 0.17
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-13 ~ 2026-12-19）共 85 則事件，重點為「LG Display brings breakthrough 'robot face' to ...」。康寧情緒偏負面，建議留意相關風險。",
+    "watchlist": [
+      {
+        "company": "康寧",
+        "reason": "本週情緒偏負面（-0.5），共 2 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "LGD",
+        "reason": "本週出現 15 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "LG電子",
+        "reason": "本週出現 20 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
