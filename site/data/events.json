@@ -1,5 +1,63 @@
 [
   {
+    "id": "lg_display-2026-12-20-001",
+    "date": "2026-12-20",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "ANTGAMER ANT272TUE launches with LG Display’s RGB Stripe OLED panel - VideoCardz.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNZDVpdGlvczhoYnhsdlY4YS1uRnNzTlRzTVVqQ0pJVU5abnJkNHc5S1R1WkxXZWdveERTZ21QVkYySlNqS2tiX3FFek1vYVRMdkJMRlljRXVBRk1kYy1DTWxPdjl6NnBmdmd2RW5Wc3",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZDVpdGlvczhoYnhsdlY4YS1uRnNzTlRzTVVqQ0pJVU5abnJkNHc5S1R1WkxXZWdveERTZ21QVkYySlNqS2tiX3FFek1vYVRMdkJMRlljRXVBRk1kYy1DTWxPdjl6NnBmdmd2RW5Wc3o4TW1wU09XSkNCNU8yNTFwek9CMFJRR3JYNk1DeDFsZG8tbE9CZmZBSnRB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-20-002",
+    "date": "2026-12-20",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Kingwaytek eyes 2027 autonomous driving commercialization as new profit driver",
+    "summary": "Taiwan-based Kingwaytek Technology held an online investor conference on December 17, during which general manager San Huang said the company has spent a decade developing autonomous driving technolog",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261218PD222/autonomous-driving-online-kingwaytek-2027-profit.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-20-003",
+    "date": "2026-12-20",
+    "companies": [],
+    "topics": [
+      "oled_penetration",
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "Mini LED vs OLED in 2026: Which Display Is Better? - Memeburn",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lQ0NSVVZZQWlIZ0h4Z1k5endQSGYxMWEtSXZHR0NJSXJDcW1vQjhGUlhrQnVwY1hsUGduZlE4MXBEdHhXSzlUeXZEblBKTm8?oc=5\" target=\"_blank\">Mini LED vs OLED in ",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lQ0NSVVZZQWlIZ0h4Z1k5endQSGYxMWEtSXZHR0NJSXJDcW1vQjhGUlhrQnVwY1hsUGduZlE4MXBEdHhXSzlUeXZEblBKTm8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "lg_elec-2026-12-19-001",
     "date": "2026-12-19",
     "companies": [
@@ -52,6 +110,26 @@
       {
         "name": "digitimes_display",
         "url": "https://www.digitimes.com/news/a20261216VL219/samsung-nand-investment-equipment-technology.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tcl-2026-12-19-004",
+    "date": "2026-12-19",
+    "companies": [
+      "tcl"
+    ],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "TCL 115-Inch SQD-Mini LED TV and Monitor at CES 2027 - Hardware Busters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5lR3hSWFBjMGVjTnFwQkpPc2djY24yM3lwTnJ5VC1NV1d1MlRmeXFBTHI2NEpzeWdPdEg1MXZadi1zWGNTdEZnTGhTaU1rbnlXTTZmRVFHeUJrSDM1T2QyQ3lfa0kyeGQwUUMzU215aG",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lR3hSWFBjMGVjTnFwQkpPc2djY24yM3lwTnJ5VC1NV1d1MlRmeXFBTHI2NEpzeWdPdEg1MXZadi1zWGNTdEZnTGhTaU1rbnlXTTZmRVFHeUJrSDM1T2QyQ3lfa0kyeGQwUUMzU215aGhIV1NMajh0N1FJNDlvQQ?oc=5",
         "type": "rss"
       }
     ]
@@ -259,6 +337,27 @@
       {
         "name": "auo",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRGJWY0NuUXYxLUNvREttMFlMVjlmYVBXd3dQQlc1RnRMdHhrSHlTRkVEOG1XUlgyV3dXS3FMekEyYUtaaXB3T2JpYmpvZ2dXNF9senZnMW1Nd0NrU1NMcFpOMWlLSG03MmdBb0JaN3RMS2ZDVEFhbjAtYUFfRHBmOFdJUjNHc3QzRmMxMXJoQkhNRUlH?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "csot-2026-12-18-012",
+    "date": "2026-12-18",
+    "companies": [
+      "csot",
+      "tcl"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "China's NITE ships an 8.6-Gen vacuum drying system for TCL CSOT's T8 inkjet printed OLED line - OLED-Info",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPeWRuanhKQ0RZZU5YTFlwZVZQYkxaTTd5dGFucE1ERlNQZGo0OURuQ081WEdrQ3h4ZnFZbVJwb1lteFVTTDk4N1ViUUNma3dka2RoUEtjODNnTFdjM3pWbENTUFIxbTNFQXM5WDQzYm",
+    "sources": [
+      {
+        "name": "csot",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeWRuanhKQ0RZZU5YTFlwZVZQYkxaTTd5dGFucE1ERlNQZGo0OURuQ081WEdrQ3h4ZnFZbVJwb1lteFVTTDk4N1ViUUNma3dka2RoUEtjODNnTFdjM3pWbENTUFIxbTNFQXM5WDQzYmZaVjRBQXo4eFdtVFlsNEhaM1plc0N4Q3pkMF8zUTRVWTNRSlM3MzdFRlh1MkdZaVJsTEVWNk5Obw?oc=5",
         "type": "rss"
       }
     ]
