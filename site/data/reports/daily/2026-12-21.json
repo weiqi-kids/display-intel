@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T17:34:01.903447Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "samsung_elec-2026-12-21-005",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Spotlight on BOE - China's display giant, its 8.6-Gen OLED bet, and the long road into Apple's supply chain",
+      "companies": [
+        "samsung_elec",
+        "boe"
+      ],
+      "related": {
+        "customers": [
+          "samsung_elec"
+        ],
+        "suppliers": [
+          "boe"
+        ]
+      },
+      "topics": [
+        "oled_penetration",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.oled-info.com/spotlight-boe-chinas-display-giant-its-86-gen-oled-bet-and-long-road-apples"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-21-008",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Padauk fast-charging MCU shipments fuel 2026 revenue record",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.75
+      },
+      "source_url": "https://www.digitimes.com/news/a20261221PD232/2026-revenue-growth-mcu-shipments.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-21-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Lasertek eyes 30% revenue growth in 2027, CoWoS and TCV equipment orders gain momentum",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261221PD212/equipment-2027-revenue-growth-cowos.html"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-21-009",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "MA-tek to repatriate CNY80 million from Shanghai unit to fund high-end analysis equipment",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261221PD229/ma-tek-shanghai-testing-equipment-high-end.html"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-21-011",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Ledtech targets global food and beverage equipment market with cold-temperature lighting",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261218PD226/ledtech-led-packaging-equipment-2026.html"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "oled_penetration": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "panel_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "it_panel_demand": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.23,
+      "sentiment_7d_avg": null
+    },
+    "mini_led": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 14,
+    "sentiment_distribution": {
+      "positive": 6,
+      "neutral": 7,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "samsung_elec",
+        "count": 8
+      },
+      {
+        "id": "boe",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 7
+      },
+      {
+        "id": "oled_penetration",
+        "count": 4
+      },
+      {
+        "id": "panel_price",
+        "count": 1
+      },
+      {
+        "id": "it_panel_demand",
+        "count": 1
+      },
+      {
+        "id": "mini_led",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 369,
+    "dup_title": 131,
+    "too_old": 160,
+    "gate1_blocked": 36,
+    "gate2_blocked": 25,
+    "passed": 17,
+    "pass_rate": "7.1%",
+    "gate2_block_rate": "10.5%",
+    "gate2_samples": [
+      "Form 144 Corning Incorporated For: 21 December By Investing.com - Investing.com India",
+      "Corning climbs 6% amid broad market rally (GLW) - Seeking Alpha",
+      "What Really Drove Corning Stock’s Five-Year Rise? - Trefis",
+      "Corning or Nokia: Which AI Fiber Buildout Play Will Outperform the Other? - 24/7 Wall St.",
+      "At US$102, Is It Time To Put Corning Incorporated (NYSE:GLW) On Your Watch List? - Moomoo"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 14 則事件，焦點為三星電子、BOE Technology相關動態：「Spotlight on BOE - China's display giant, its 8.6-Gen OLE...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Spotlight on BOE - China's display giant, its 8.6-Gen OLED bet, and the long ...（OLED 滲透率、法說會）",
+        "level": "red"
+      },
+      {
+        "text": "Padauk fast-charging MCU shipments fuel 2026 revenue record（法說會）",
+        "level": "red"
+      },
+      {
+        "text": "OLED 滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

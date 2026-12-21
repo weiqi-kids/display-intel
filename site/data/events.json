@@ -1,5 +1,273 @@
 [
   {
+    "id": "samsung_elec-2026-12-21-001",
+    "date": "2026-12-21",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Samsung Display's QD-OLED panels pass UL's QuantumChroma color verification - OLED-Info",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQbGVXckxCNnpvM1NGcG9sT2RCbW5YYmVFVktaZzhua3ZzeUY0Yk1aZFZINVhwVXktbjJKUEkyWVBOaXFwZ2FxODkySFpuVkRENHRpc0w0RENNMGlwR1IyQmh5X1hacUotQko1RTRvT1",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbGVXckxCNnpvM1NGcG9sT2RCbW5YYmVFVktaZzhua3ZzeUY0Yk1aZFZINVhwVXktbjJKUEkyWVBOaXFwZ2FxODkySFpuVkRENHRpc0w0RENNMGlwR1IyQmh5X1hacUotQko1RTRvT1piWjRNaUdoMWZxVXROYjY3YVBDSDVXRUdXcGl1OFg3MUlmRjI1UnlxX3ctOWRDOW1i?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "boe-2026-12-21-002",
+    "date": "2026-12-21",
+    "companies": [
+      "boe"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Spotlight on BOE - China's display giant, its 8.6-Gen OLED bet, and the long road into Apple's supply chain - OLED-Info",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPbFZrTmlGdm5KbTBpMVZ5Z19Od1k4M3RPTUF2ZTdmdXc4V21PTHpVNTdrcURQV1liWHB0RUtvSVpVVjBXeVBoM085VUNtREEtT2o5blVFbnBVeWdBNUtXcFNzemVqVkc3el9lMkZMNm",
+    "sources": [
+      {
+        "name": "boe",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbFZrTmlGdm5KbTBpMVZ5Z19Od1k4M3RPTUF2ZTdmdXc4V21PTHpVNTdrcURQV1liWHB0RUtvSVpVVjBXeVBoM085VUNtREEtT2o5blVFbnBVeWdBNUtXcFNzemVqVkc3el9lMkZMNmYwME9IR0VUU1M2NmsyOEFnSzBTbjlHZVNaenNlM0VXLUhIS2h4U3RRejNMOUZQR3V1ejNR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-21-003",
+    "date": "2026-12-21",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung Unveils ‘The First Look 2027’ Teaser",
+    "summary": "Samsung Electronics today released a teaser video offering a glimpse of its upcoming TV lineup ahead of ‘The First Look 2027,’ its dedicated CES® 2027 showcase. The First Look will open with a press c",
+    "sources": [
+      {
+        "name": "samsung_elec",
+        "url": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-21-004",
+    "date": "2026-12-21",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration",
+      "it_panel_demand"
+    ],
+    "impact": "neutral",
+    "title": "Samsung Display's QD-OLED panels pass UL's QuantumChroma color verification",
+    "summary": "<p>Samsung Display announced that its <a href=\"https://www.oled-info.com/qd-oled\">QD-OLED</a> TV and monitor panels have passed UL Solutions' QuantumChroma verification. The program evaluates four asp",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/samsung-displays-qd-oled-panels-pass-uls-quantumchroma-color-verification",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-21-005",
+    "date": "2026-12-21",
+    "companies": [
+      "samsung_elec",
+      "boe"
+    ],
+    "topics": [
+      "oled_penetration",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Spotlight on BOE - China's display giant, its 8.6-Gen OLED bet, and the long road into Apple's supply chain",
+    "summary": "<p><a href=\"https://www.oled-info.com/boe-oled\">BOE Technology Group</a> is the world's largest display maker, and China's largest OLED producer by revenue and volume. It shipped around 150 million fl",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/spotlight-boe-chinas-display-giant-its-86-gen-oled-bet-and-long-road-apples",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-21-006",
+    "date": "2026-12-21",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Samsung's US HBM push stops short of DRAM fab",
+    "summary": "Samsung Electronics plans to manufacture high-bandwidth memory (HBM) base dies and expand advanced packaging capacity in Texas, but its latest US investment plan does not include a DRAM wafer fab, as ",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261221VL221/samsung-usa-investment-dram-hbm-fab.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-007",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Lasertek eyes 30% revenue growth in 2027, CoWoS and TCV equipment orders gain momentum",
+    "summary": "Laser processing equipment supplier Lasertek Taiwan said strong capacity expansion demand from wafer fabs and semiconductor packaging and testing companies has extended its order visibility through th",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261221PD212/equipment-2027-revenue-growth-cowos.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-008",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Padauk fast-charging MCU shipments fuel 2026 revenue record",
+    "summary": "Driven by rapid growth in rechargeable microcontroller unit (MCU) shipments, Padauk Technology expects its 2026 revenue to reach a record high. Its cumulative consolidated revenue for the first 11 mon",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261221PD232/2026-revenue-growth-mcu-shipments.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-009",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "MA-tek to repatriate CNY80 million from Shanghai unit to fund high-end analysis equipment",
+    "summary": "Semiconductor testing and analysis firm MA-tek is stepping up investment in advanced analysis technology and its global lab network. The board of its subsidiary, MA-tek Technology Testing (Shanghai), ",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261221PD229/ma-tek-shanghai-testing-equipment-high-end.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-21-010",
+    "date": "2026-12-21",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Samsung, SK Hynix chip spending to hit record US$90 billion in 2026",
+    "summary": "Samsung Electronics and SK Hynix are expected to spend a record of more than KRW120 trillion (approx. US$90 billion) on semiconductor facilities in 2026 as surging demand for artificial intelligence (",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261221VL219/samsung-sk-hynix-2026-investment-equipment.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-011",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Ledtech targets global food and beverage equipment market with cold-temperature lighting",
+    "summary": "Strong growth in its cold-temperature lighting business lifted LED packaging maker Ledtech's related revenue 66% year-over-year in January-November 2026. The company expects cold-temperature lighting ",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261218PD226/ledtech-led-packaging-equipment-2026.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-21-012",
+    "date": "2026-12-21",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Samsung, SK Hynix could post US$800 billion combined profit in 2027 profit",
+    "summary": "Samsung Electronics and SK Hynix are projected to generate a combined operating profit of KRW1,072.9 trillion (approx. US$800 billion) in 2027 as artificial intelligence (AI) investment drives memory ",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261218VL229/samsung-sk-hynix-dram-operating-profit-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-21-013",
+    "date": "2026-12-21",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "Samsung Display Bets $229M on Osram, Targets AI Glasses With Ultra-Small Micro LEDs - 뉴스1",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BTmY0MXRzTGhCVjBMczFrZzZfNmt0ZGxQMUk2VGhDYTB5SHhMQzNEOU9ybjljdTlhcmZfVnpFREVGaE9BcmJtZEhtSzRVa2RnNE5HY2RR?oc=5\" target=\"_blank\">Samsung Dis",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BTmY0MXRzTGhCVjBMczFrZzZfNmt0ZGxQMUk2VGhDYTB5SHhMQzNEOU9ybjljdTlhcmZfVnpFREVGaE9BcmJtZEhtSzRVa2RnNE5HY2RR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-014",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures",
+    "summary": "\n\t\t\t\t\t\t<p>ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half.</p>\n<p>",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "lg_display-2026-12-20-001",
     "date": "2026-12-20",
     "companies": [
@@ -363,6 +631,24 @@
     ]
   },
   {
+    "id": "jdi-2026-12-18-013",
+    "date": "2026-12-18",
+    "companies": [
+      "jdi"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Japan Display Inc. (1J4.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NSEJnek1xRnZtSTR4MWY4X052YU1feHRJbmhJTFktRzBJV2VTbXQwYnF4YURpdmpXbmU4cjNzVUU1Qml4cGxva0pDZTlrNENkSmE2WF80Q3gwSURmdktmbFdwbw?oc=5\" target=\"_",
+    "sources": [
+      {
+        "name": "jdi",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NSEJnek1xRnZtSTR4MWY4X052YU1feHRJbmhJTFktRzBJV2VTbXQwYnF4YURpdmpXbmU4cjNzVUU1Qml4cGxva0pDZTlrNENkSmE2WF80Q3gwSURmdktmbFdwbw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "lg_display-2026-12-17-001",
     "date": "2026-12-17",
     "companies": [
@@ -681,6 +967,47 @@
       {
         "name": "lg_display",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VMGJjQm1KdkgwbjU0Ry1rUzdfcFRpSTF2NmVpclhfUHlpS2wwdjNHZGRocFVGaXdRd2ZEVEc3RDdQd21nYndZcUFxbnh1TXN5MjVaMkMxZkY?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-17-018",
+    "date": "2026-12-17",
+    "companies": [
+      "lg_elec",
+      "lg_display"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "LG Display (KOSE:A034220) Shares Slid Even Though It Turned A Profit - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOaXNTWDNnZWJsVVFzT3NKd013bW5jZ1RHZUhCbURkdGxqcTZKTGUxdEJvVlBsR29POU93aldJVjREU3hHQ20xbXdsMWstYmtaRXhxZE80WGhzLWtpUnc1M1dJcUhQLVlWcm9VaTRJaE",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaXNTWDNnZWJsVVFzT3NKd013bW5jZ1RHZUhCbURkdGxqcTZKTGUxdEJvVlBsR29POU93aldJVjREU3hHQ20xbXdsMWstYmtaRXhxZE80WGhzLWtpUnc1M1dJcUhQLVlWcm9VaTRJaEw4aWgyUm5vdGt5ME8xek9vQmtVazVhYlFSTTRTMlZodFBUMTl2dFNrbFJobw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "boe-2026-12-17-019",
+    "date": "2026-12-17",
+    "companies": [
+      "boe"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "China's BOE Breaks South Korea's 99.9% OLED Monitor Monopoly with First-Ever Market Share - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5pXzU2TmF4V2thVXVSOE1Nc1ZUY3c2TFNLVnZwRENYOGFTRWxyOHBqUEZvaVVtYy1ZbFotUU1mWUYzT3FYOFhNX0p6VWJ6UzZoLTNKZGJxNlVOV3FMWC1JSDBfcjBvZHE4RmU4WVdvSW",
+    "sources": [
+      {
+        "name": "google_news_display",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pXzU2TmF4V2thVXVSOE1Nc1ZUY3c2TFNLVnZwRENYOGFTRWxyOHBqUEZvaVVtYy1ZbFotUU1mWUYzT3FYOFhNX0p6VWJ6UzZoLTNKZGJxNlVOV3FMWC1JSDBfcjBvZHE4RmU4WVdvSW5CQnZQSkE?oc=5",
         "type": "rss"
       }
     ]

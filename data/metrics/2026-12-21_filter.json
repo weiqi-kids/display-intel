@@ -1,0 +1,16 @@
+{
+  "total_raw": 369,
+  "dup_title": 131,
+  "no_date": 0,
+  "too_old": 160,
+  "gate1_fail": 36,
+  "gate2_fail": 25,
+  "passed": 17,
+  "gate2_samples": [
+    "Form 144 Corning Incorporated For: 21 December By Investing.com - Investing.com India",
+    "Corning climbs 6% amid broad market rally (GLW) - Seeking Alpha",
+    "What Really Drove Corning Stock’s Five-Year Rise? - Trefis",
+    "Corning or Nokia: Which AI Fiber Buildout Play Will Outperform the Other? - 24/7 Wall St.",
+    "At US$102, Is It Time To Put Corning Incorporated (NYSE:GLW) On Your Watch List? - Moomoo"
+  ]
+}
