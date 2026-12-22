@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:33:40.255136Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lg_display-2026-12-22-002",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Forget giant LCDs — LG Display’s ‘world’s largest’ 97-inch OLED TV panel for CES 2027 is 140% brighter and uses AI to cut costs - Tom's Guide",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [
+        "panel_price",
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQenE5dUYtbUlFUjlUTzk0SDJObTh4SFRSQWQ4bkNUNU1UYzNzVUlUMDE5R1dJYkV0OVp0QmRyckc5Z2RZTldDcmdlWUh6QW84dUxjblFNN0s3aEtzRTdtVF9BVlQ5Z3liYXdwRENMUWJwMUVON2JueGQwUG5QSVdkUFVTT0ZPT2NPM2p2YzVjclhJc0JfTlJRQ1NCSDJTcVRUZUltNTBCX0YzYzFQN1BuRHZuYlhhVHcyc1Nma0s4b0RlejlaX3poMEFTWXdNVXJjdjYxNE1rY3ljUm5KS0Q2UXREcXFYRTlUWVRzNUpxREJZOWJNVlAyQWpPNA?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "lg_display-2026-12-22-003",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display upgrades 97\" OLED, promises more affordable and even larger OLED TVs - FlatpanelsHD",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Zb1dpcVBQMlZqZHp2cUF6dkJxUlJ4akZwdUpXbmFDNzFqYnM2N05PU3JkbUJTNlVwdDJxd203NzBKTlZqMUE3Z0RGMWtlSjVBckhlVi1pVnJfbXY2TTFxLXhwb3BjZ1Z6RkRhOGhoazVVaklIdWNlNV93?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "lg_display-2026-12-22-004",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display Boosts 97-Inch OLED Brightness by 140% - THE ELEC, Korea Electronics Industry Media",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KZ3FuT1FSZFdFXzRXaGpWRHFVWjg5UzlHUnFsR01vME1fU05xLVlQbmJOMS1wTV93U3E0LUFGX3ZHXzJqSktwNTA2RGdqaTM0OEVfOGk0RUd4c2FLdzJmOHRpaGVzcGc?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "lg_display-2026-12-22-005",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display Unveils a 2027 97-Inch OLED TV Panel at CES, Claiming 140% More Brightness - Hardware Busters",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [
+        "panel_price",
+        "oled_penetration",
+        "automotive_display"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80SnZ2N3dFenRvV2pTajNHT2NXNnZybUYzdUl0WDdYeHZ4WE41a296MWUtdjJnSW5Calh0TTlVU2hpRDQ3ZG5lNXJrM2lPeWU3NUIyajNHMnhZUnliYmlVZnJhUDEwUEFseFFkM2lSekNfYVlLaUxNSg?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "lg_display-2026-12-22-006",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display to Unveil World's Largest 97-inch OLED TV Panel with Enhanced Brightness at CES 2027 - KITV",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [
+        "panel_price",
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNbXR1Z0Zwc1pWUXFRdUp6blE0TTdCcjk0Sk9BYXoyUE51ODd5ZHJmeUd5T1VyS0pmN0RiRklra29iSDhNeUxSOXpIbVB3S1BpZ0FtWE4tNTJaS2FaV0NidTB5dGRMRFBwVmZDRUI0czVKWThrWC01QkhmR0JaRjN3SFdKUXNrLXUzMlMxa0h4dzdfUXg2TkItdXFOQnlrZ2Qxdm91N3Q1X1JQRzNHSEFKNWZVc2wyOHY1QnJzNndhdEpRQzIxajg1OXA4Yi1zcWNtbVJXWVd0YVZyVGRrVkpBMVJMZFJpOXB4a1FfZzVLUWlUM0ZiczhWRjlhOEFkS0J0YlQtX0hRTzJ2akNuTElneWQ1SHVrQQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.33,
+      "sentiment_7d_avg": null
+    },
+    "panel_price": {
+      "today": 11,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.05,
+      "sentiment_7d_avg": null
+    },
+    "oled_penetration": {
+      "today": 19,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.03,
+      "sentiment_7d_avg": null
+    },
+    "automotive_display": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "mini_led": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "lg_display",
+      "to": "lg_elec",
+      "relation": "supplier_customer",
+      "co_mention_count": 18,
+      "topics": [
+        "automotive_display",
+        "panel_price",
+        "oled_penetration"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 31,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 28,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "lg_elec",
+        "count": 19
+      },
+      {
+        "id": "lg_display",
+        "count": 18
+      },
+      {
+        "id": "samsung_elec",
+        "count": 6
+      },
+      {
+        "id": "auo",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "oled_penetration",
+        "count": 19
+      },
+      {
+        "id": "panel_price",
+        "count": 11
+      },
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "automotive_display",
+        "count": 2
+      },
+      {
+        "id": "mini_led",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 370,
+    "dup_title": 122,
+    "too_old": 158,
+    "gate1_blocked": 37,
+    "gate2_blocked": 21,
+    "passed": 32,
+    "pass_rate": "12.9%",
+    "gate2_block_rate": "8.5%",
+    "gate2_samples": [
+      "Form 144 Corning Incorporated For: 21 December By Investing.com - Investing.com Nigeria",
+      "Corning climbs 6% amid broad market rally (GLW) - Seeking Alpha",
+      "Corning or Nokia: Which AI Fiber Buildout Play Will Outperform the Other? - 24/7 Wall St.",
+      "What Really Drove Corning Stock’s Five-Year Rise? - Trefis",
+      "Corning Incorporated (GLW80.BK) balance sheet - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 31 則事件，焦點為LG電子、LGD、三星電子相關動態：「Forget giant LCDs — LG Display’s ‘world’s largest’ 97-inc...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Forget giant LCDs — LG Display’s ‘world’s largest’ 97-inch OLED TV panel for ...（面板價格、OLED 滲透率）",
+        "level": "red"
+      },
+      {
+        "text": "LG Display upgrades 97\" OLED, promises more affordable and even larger OLED T...（OLED 滲透率）",
+        "level": "red"
+      },
+      {
+        "text": "面板價格話題出現 11 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

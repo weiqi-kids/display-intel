@@ -1,5 +1,634 @@
 [
   {
+    "id": "auo-2026-12-22-001",
+    "date": "2026-12-22",
+    "companies": [
+      "auo"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "AU Optronics stock rating cut to Underweight by Morgan Stanley on weak outlook - Investing.com Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeGhGNEdxMnI4NHNtLWFFT2RKOE1ZaHpRSkZfeXBsdm8taFI2dmpnT3JzeUstODBieThKbV8yTFBkdWtHeGZmOHNLbTVkUFE4VXlmbE9ndzNWTWFvejFHdTZsUlZYX0pGZmtuT1VLZT",
+    "sources": [
+      {
+        "name": "auo",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeGhGNEdxMnI4NHNtLWFFT2RKOE1ZaHpRSkZfeXBsdm8taFI2dmpnT3JzeUstODBieThKbV8yTFBkdWtHeGZmOHNLbTVkUFE4VXlmbE9ndzNWTWFvejFHdTZsUlZYX0pGZmtuT1VLZTIxa19iS0Zhdk0zMEo5aVFxOVVxVjAzaC1PV3MxbnhSSVpnNHN1X2g5NmljcUVHX080OWI2QVdlanlUQUFRczM1Z2lVRTJQd255dTFxM0E4djJtNzB3X2JKdUQ2WklleGlsRWd1M0JB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-002",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Forget giant LCDs — LG Display’s ‘world’s largest’ 97-inch OLED TV panel for CES 2027 is 140% brighter and uses AI to cut costs - Tom's Guide",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxQenE5dUYtbUlFUjlUTzk0SDJObTh4SFRSQWQ4bkNUNU1UYzNzVUlUMDE5R1dJYkV0OVp0QmRyckc5Z2RZTldDcmdlWUh6QW84dUxjblFNN0s3aEtzRTdtVF9BVlQ5Z3liYXdwRENMUW",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQenE5dUYtbUlFUjlUTzk0SDJObTh4SFRSQWQ4bkNUNU1UYzNzVUlUMDE5R1dJYkV0OVp0QmRyckc5Z2RZTldDcmdlWUh6QW84dUxjblFNN0s3aEtzRTdtVF9BVlQ5Z3liYXdwRENMUWJwMUVON2JueGQwUG5QSVdkUFVTT0ZPT2NPM2p2YzVjclhJc0JfTlJRQ1NCSDJTcVRUZUltNTBCX0YzYzFQN1BuRHZuYlhhVHcyc1Nma0s4b0RlejlaX3poMEFTWXdNVXJjdjYxNE1rY3ljUm5KS0Q2UXREcXFYRTlUWVRzNUpxREJZOWJNVlAyQWpPNA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-003",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display upgrades 97\" OLED, promises more affordable and even larger OLED TVs - FlatpanelsHD",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9Zb1dpcVBQMlZqZHp2cUF6dkJxUlJ4akZwdUpXbmFDNzFqYnM2N05PU3JkbUJTNlVwdDJxd203NzBKTlZqMUE3Z0RGMWtlSjVBckhlVi1pVnJfbXY2TTFxLXhwb3BjZ1Z6RkRhOGhoaz",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Zb1dpcVBQMlZqZHp2cUF6dkJxUlJ4akZwdUpXbmFDNzFqYnM2N05PU3JkbUJTNlVwdDJxd203NzBKTlZqMUE3Z0RGMWtlSjVBckhlVi1pVnJfbXY2TTFxLXhwb3BjZ1Z6RkRhOGhoazVVaklIdWNlNV93?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-004",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display Boosts 97-Inch OLED Brightness by 140% - THE ELEC, Korea Electronics Industry Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KZ3FuT1FSZFdFXzRXaGpWRHFVWjg5UzlHUnFsR01vME1fU05xLVlQbmJOMS1wTV93U3E0LUFGX3ZHXzJqSktwNTA2RGdqaTM0OEVfOGk0RUd4c2FLdzJmOHRpaGVzcGc?oc=5\" targ",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KZ3FuT1FSZFdFXzRXaGpWRHFVWjg5UzlHUnFsR01vME1fU05xLVlQbmJOMS1wTV93U3E0LUFGX3ZHXzJqSktwNTA2RGdqaTM0OEVfOGk0RUd4c2FLdzJmOHRpaGVzcGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-005",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration",
+      "automotive_display"
+    ],
+    "impact": "neutral",
+    "title": "LG Display Unveils a 2027 97-Inch OLED TV Panel at CES, Claiming 140% More Brightness - Hardware Busters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE80SnZ2N3dFenRvV2pTajNHT2NXNnZybUYzdUl0WDdYeHZ4WE41a296MWUtdjJnSW5Calh0TTlVU2hpRDQ3ZG5lNXJrM2lPeWU3NUIyajNHMnhZUnliYmlVZnJhUDEwUEFseFFkM2lSek",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80SnZ2N3dFenRvV2pTajNHT2NXNnZybUYzdUl0WDdYeHZ4WE41a296MWUtdjJnSW5Calh0TTlVU2hpRDQ3ZG5lNXJrM2lPeWU3NUIyajNHMnhZUnliYmlVZnJhUDEwUEFseFFkM2lSekNfYVlLaUxNSg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-006",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display to Unveil World's Largest 97-inch OLED TV Panel with Enhanced Brightness at CES 2027 - KITV",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgJBVV95cUxNbXR1Z0Zwc1pWUXFRdUp6blE0TTdCcjk0Sk9BYXoyUE51ODd5ZHJmeUd5T1VyS0pmN0RiRklra29iSDhNeUxSOXpIbVB3S1BpZ0FtWE4tNTJaS2FaV0NidTB5dGRMRFBwVmZDRUI0cz",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNbXR1Z0Zwc1pWUXFRdUp6blE0TTdCcjk0Sk9BYXoyUE51ODd5ZHJmeUd5T1VyS0pmN0RiRklra29iSDhNeUxSOXpIbVB3S1BpZ0FtWE4tNTJaS2FaV0NidTB5dGRMRFBwVmZDRUI0czVKWThrWC01QkhmR0JaRjN3SFdKUXNrLXUzMlMxa0h4dzdfUXg2TkItdXFOQnlrZ2Qxdm91N3Q1X1JQRzNHSEFKNWZVc2wyOHY1QnJzNndhdEpRQzIxajg1OXA4Yi1zcWNtbVJXWVd0YVZyVGRrVkpBMVJMZFJpOXB4a1FfZzVLUWlUM0ZiczhWRjlhOEFkS0J0YlQtX0hRTzJ2akNuTElneWQ1SHVrQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-007",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Hyundai Motor Securities Cuts South Korea's LG Display Price Target 27% to ₩12,000 (approximately $9), Citing Slowing OLED Growth - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBWT2FOWmJabThRTU9MV0kzd2lYa1d6QnNwd21TYkEtUEotTS1CVjQ3TTVVNWVwaFpsS2JEUXBEeEpjV2NEa2ctaXNKdU1xMkdpTVpYZjdkX3hHZXNtT0pOWWlSRXc1aFphYlJnbDUxUW",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWT2FOWmJabThRTU9MV0kzd2lYa1d6QnNwd21TYkEtUEotTS1CVjQ3TTVVNWVwaFpsS2JEUXBEeEpjV2NEa2ctaXNKdU1xMkdpTVpYZjdkX3hHZXNtT0pOWWlSRXc1aFphYlJnbDUxUWRvemhvdWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-008",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display to unveil a brighter, lower-cost 97-inch OLED TV panel at CES 2027 - OLED-Info",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ0NaaTJkOGo3OEZCLXA4MzRBT2FNWXBjT01LblE4eEotbDlHeVJyZ2xoTmtsNWh6U1J5YXF6YzREc09iRURleWtCRXNGX01IRW9sXzFKTFhOS2Y2YnlDRzhRNUtUMWdfZWE5U3M3Sl",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ0NaaTJkOGo3OEZCLXA4MzRBT2FNWXBjT01LblE4eEotbDlHeVJyZ2xoTmtsNWh6U1J5YXF6YzREc09iRURleWtCRXNGX01IRW9sXzFKTFhOS2Y2YnlDRzhRNUtUMWdfZWE5U3M3SlRnNm5WUVI4T0NwOTZCN2Jtb2dZd0RxZlU5aGhEUmhsbU42RkNtN1Y0Z093?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-009",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display to Unveil 97-Inch OLED TV Panel at CES 2027 - 조선일보",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLWNiaGp1dlk4dFVla0xyMF9xRDJET245VDJMWnVweUNNdnFRTEdpLVc1aXhRRnZSOTBuaEhCUHcwaXVEV3hpWGo4T0pCM3NnYzdPbzhqdGk3RkhKcXQySEs3ODdiN2lHNnNhem5wbV",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLWNiaGp1dlk4dFVla0xyMF9xRDJET245VDJMWnVweUNNdnFRTEdpLVc1aXhRRnZSOTBuaEhCUHcwaXVEV3hpWGo4T0pCM3NnYzdPbzhqdGk3RkhKcXQySEs3ODdiN2lHNnNhem5wbVMzTld2bWpIYzZCaTByRkRHM3RiZXZUOWVw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-010",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display Unveils 97-Inch OLED At CES - Businesskorea",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBTMThqQnVYUURabEFaUGZmZHo2YjVPWS1RY3FpWC1SUHlIa0xXVERDQmpyVU0xY1hKUE5ZWWRWVTlBeEMzWmJOTC1IUEw0MDhzUkNDYjFoUk5WVzFTa1dxaTVpVVhIemt2RnRoSlVBRF",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTMThqQnVYUURabEFaUGZmZHo2YjVPWS1RY3FpWC1SUHlIa0xXVERDQmpyVU0xY1hKUE5ZWWRWVTlBeEMzWmJOTC1IUEw0MDhzUkNDYjFoUk5WVzFTa1dxaTVpVVhIemt2RnRoSlVBRFZDTDRV?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-011",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display to unveil world's largest 97-inch OLED panel at CES 2027 - 헤럴드경제",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE93ZXVUQ3JudmtLbDhUZ0k4clVid3Z2LXRPVnlyQjVkYk53aTBTd1BmaWRPNkFhdXp5UTVQLVRwSkI1bm03V1cyZDVGd2ZWZ19VNktyNlJ3WQ?oc=5\" target=\"_blank\">LG Displa",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93ZXVUQ3JudmtLbDhUZ0k4clVid3Z2LXRPVnlyQjVkYk53aTBTd1BmaWRPNkFhdXp5UTVQLVRwSkI1bm03V1cyZDVGd2ZWZ19VNktyNlJ3WQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-012",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display to Unveil World's Largest 97-Inch OLED TV Panel at CES 2027 - 매일경제",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJeUJVUmViT1gtcG4wd045UFM0aC11dmRHV3pQVTZwUUxPeDVkVFFvX2Z4eWstSVBsVDVuQUxLRzFXNGZOdC16Q2t0ZjAyZ1ZWblZJ?oc=5\" target=\"_blank\">LG Display to U",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJeUJVUmViT1gtcG4wd045UFM0aC11dmRHV3pQVTZwUUxPeDVkVFFvX2Z4eWstSVBsVDVuQUxLRzFXNGZOdC16Q2t0ZjAyZ1ZWblZJ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-013",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display Unveils 97-Inch OLED Panel With AI-Cut Production Costs - Seoul Economic Daily",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPTjd5UGt1bEZaUHB3d0ZyVjZBREQ1TzB6blNlRWVFSHRaejlXRnk0UWxRbFFzd3lvbTg4OERDYjQ1OFhhOTByUk1Wank0bmozMFg3OXVtTVVKYUNnMHl1WjAwcHJrM2ptY3hmSFRiYn",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTjd5UGt1bEZaUHB3d0ZyVjZBREQ1TzB6blNlRWVFSHRaejlXRnk0UWxRbFFzd3lvbTg4OERDYjQ1OFhhOTByUk1Wank0bmozMFg3OXVtTVVKYUNnMHl1WjAwcHJrM2ptY3hmSFRiYnMzVk8zd0hyR05zeVcyTHdJMjVWaDlwVUZMMUFheXhaajRfal9pTHVR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-014",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display says its new 97-inch OLED TV panel is 140% brighter ahead of CES 2027 - Gizmo Times",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFB2cDl6OTNTQ1ZOLUZSTFllcUR2Z2wyU2ZjaFVPTlQwQWxtcWZLMkNLMTZ0dVgzM2JfbGdoM3ZiNk1EUW95Ung2UTBHZ2tKLXU2V2NyNERFNTJzNjRBNDd6S0J0LVQ5MWdfOU9YWVdLR1",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2cDl6OTNTQ1ZOLUZSTFllcUR2Z2wyU2ZjaFVPTlQwQWxtcWZLMkNLMTZ0dVgzM2JfbGdoM3ZiNk1EUW95Ung2UTBHZ2tKLXU2V2NyNERFNTJzNjRBNDd6S0J0LVQ5MWdfOU9YWVdLR1BSdk1iSWVsSnFn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-015",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price"
+    ],
+    "impact": "neutral",
+    "title": "LG Display to Unveil 97-Inch TV Panel with 140% Higher Brightness at CES - m.news.sbs.co.kr",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQbktVbHFYYkFCSlR1cmE5R250X3d0b1hqN1lmVi1wRW1FaFlBUE80TFFDWG5CWUNuYXZQeUY5WlBGcy0zSFg0TXNsLVFULUFacjFZTWlEYk12b2RnWUNveGtaTnhjTWRtRjZxTVlCSn",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbktVbHFYYkFCSlR1cmE5R250X3d0b1hqN1lmVi1wRW1FaFlBUE80TFFDWG5CWUNuYXZQeUY5WlBGcy0zSFg0TXNsLVFULUFacjFZTWlEYk12b2RnWUNveGtaTnhjTWRtRjZxTVlCSnJYODVVM2V2ekdVeXh4QkhYZkctcW9oUkVyOXlaTzFBT1NPQkN5bmNrVEZZTW9TQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-016",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display to Kick Off Push to Popularize Ultra-Large TVs With 97-Inch OLED That Boosts Brightness by 140% - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFA2RnFwbURXRjdraVJnc1FUc0lQNlFpY2F5MnpMV2xtRUxjNmhZMzdpZ0lEbEVYVERVT3dLNW91T3NxR1l6Z0ZOaXUzUnlDLUFSTXdRMHYxZldZd0VKcXVWQW8wTmxxT0UzM0pCRV9NM0",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2RnFwbURXRjdraVJnc1FUc0lQNlFpY2F5MnpMV2xtRUxjNmhZMzdpZ0lEbEVYVERVT3dLNW91T3NxR1l6Z0ZOaXUzUnlDLUFSTXdRMHYxZldZd0VKcXVWQW8wTmxxT0UzM0pCRV9NM05rMHl5UXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-017",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display to Unveil Brighter World’s Largest 97-Inch OLED TV Panel at CES 2027 - 매일경제",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xSFZJX0w1VzU3eU5rSUhuWGY2LUpQRVNkMXFVbk5uck9xSTNkYXRqRlF5UUdadXd1QlprUU5pX0pBMW5nM3pXWXhyS1RYTmcwRndJ?oc=5\" target=\"_blank\">LG Display to U",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xSFZJX0w1VzU3eU5rSUhuWGY2LUpQRVNkMXFVbk5uck9xSTNkYXRqRlF5UUdadXd1QlprUU5pX0pBMW5nM3pXWXhyS1RYTmcwRndJ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-018",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display to unveil world's largest 97-inch OLED TV panel at CES 2027 - Chosunbiz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBTeFBENzEwN25xbnlTMzJnSU1TcTdSTWZnbzN3OE5ac2QxYkNOUmNYQ0VfSTZaYjFlaGFZTi0xYXpobmo1QlAyaThEaHVGaHFuZG56NExfLVQ0bXBjMVdFcmtrOEZXVWhYX1dFTk1UOH",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTeFBENzEwN25xbnlTMzJnSU1TcTdSTWZnbzN3OE5ac2QxYkNOUmNYQ0VfSTZaYjFlaGFZTi0xYXpobmo1QlAyaThEaHVGaHFuZG56NExfLVQ0bXBjMVdFcmtrOEZXVWhYX1dFTk1UOHZaZjhBWDM0X1FB0gGOAUFVX3lxTE1MeXFFeDN4WTMyeFhmRF9YUUJRYVFNYVpHdmN2X1Z4bV9RYWlQdWhpREJSM2FXczZuZV85akpOQVJZX3V4cHlZazY3bXIyTndsS1Q1Rkc3dHF0aE5YM21PYlJWWUZuamRhT3hGb19XeDZOUkNtV0pBaTB3enRlRjlBZGprLU1JWXk1dEVpcWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-22-019",
+    "date": "2026-12-22",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
+    "summary": "Samsung Electronics today announced that it will showcase its latest Bespoke AI appliances at CES® 2027, introducing innovations designed to help users make better use of space and time at home. The n",
+    "sources": [
+      {
+        "name": "samsung_elec",
+        "url": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-22-020",
+    "date": "2026-12-22",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "[Video] [CES 2027] Samsung To Unveil the Next Chapter of Bespoke AI at The First Look 2027",
+    "summary": "Advances in home appliances have made everyday life more comfortable. Devices once designed simply to help with household chores have evolved into home companions that cater to individual needs. Yet i",
+    "sources": [
+      {
+        "name": "samsung_elec",
+        "url": "https://news.samsung.com/global/video-ces-2027-samsung-to-unveil-the-next-chapter-of-bespoke-ai-at-the-first-look-2027",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-22-021",
+    "date": "2026-12-22",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J",
+    "summary": "Samsung Electronics today unveiled its 2027 soundbar lineup, announcing new models ahead of CES® 2027. The lineup is led by the HW-Q1000J, which introduces dedicated bottom audio channels that complem",
+    "sources": [
+      {
+        "name": "samsung_elec",
+        "url": "https://news.samsung.com/global/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-022",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Laser Cutting of OLED Displays: The Shorter the Better",
+    "summary": "<p><em>Thinner displays for foldable phones and maximized display areas require a very high-quality cut to avoid delamination and achieve a frameless display area.</em></p><p><em>By Fabian Soerensen, ",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/laser-cutting-oled-displays-shorter-better",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-023",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration"
+    ],
+    "impact": "positive",
+    "title": "LG Display to unveil a brighter, lower-cost 97-inch OLED TV panel at CES 2027",
+    "summary": "<p><a href=\"https://www.oled-info.com/lg-oled\">LG Display</a> announced that it will unveil the 2027 edition of its 97-inch OLED TV panel at CES 2027, at a customer-only booth at the Fontainebleau Las",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/lg-display-unveil-brighter-lower-cost-97-inch-oled-tv-panel-ces-2027",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-22-024",
+    "date": "2026-12-22",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung taps Cubixel for HBM inspection tools",
+    "summary": "Samsung Electronics has taken delivery of a holographic inspection system, jointly developed with South Korean equipment maker Cubixel, for use on a mass-production line, as increasingly complex high-",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-22-025",
+    "date": "2026-12-22",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung, SK Hynix face US export license deadline for China fabs",
+    "summary": "US licenses allowing Samsung Electronics and SK Hynix to ship chipmaking equipment to their Chinese factories are due to expire on December 31, leaving their plans to upgrade memory production in doub",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261222VL226/sk-hynix-samsung-nand-equipment-plant.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-026",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "automotive_display"
+    ],
+    "impact": "neutral",
+    "title": "Yageo reports suspected cloud breach, contained with no data leak found",
+    "summary": "Taiwanese passive component manufacturer Yageo detected a suspected cybersecurity incident on December 20 after identifying possible unauthorized access to some of its cloud database systems. The comp",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261222PD238/yageo-passive-component-cybersecurity-data.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-027",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "China AI chip scandal exposes more challenging problem",
+    "summary": "Zhonghao Xinying was one of the few Chinese AI chip start-ups to claim profitability. Regulators now allege that much of its business existed only on paper, casting doubt on its investors' exit plans ",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261222VL215/china-ai-chip-scandal-business-capacity-revenue-sales.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-028",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Anthropic's revenue lead exposes widening divide between AI adoption and monetization",
+    "summary": "A commercial contradiction is emerging at the forefront of the global AI industry as large language models (LLMs) increasingly penetrate industries and reshape how people approach work and everyday li",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261222VL213/anthropic-llm-commercial-revenue-2026.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-22-029",
+    "date": "2026-12-22",
+    "companies": [],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "Hisense UR8 Series RGB MiniLED Google TV Review - CGMagazine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFAtZ2hfeGtYeENPX01obDhoSWNWazZyXzNxT1BOaEpEblQ3dWw1NVR3Z0tRcG9jMDJSMm8xNlB4RkREdHNPQ1JLNG9ZOEUtQzZGcWFwTWFjMFMwSlJaZE84Yk1xYUVza2tQcUhLbUNBdV",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtZ2hfeGtYeENPX01obDhoSWNWazZyXzNxT1BOaEpEblQ3dWw1NVR3Z0tRcG9jMDJSMm8xNlB4RkREdHNPQ1JLNG9ZOEUtQzZGcWFwTWFjMFMwSlJaZE84Yk1xYUVza2tQcUhLbUNBdV81TnZDRHI3T1FlaE9zREE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-22-030",
+    "date": "2026-12-22",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "From Galaxy S26 to Mini LED: Samsung’s big year in Kenya - TechTrendsKE",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBYOHdjUzRRMHh3Y3B0d2VOTTBubTJscEFlVEZYQkVzRGNCb1lPQkZpRWNlcWdrUUxWQ293M1JyOVlUVjdjRGgtNEljWFdXZHlSTThzQTB3NFAzVTFjQmVEZGRIcWE3ak5jeTYzdjhkQT",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYOHdjUzRRMHh3Y3B0d2VOTTBubTJscEFlVEZYQkVzRGNCb1lPQkZpRWNlcWdrUUxWQ293M1JyOVlUVjdjRGgtNEljWFdXZHlSTThzQTB3NFAzVTFjQmVEZGRIcWE3ak5jeTYzdjhkQTQ4TXVqVXNwTlU5X0M?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-22-031",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG 97-inch OLED: 140% more brightness at CES 2027 - KarloBag.eu",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPcVpUNlF1QVd6RHlFOWl3ZHp3OGtwNkptSUZnNmdNXzEwUk9lTHY1Q2hYWUxhNkJITWpJVkdieVdkWkd5RS1YR1lWSTJja0xfaHhBOG5TU0RwSkRINENCYVhmU2Y0T0cxMHBGNlVIS3",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcVpUNlF1QVd6RHlFOWl3ZHp3OGtwNkptSUZnNmdNXzEwUk9lTHY1Q2hYWUxhNkJITWpJVkdieVdkWkd5RS1YR1lWSTJja0xfaHhBOG5TU0RwSkRINENCYVhmU2Y0T0cxMHBGNlVIS3BkOURqUHV1RFdSbDUzQVAyZllwNUZZVzl2ZG9PVTZZQTFoRU9PcjVnZDVpdlA2cml2ZmFLRlNmSXd3RlBYSHNEYkVIZ3I?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "samsung_elec-2026-12-21-001",
     "date": "2026-12-21",
     "companies": [
@@ -263,6 +892,24 @@
       {
         "name": "eetimes",
         "url": "https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-21-015",
+    "date": "2026-12-21",
+    "companies": [
+      "lg_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Press Release - LG Corp",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vSWplcGozODBTckVYMWdWclY5WmxkOUlHQUVjVUt3RDc3QW9oNUROWlRveVFLSHR0VmpmdG1ILUZibkVXbUgzc2NwWDVLc1pBNTZ2YjBNYl9LR2M?oc=5\" target=\"_blank\">Pres",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vSWplcGozODBTckVYMWdWclY5WmxkOUlHQUVjVUt3RDc3QW9oNUROWlRveVFLSHR0VmpmdG1ILUZibkVXbUgzc2NwWDVLc1pBNTZ2YjBNYl9LR2M?oc=5",
         "type": "rss"
       }
     ]

@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-22",
+  "total_events": 31,
+  "by_company": {
+    "auo": {
+      "count": 1,
+      "sentiment_avg": -0.5
+    },
+    "lg_display": {
+      "count": 18,
+      "sentiment_avg": 0.03
+    },
+    "lg_elec": {
+      "count": 19,
+      "sentiment_avg": 0.03
+    },
+    "samsung_elec": {
+      "count": 6,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "earnings": {
+      "count": 3,
+      "sentiment_avg": -0.33
+    },
+    "panel_price": {
+      "count": 11,
+      "sentiment_avg": 0.05
+    },
+    "oled_penetration": {
+      "count": 19,
+      "sentiment_avg": 0.03
+    },
+    "automotive_display": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "mini_led": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": [
+    {
+      "from": "lg_display",
+      "to": "lg_elec",
+      "relation": "supplier_customer",
+      "co_mention_count": 18,
+      "topics": [
+        "automotive_display",
+        "panel_price",
+        "oled_penetration"
+      ]
+    }
+  ]
+}

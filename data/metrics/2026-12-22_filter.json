@@ -1,0 +1,16 @@
+{
+  "total_raw": 370,
+  "dup_title": 122,
+  "no_date": 0,
+  "too_old": 158,
+  "gate1_fail": 37,
+  "gate2_fail": 21,
+  "passed": 32,
+  "gate2_samples": [
+    "Form 144 Corning Incorporated For: 21 December By Investing.com - Investing.com Nigeria",
+    "Corning climbs 6% amid broad market rally (GLW) - Seeking Alpha",
+    "Corning or Nokia: Which AI Fiber Buildout Play Will Outperform the Other? - 24/7 Wall St.",
+    "What Really Drove Corning Stock’s Five-Year Rise? - Trefis",
+    "Corning Incorporated (GLW80.BK) balance sheet - Yahoo Finance Australia"
+  ]
+}
