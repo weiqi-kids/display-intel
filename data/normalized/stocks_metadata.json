@@ -1,92 +1,92 @@
 {
   "corning": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-22",
-    "count": 6784,
+    "latest": "2026-12-23",
+    "count": 6785,
     "history_complete": true
   },
   "applied_materials": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-22",
-    "count": 6784,
+    "latest": "2026-12-23",
+    "count": 6785,
     "history_complete": true
   },
   "canon": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-22",
-    "count": 6727,
+    "latest": "2026-12-23",
+    "count": 6728,
     "history_complete": true
   },
   "novatek": {
     "earliest": "2002-08-27",
-    "latest": "2026-12-22",
-    "count": 6017,
+    "latest": "2026-12-23",
+    "count": 6018,
     "history_complete": true
   },
   "himax": {
     "earliest": "2006-03-31",
-    "latest": "2026-12-22",
-    "count": 5215,
+    "latest": "2026-12-23",
+    "count": 5216,
     "history_complete": true
   },
   "auo": {
     "earliest": "2000-09-11",
-    "latest": "2026-12-22",
-    "count": 6528,
+    "latest": "2026-12-23",
+    "count": 6529,
     "history_complete": true
   },
   "innolux": {
     "earliest": "2006-10-24",
-    "latest": "2026-12-22",
-    "count": 4944,
+    "latest": "2026-12-23",
+    "count": 4945,
     "history_complete": true
   },
   "lg_display": {
     "earliest": "2004-07-23",
-    "latest": "2026-12-22",
-    "count": 5553,
+    "latest": "2026-12-23",
+    "count": 5554,
     "history_complete": true
   },
   "boe": {
     "earliest": "2001-01-12",
-    "latest": "2026-12-22",
-    "count": 6391,
+    "latest": "2026-12-23",
+    "count": 6392,
     "history_complete": true
   },
   "jdi": {
     "earliest": "2014-03-19",
-    "latest": "2026-12-22",
-    "count": 3139,
+    "latest": "2026-12-23",
+    "count": 3140,
     "history_complete": true
   },
   "samsung_elec": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-22",
-    "count": 6741,
+    "latest": "2026-12-23",
+    "count": 6742,
     "history_complete": true
   },
   "lg_elec": {
     "earliest": "2002-04-24",
-    "latest": "2026-12-22",
-    "count": 6140,
+    "latest": "2026-12-23",
+    "count": 6141,
     "history_complete": true
   },
   "sony": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-22",
-    "count": 6727,
+    "latest": "2026-12-23",
+    "count": 6728,
     "history_complete": true
   },
   "tcl": {
     "earliest": "2004-01-30",
-    "latest": "2026-12-22",
-    "count": 5596,
+    "latest": "2026-12-23",
+    "count": 5597,
     "history_complete": true
   },
   "etf_soxx": {
     "earliest": "2001-07-13",
-    "latest": "2026-12-22",
-    "count": 6399,
+    "latest": "2026-12-23",
+    "count": 6400,
     "history_complete": true
   }
 }

@@ -1,0 +1,16 @@
+{
+  "total_raw": 370,
+  "dup_title": 128,
+  "no_date": 0,
+  "too_old": 157,
+  "gate1_fail": 38,
+  "gate2_fail": 22,
+  "passed": 25,
+  "gate2_samples": [
+    "Corning: AI Giants Are Paying Upfront, But I'm Not Buying Yet (NYSE:GLW) - Seeking Alpha",
+    "Form 144 Corning Incorporated For: 21 December By Investing.com - Investing.com Nigeria",
+    "Corning or Nokia: Which AI Fiber Buildout Play Will Outperform the Other? - 24/7 Wall St.",
+    "What Really Drove Corning Stock’s Five-Year Rise? - Trefis",
+    "Corning Incorporated (GLW80.BK) balance sheet - Yahoo Finance Australia"
+  ]
+}

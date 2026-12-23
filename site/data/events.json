@@ -1,5 +1,336 @@
 [
   {
+    "id": "corning-2026-12-23-001",
+    "date": "2026-12-23",
+    "companies": [
+      "corning"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Corning: Sold Like A Chip Stock While Its Earnings Kept Growing (NYSE:GLW) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNMkdjV0xpV3pIOHFfd2RFY2FpVzVvQi02d0pCM1pPSUszc3JZSHF6RXA4WlYwMmZiRHdTaWFqdkJyZ3AwVFo0NXlQTXlsdzFPZ3k4VjNhMHUxNUZkMTNpNWIwWnNaZnA4UDJzb0tUWn",
+    "sources": [
+      {
+        "name": "corning",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMkdjV0xpV3pIOHFfd2RFY2FpVzVvQi02d0pCM1pPSUszc3JZSHF6RXA4WlYwMmZiRHdTaWFqdkJyZ3AwVFo0NXlQTXlsdzFPZ3k4VjNhMHUxNUZkMTNpNWIwWnNaZnA4UDJzb0tUWnhfM2NJVVdPTlNzNFpfWnZzTXRQalAxOWZkWllvckQwRDE0ZGM4R1pMWTBaLXJkdW9PbnZBekx3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-23-002",
+    "date": "2026-12-23",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display upgrades world's largest OLED panel with 140% brightness boost, AI-driven cost reductions - digitimes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPRXhKVzZ0cUE4dFJGTFczZDZLU3ZoR1VLS1EzX0hERHpSU2M5d0dmNkpwRU1xektib19hTjhHeUJvM0NiaHh5ZktjeUk4ckM3aDFqT1J3ODg3Vi1KcEhLTGtLY1A4bzl3bWNmU29HNj",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRXhKVzZ0cUE4dFJGTFczZDZLU3ZoR1VLS1EzX0hERHpSU2M5d0dmNkpwRU1xektib19hTjhHeUJvM0NiaHh5ZktjeUk4ckM3aDFqT1J3ODg3Vi1KcEhLTGtLY1A4bzl3bWNmU29HNjBDdVlHVVVwUXBaWjdZeXcwLU93dUZJMHkzbXo4ejVrUGdlaVUyVU4yYWd3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-23-003",
+    "date": "2026-12-23",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display to showcase world’s largest 97-inch OLED TV panel at CES 2027 - 매일경제",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sa2E2b09DZ0NKYk5ETkFuTkNNSlVRbFZpeGxEeXZXNTVGT1VsTk5kcDJxbnB3bUdNT2gyNU9Hd05QY183eWJlZ2ZGTkxMYkxmd1lZUEFiTQ?oc=5\" target=\"_blank\">LG Displa",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sa2E2b09DZ0NKYk5ETkFuTkNNSlVRbFZpeGxEeXZXNTVGT1VsTk5kcDJxbnB3bUdNT2gyNU9Hd05QY183eWJlZ2ZGTkxMYkxmd1lZUEFiTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-23-004",
+    "date": "2026-12-23",
+    "companies": [
+      "samsung_elec",
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "China’s OLED spending surge lifts Korean equipment makers, raises stakes for Samsung, LG - KED Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5oQUxHQ1d3T1Q3LXNyaV9tSzVYTV9pNFVjZzJXcXRxV2EzZ2d4bV9lQXNKekdEeXkweWtaYWw4VE5BeWtBSzJYZDZHN2taRzFyRkV0ZFJZdEkyN1Q5ZlBLQVRMdjVjT0o0Y0RFdzNSSQ",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oQUxHQ1d3T1Q3LXNyaV9tSzVYTV9pNFVjZzJXcXRxV2EzZ2d4bV9lQXNKekdEeXkweWtaYWw4VE5BeWtBSzJYZDZHN2taRzFyRkV0ZFJZdEkyN1Q5ZlBLQVRMdjVjT0o0Y0RFdzNSSQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "boe-2026-12-23-005",
+    "date": "2026-12-23",
+    "companies": [
+      "boe"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "BOE's Gen 8.6 line drops out of iPad Air OLED supply race - digitimes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ3lreXR0WHRrd2xrdGpPSlpRbEljZ3dQSnU0NlB2MmptSUp3M1Z0OW1VRzItUUZ6ZjBGb1JCMG9uQVF1R3NxM1o1SGE0OTFRNEVWVG5MeFZXTW9WVlYta1RuWFJZM3JleVlxVHJnU2",
+    "sources": [
+      {
+        "name": "boe",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ3lreXR0WHRrd2xrdGpPSlpRbEljZ3dQSnU0NlB2MmptSUp3M1Z0OW1VRzItUUZ6ZjBGb1JCMG9uQVF1R3NxM1o1SGE0OTFRNEVWVG5MeFZXTW9WVlYta1RuWFJZM3JleVlxVHJnU2FsWmlSWm54LS1UWUVNXzBacFF0WTdkZElTWkVLVW9yTXM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-006",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Iron Device develops a driver chip for OLED displays that double as speakers",
+    "summary": "<p>Korea-based <a href=\"https://www.oled-info.com/iron-device\">Iron Device</a> has developed a high-voltage driver chip for sound-on-display technology, in which the display panel itself vibrates to p",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/iron-device-develops-driver-chip-oled-displays-double-speakers",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-007",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Visionox lights up its 8.6-Gen ViP OLED line, gaming laptop brand MECHREVO to be its first customer",
+    "summary": "<p>Visionox lit up its 8.6-Gen V5 AMOLED line in Hefei, China, on December 20, as it <a href=\"https://www.oled-info.com/visionox-light-its-86-gen-vip-maskless-oled-line-december-20-aims-start-mass\">an",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/visionox-lights-its-86-gen-vip-oled-line-gaming-laptop-brand-mechrevo-be-its",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-23-008",
+    "date": "2026-12-23",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration"
+    ],
+    "impact": "positive",
+    "title": "Samsung Display to unveil 5,200-nit QD-OLED TV panels at CES 2027, including its first 83-inch QD-OLED",
+    "summary": "<p>Samsung Display announced that it will unveil a new <a href=\"https://www.oled-info.com/qd-oled\">QD-OLED</a> TV panel at CES 2027, which reaches a peak brightness of 5,200 nits. This is about 16% hi",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/samsung-display-unveil-5200-nit-qd-oled-tv-panels-ces-2027-including-its-first",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-009",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "OLED Emitter Systems, Part 5: Polymer and Solution-Processed OLEDs, the Printing Dream, Delivered Late",
+    "summary": "<p>The OLED emitter is the material at the heart of every pixel, the part of the OLED stack that actually emits the light. Everything else in the stack exists to deliver charge to it. The emitter is a",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/oled-emitter-systems-part-5-polymer-and-solution-processed-oleds-printing-dream",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-010",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Korean chip toolmakers face US curbs as Chinese rivals gain ground",
+    "summary": "South Korean semiconductor equipment exports to China are rising even as proposed US export controls threaten future orders and after-sales revenue, and Chinese equipment manufacturers gain ground in ",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261223VL222/south-korea-equipment-exports-revenue-2026.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-23-011",
+    "date": "2026-12-23",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Samsung targets HBM lead, foundry profit in 2027",
+    "summary": "Samsung Electronics is targeting global leadership in high-bandwidth memory (HBM) shipments and a return to profitability at its foundry business in 2027, according to South Korean media, as semicondu",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261223VL216/samsung-hbm-2027-shipments-production.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-012",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "automotive_display"
+    ],
+    "impact": "neutral",
+    "title": "DIGITIMES Insight: AI data center power suppliers are splitting up to sell grid-to-chip as one",
+    "summary": "Electricity now helps decide how fast AI data centers can bring computing capacity online. Once treated as supporting infrastructure, power and energy have become a strategic business in their own rig",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261223PD230/data-center-infrastructure-electricity-business-digitimes-2026.html?chid=12",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-23-013",
+    "date": "2026-12-23",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "US HBM investment boom creates opportunities and dilemmas for South Korea",
+    "summary": "US semiconductor policy is having a dual impact on South Korea's memory industry. Micron Technology and SK Hynix are accelerating the establishment of advanced high-bandwidth memory (HBM) packaging fa",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261223PD200/usa-hbm-fab-investment-equipment-policy.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tcl-2026-12-23-014",
+    "date": "2026-12-23",
+    "companies": [
+      "tcl"
+    ],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "Hisense and TCL bet on rival Mini LED technologies ahead of CES 2027 - TechNode",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNVFFOWnRmNmJZVzNhV241d2x3Qkw5WGRrWm5mdGpna3htTktwUnFOeDlJZ19QNTNHelhoWHNHWmFEYlhQWGhwTW9jSE5SYllubUgzcGE1ZW9DMTZsbFZnbGRxMkU4YW9PUmh2WXhTQz",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVFFOWnRmNmJZVzNhV241d2x3Qkw5WGRrWm5mdGpna3htTktwUnFOeDlJZ19QNTNHelhoWHNHWmFEYlhQWGhwTW9jSE5SYllubUgzcGE1ZW9DMTZsbFZnbGRxMkU4YW9PUmh2WXhTQzl3dVg4NWs1T0Z0WG1CdU1ZUWppb0QzdUZJRTVoUjM5RUNJZUhoOVpYblZDejlhOVl4TVJN?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tcl-2026-12-23-015",
+    "date": "2026-12-23",
+    "companies": [
+      "tcl"
+    ],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "TCL to debut a 115-inch SQD-Mini LED TV at CES 2027 - Gizmochina",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQemU3Z1ZydHFlcHBKdjlrQmpXZWtMd202SThvMDA1WUJnNnQ4c0hHQnlVY0tpQTJEdjd1UWlMemtHMWVDdFkwak9QdWc2MmU1UU5KR2ZBV3lrTGhLeWdBdHhhaEROblZPRnppMzdDeF",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQemU3Z1ZydHFlcHBKdjlrQmpXZWtMd202SThvMDA1WUJnNnQ4c0hHQnlVY0tpQTJEdjd1UWlMemtHMWVDdFkwak9QdWc2MmU1UU5KR2ZBV3lrTGhLeWdBdHhhaEROblZPRnppMzdDeFBKUVdjVzlFVDZ3cVFXZmdXVG1rRWlTWk5wb2hFT1ZKYlMxeHN4RmVZ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tcl-2026-12-23-016",
+    "date": "2026-12-23",
+    "companies": [
+      "tcl"
+    ],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "TCL Will Premiere a 115-Inch SQD-Mini LED TV at CES 2027 - stupidDOPE",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE90Y2Q4T1NnTVZxUTRyaE01VjZzRk8teUtOX3d6LWM2b2czSXNvREVSaDAtVklaSm5xN3VVZjdZcVk5WW5zSWY3clBycnR2RndtR0R2NTR5VXhYTF8tRzNJdDZkeWRVeGVpQ0Nzbm8zN1",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90Y2Q4T1NnTVZxUTRyaE01VjZzRk8teUtOX3d6LWM2b2czSXNvREVSaDAtVklaSm5xN3VVZjdZcVk5WW5zSWY3clBycnR2RndtR0R2NTR5VXhYTF8tRzNJdDZkeWRVeGVpQ0Nzbm8zN1N6NS1PbnBQTg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-017",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "automotive_display"
+    ],
+    "impact": "neutral",
+    "title": "Four Giants and a Wedding",
+    "summary": "\n\t\t\t\t\t\t<p>OpenAI, Anthropic, Synopsys, and Cadence are squeezing AI-EDA startups; defensible data, proofs, and physics may decide winners.</p>\n<p>The post <a href=\"https://www.eetimes.com/four-giants-",
+    "sources": [
+      {
+        "name": "eetimes",
+        "url": "https://www.eetimes.com/four-giants-and-a-wedding/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "auo-2026-12-22-001",
     "date": "2026-12-22",
     "companies": [
@@ -629,6 +960,147 @@
     ]
   },
   {
+    "id": "corning-2026-12-22-032",
+    "date": "2026-12-22",
+    "companies": [
+      "corning"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "What's behind Corning's latest 3.6% stock pullback? - Traders Union",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdWdmQk9qMnEycEprWW9MeEd0OHVLbmlRUFpwZl9zZGJsZk4tWWdkdG51Tm8xR1RJTmZSNmpHekFhOXZkVWk1SktGR183bFRiRzZ1Tm1PYnU0QkVZNXAyZTh1N1RKanRTWHktZGRLRj",
+    "sources": [
+      {
+        "name": "corning",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdWdmQk9qMnEycEprWW9MeEd0OHVLbmlRUFpwZl9zZGJsZk4tWWdkdG51Tm8xR1RJTmZSNmpHekFhOXZkVWk1SktGR183bFRiRzZ1Tm1PYnU0QkVZNXAyZTh1N1RKanRTWHktZGRLRjFxMF95Vk9yOVZZcGlUdHRiTGljdTdBVnZHTmhJ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "corning-2026-12-22-033",
+    "date": "2026-12-22",
+    "companies": [
+      "corning"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Corning stock price prediction: Downside risk lingers unless support holds - Traders Union",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPcEc1eDhXMHVCQm9kMlVQNU41ZjIwb3Q3bnRDbncydldtOXFVT2x0VXRLN1hRSzROb3lSY3hBVVhWOGVlelZoN3RTcHNpZ21tUndVcFJhTkloaC1pdDk5c21lNkJuTmtTLW5IVlVuS0",
+    "sources": [
+      {
+        "name": "corning",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcEc1eDhXMHVCQm9kMlVQNU41ZjIwb3Q3bnRDbncydldtOXFVT2x0VXRLN1hRSzROb3lSY3hBVVhWOGVlelZoN3RTcHNpZ21tUndVcFJhTkloaC1pdDk5c21lNkJuTmtTLW5IVlVuS0hOSG54Vk9OZVZ0bnpwak82ODJ0bjA4cF9PVXlUZGNMcjJ0cVU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "auo-2026-12-22-034",
+    "date": "2026-12-22",
+    "companies": [
+      "auo"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "AU Optronics stock rating cut to Underweight by Morgan Stanley on weak outlook - Investing.com Nigeria",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYnFub0RPakx6Z056RklwMm0xN0FXdXhNSWV6V3dwZndxTjVRSklFcG9iWUc2cDYwdlJjSUUyNThxWFJWMklqNnNZQ0JKNTc2UWNaNENaNmE3RnNIUU95RDJmOE1TVGhFVWh6aTNLaF",
+    "sources": [
+      {
+        "name": "auo",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYnFub0RPakx6Z056RklwMm0xN0FXdXhNSWV6V3dwZndxTjVRSklFcG9iWUc2cDYwdlJjSUUyNThxWFJWMklqNnNZQ0JKNTc2UWNaNENaNmE3RnNIUU95RDJmOE1TVGhFVWh6aTNLaFR3SGRwSDE2cHFGUlFyLUplX0dzZ2JENzV3RlZoWGVjWHJQb09wcThiR1J1RUlUZ25fWGdXNFhrVWtkSVNXdi1GalJqUXNnMU44cEFnM2tOeTZMWFA2ZHZjOEFvQTgxdGxObVNETzdR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-22-035",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG’s biggest OLED TV panel is coming to CES. It’s 140% brighter than the last one. - Digital Trends",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXR0WUVJdExBYTdrWG5YZkZyR1gyTzVXSjMzNVhLa3c1dFFCb3FyLTZ2cE1SaGJUQ2o4dzg5aV9ySzduOVYzOUktM2FwcEg1LXRqV2RJTU85NWRwQ3RaLXlYSTZEN25xNURQYjFmRk",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXR0WUVJdExBYTdrWG5YZkZyR1gyTzVXSjMzNVhLa3c1dFFCb3FyLTZ2cE1SaGJUQ2o4dzg5aV9ySzduOVYzOUktM2FwcEg1LXRqV2RJTU85NWRwQ3RaLXlYSTZEN25xNURQYjFmRkRZY01HY1BIbUVHVTdsOUZMZGRBQ3l5LVJ0MzUzekNSMm5JeldmYmQtSW1CTzVsNjIyNUZnVGc1a1QtUkQ3aUN5d2d1ekpDdDVMeTU3akNR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-036",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display to Unveil World's Largest 97-inch OLED TV Panel with Enhanced Brightness at CES 2027 - Coronado Eagle & Journal",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowJBVV95cUxOQnp1MnJyYTdzeGs3VjB0aTZSUnY2djdQVHJiTzNRaEx5UmZWQTUtOHMwTndWQkM2bVdlSkdJTWliZ2RwX09ZT2hiZzVKY0F4ZVdtWGVUQ0dkd2R5N0lBdWtNZ19JWHlrUTFUZUd0ak",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOQnp1MnJyYTdzeGs3VjB0aTZSUnY2djdQVHJiTzNRaEx5UmZWQTUtOHMwTndWQkM2bVdlSkdJTWliZ2RwX09ZT2hiZzVKY0F4ZVdtWGVUQ0dkd2R5N0lBdWtNZ19JWHlrUTFUZUd0ak85b0x1MTVadm5rcW1QZngzdFE4U1VCZnFiTWJVZEtKbUM3OUwzOHZ0QTFhSENEUFpPVEJueFBrUzVnZElZNE0yWWtwMDFoRHBuZWVoajBadVU4MGtzU2lQOTdlVGhDWFh0YUdCTW0zUE84MU5ma1JrYldPUHVacjFxdjNxY0lLdTZMS0lYbTQ0V29nSXl3alJpdGFLX3ByX09nSEJoUVlJZkw1dzVCQURpVDVZeUMyaDdKMzQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-22-037",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG is giving its largest OLED TV a major brightness upgrade - Pocket-lint",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPUXNpRWVYZE1TNWUxaElzR0JUNTRMYlZaRC1nUzVFeTRFOGhLdWRfd19kOGtPY3o2WURUTzF0Qnl4NVhkWm9TYmVnMkpxV0xOQkd4WGNJMlN0QnZMNUJFTmh6MWExcGlrdUVoelY5el",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUXNpRWVYZE1TNWUxaElzR0JUNTRMYlZaRC1nUzVFeTRFOGhLdWRfd19kOGtPY3o2WURUTzF0Qnl4NVhkWm9TYmVnMkpxV0xOQkd4WGNJMlN0QnZMNUJFTmh6MWExcGlrdUVoelY5elI0c1VqNzJfcUJNSXRsQ3JpUHQ4WmJxVXpPWHlHWDZTaVpjdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-038",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display will unveil the world's largest 97-inch OLED TV panel at the Consumer Electronics Show in Las Vegas - Tech Guide",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTmQwaHJRLUMzT0paZlh3Nm5UQmg4UWowdTBjTHE4UUZmUzNSZDNsS1FxWFdveFhSdkNZWVVnWTJvazF5N2MwYk1taldvRy1ucC1iWUdkU3RGdk9PZnpIOXBsUVZaWW43N3NST241a3",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTmQwaHJRLUMzT0paZlh3Nm5UQmg4UWowdTBjTHE4UUZmUzNSZDNsS1FxWFdveFhSdkNZWVVnWTJvazF5N2MwYk1taldvRy1ucC1iWUdkU3RGdk9PZnpIOXBsUVZaWW43N3NST241a3FLTFhyZXU5LU1yRGFSZGhpQ09ZSVdBeWx3MW9Yd1lrMUZLZnJ6b3FqUVlRXzAwNC1aY1JaNUlCNEFaZHBxeHJhQk5lSldNb1pkYnVTZzAzYVZIMzJ6b1RQeW1qRS1UUWpLZFcxZFBUYXFfZGVsOXI4TVZPY3RiZlpMYUlB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "samsung_elec-2026-12-21-001",
     "date": "2026-12-21",
     "companies": [
@@ -968,6 +1440,25 @@
       {
         "name": "google_news_mini_led",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lQ0NSVVZZQWlIZ0h4Z1k5endQSGYxMWEtSXZHR0NJSXJDcW1vQjhGUlhrQnVwY1hsUGduZlE4MXBEdHhXSzlUeXZEblBKTm8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-20-004",
+    "date": "2026-12-20",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "LG Display Shifts Global PR Account To Burson-Marsteller - Provoke Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPRXR6dFI4eDZIRkdHcnRYUFZ0VlpPNFRKSFRGYUM4ZXl2WXdEd3NDWmdJMU1TVnI0LVhraUR3YmxoQWlBU1VCYkJVSUZITG9saGxseFNEN0R4SUo0UFZ0dTNVUnFPU1lGOFJRY3hURW",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRXR6dFI4eDZIRkdHcnRYUFZ0VlpPNFRKSFRGYUM4ZXl2WXdEd3NDWmdJMU1TVnI0LVhraUR3YmxoQWlBU1VCYkJVSUZITG9saGxseFNEN0R4SUo0UFZ0dTNVUnFPU1lGOFJRY3hURWxPTmFRajhWalc5ZHE4clJjeEtGbkJIN3BqbmtSRnFaVDh1UmxXeGJ2NTRB?oc=5",
         "type": "rss"
       }
     ]

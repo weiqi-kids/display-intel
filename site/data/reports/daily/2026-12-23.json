@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T15:30:48.064942Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lg_display-2026-12-23-002",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display upgrades world's largest OLED panel with 140% brightness boost, AI-driven cost reductions - digitimes",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRXhKVzZ0cUE4dFJGTFczZDZLU3ZoR1VLS1EzX0hERHpSU2M5d0dmNkpwRU1xektib19hTjhHeUJvM0NiaHh5ZktjeUk4ckM3aDFqT1J3ODg3Vi1KcEhLTGtLY1A4bzl3bWNmU29HNjBDdVlHVVVwUXBaWjdZeXcwLU93dUZJMHkzbXo4ejVrUGdlaVUyVU4yYWd3?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "lg_display-2026-12-23-003",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display to showcase world’s largest 97-inch OLED TV panel at CES 2027 - 매일경제",
+      "companies": [
+        "lg_display",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [
+        "panel_price",
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sa2E2b09DZ0NKYk5ETkFuTkNNSlVRbFZpeGxEeXZXNTVGT1VsTk5kcDJxbnB3bUdNT2gyNU9Hd05QY183eWJlZ2ZGTkxMYkxmd1lZUEFiTQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "corning-2026-12-23-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Corning: Sold Like A Chip Stock While Its Earnings Kept Growing (NYSE:GLW) - Seeking Alpha",
+      "companies": [
+        "corning"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMkdjV0xpV3pIOHFfd2RFY2FpVzVvQi02d0pCM1pPSUszc3JZSHF6RXA4WlYwMmZiRHdTaWFqdkJyZ3AwVFo0NXlQTXlsdzFPZ3k4VjNhMHUxNUZkMTNpNWIwWnNaZnA4UDJzb0tUWnhfM2NJVVdPTlNzNFpfWnZzTXRQalAxOWZkWllvckQwRDE0ZGM4R1pMWTBaLXJkdW9PbnZBekx3?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-23-010",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Korean chip toolmakers face US curbs as Chinese rivals gain ground",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261223VL222/south-korea-equipment-exports-revenue-2026.html"
+    },
+    {
+      "rank": 5,
+      "event_id": "samsung_elec-2026-12-23-011",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Samsung targets HBM lead, foundry profit in 2027",
+      "companies": [
+        "samsung_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261223VL216/samsung-hbm-2027-shipments-production.html"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "oled_penetration": {
+      "today": 8,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.06,
+      "sentiment_7d_avg": null
+    },
+    "panel_price": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "automotive_display": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "mini_led": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "lg_display",
+      "to": "lg_elec",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "oled_penetration",
+        "panel_price"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 17,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 16,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "samsung_elec",
+        "count": 4
+      },
+      {
+        "id": "lg_elec",
+        "count": 3
+      },
+      {
+        "id": "tcl",
+        "count": 3
+      },
+      {
+        "id": "lg_display",
+        "count": 2
+      },
+      {
+        "id": "corning",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "oled_penetration",
+        "count": 8
+      },
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "mini_led",
+        "count": 3
+      },
+      {
+        "id": "panel_price",
+        "count": 2
+      },
+      {
+        "id": "automotive_display",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 370,
+    "dup_title": 128,
+    "too_old": 157,
+    "gate1_blocked": 38,
+    "gate2_blocked": 22,
+    "passed": 25,
+    "pass_rate": "10.3%",
+    "gate2_block_rate": "9.1%",
+    "gate2_samples": [
+      "Corning: AI Giants Are Paying Upfront, But I'm Not Buying Yet (NYSE:GLW) - Seeking Alpha",
+      "Form 144 Corning Incorporated For: 21 December By Investing.com - Investing.com Nigeria",
+      "Corning or Nokia: Which AI Fiber Buildout Play Will Outperform the Other? - 24/7 Wall St.",
+      "What Really Drove Corning Stock’s Five-Year Rise? - Trefis",
+      "Corning Incorporated (GLW80.BK) balance sheet - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 17 則事件，焦點為三星電子、LG電子、TCL Technology相關動態：「LG Display upgrades world's largest OLED panel with 140% ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "LG Display upgrades world's largest OLED panel with 140% brightness boost, AI...（OLED 滲透率）",
+        "level": "red"
+      },
+      {
+        "text": "LG Display to showcase world’s largest 97-inch OLED TV panel at CES 2027 - 매일경제（面板價格、OLED 滲透率）",
+        "level": "red"
+      },
+      {
+        "text": "OLED 滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
