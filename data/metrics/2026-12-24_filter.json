@@ -1,0 +1,16 @@
+{
+  "total_raw": 369,
+  "dup_title": 131,
+  "no_date": 0,
+  "too_old": 158,
+  "gate1_fail": 34,
+  "gate2_fail": 22,
+  "passed": 24,
+  "gate2_samples": [
+    "Corning Rides on AI Infrastructure Strength: Will it Sustain? - Nasdaq",
+    "Corning Incorporated Market Cap – NYSE:GLW - TradingView",
+    "Form 144 Corning Incorporated For: 21 December By Investing.com - Investing.com Nigeria",
+    "Corning Incorporated (GLW80.BK) balance sheet - Yahoo Finance Australia",
+    "Corning: AI Giants Are Paying Upfront, But I'm Not Buying Yet (NYSE:GLW) - Seeking Alpha"
+  ]
+}

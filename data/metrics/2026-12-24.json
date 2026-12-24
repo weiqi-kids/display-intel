@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-24",
+  "total_events": 16,
+  "by_company": {
+    "himax": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "lg_elec": {
+      "count": 4,
+      "sentiment_avg": -0.12
+    },
+    "lg_display": {
+      "count": 4,
+      "sentiment_avg": -0.12
+    },
+    "samsung_elec": {
+      "count": 4,
+      "sentiment_avg": 0.56
+    },
+    "boe": {
+      "count": 1,
+      "sentiment_avg": 0.5
+    },
+    "tcl": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "csot": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "panel_price": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "oled_penetration": {
+      "count": 6,
+      "sentiment_avg": 0.21
+    },
+    "automotive_display": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "earnings": {
+      "count": 4,
+      "sentiment_avg": 0.54
+    },
+    "mini_led": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": [
+    {
+      "from": "lg_display",
+      "to": "lg_elec",
+      "relation": "supplier_customer",
+      "co_mention_count": 4,
+      "topics": [
+        "panel_price",
+        "oled_penetration"
+      ]
+    }
+  ]
+}
