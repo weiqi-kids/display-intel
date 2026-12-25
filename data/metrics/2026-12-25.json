@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-25",
+  "total_events": 6,
+  "by_company": {
+    "samsung_elec": {
+      "count": 2,
+      "sentiment_avg": -0.38
+    },
+    "lg_display": {
+      "count": 1,
+      "sentiment_avg": -0.75
+    },
+    "boe": {
+      "count": 1,
+      "sentiment_avg": -0.75
+    },
+    "lg_elec": {
+      "count": 1,
+      "sentiment_avg": -0.75
+    },
+    "tcl": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "panel_price": {
+      "count": 2,
+      "sentiment_avg": -0.38
+    },
+    "oled_penetration": {
+      "count": 3,
+      "sentiment_avg": -0.08
+    },
+    "earnings": {
+      "count": 3,
+      "sentiment_avg": -0.25
+    },
+    "mini_led": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

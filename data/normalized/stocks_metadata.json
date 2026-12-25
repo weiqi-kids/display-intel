@@ -13,8 +13,8 @@
   },
   "canon": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-24",
-    "count": 6729,
+    "latest": "2026-12-25",
+    "count": 6730,
     "history_complete": true
   },
   "novatek": {
@@ -49,14 +49,14 @@
   },
   "boe": {
     "earliest": "2001-01-12",
-    "latest": "2026-12-24",
-    "count": 6393,
+    "latest": "2026-12-25",
+    "count": 6394,
     "history_complete": true
   },
   "jdi": {
     "earliest": "2014-03-19",
-    "latest": "2026-12-24",
-    "count": 3141,
+    "latest": "2026-12-25",
+    "count": 3142,
     "history_complete": true
   },
   "samsung_elec": {
@@ -73,14 +73,14 @@
   },
   "sony": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-24",
-    "count": 6729,
+    "latest": "2026-12-25",
+    "count": 6730,
     "history_complete": true
   },
   "tcl": {
     "earliest": "2004-01-30",
-    "latest": "2026-12-24",
-    "count": 5598,
+    "latest": "2026-12-25",
+    "count": 5599,
     "history_complete": true
   },
   "etf_soxx": {

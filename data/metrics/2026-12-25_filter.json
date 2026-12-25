@@ -1,0 +1,16 @@
+{
+  "total_raw": 370,
+  "dup_title": 146,
+  "no_date": 0,
+  "too_old": 159,
+  "gate1_fail": 35,
+  "gate2_fail": 18,
+  "passed": 12,
+  "gate2_samples": [
+    "Corning Rides on AI Infrastructure Strength: Will it Sustain? - The Globe and Mail",
+    "Corning Incorporated Market Cap – NYSE:GLW - TradingView",
+    "Corning: AI Giants Are Paying Upfront, But I'm Not Buying Yet (NYSE:GLW) - Seeking Alpha",
+    "Form 144 Corning Incorporated For: 21 December By Investing.com - Investing.com Australia",
+    "Canon U.S.A., Inc. Celebrates 20 Years of Inspiring Young Writers Through Future Authors Project - Y"
+  ]
+}

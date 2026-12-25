@@ -1,5 +1,126 @@
 [
   {
+    "id": "samsung_elec-2026-12-25-001",
+    "date": "2026-12-25",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Omdia: Samsung Display to lead the automotive OLED market for the fourth year in 2026, even as its revenue drops 32% - OLED-Info",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQdWZ0STJEZlQ1VHdCbmVtX0pSdDNHOWpOTVRFelIwaFZsY3MzTlgzNXBldy0yWkNidGtfVV9zZjR2MUVxSW9FanM1anFuSzlaamVLOHQyVjZWaEF5X0dYLTU3VWU1OWpKaEhpQnA2Nk",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdWZ0STJEZlQ1VHdCbmVtX0pSdDNHOWpOTVRFelIwaFZsY3MzTlgzNXBldy0yWkNidGtfVV9zZjR2MUVxSW9FanM1anFuSzlaamVLOHQyVjZWaEF5X0dYLTU3VWU1OWpKaEhpQnA2NkdCaEliZklYb2EyZnc2SlhGcEFfOEx2X041ZWF1dXFrQklpZUZseDIyb0tOSnE1ZnBnLUN3V3dB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-25-002",
+    "date": "2026-12-25",
+    "companies": [
+      "lg_display",
+      "samsung_elec",
+      "boe",
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration",
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Omdia: Samsung Display to lead the automotive OLED market for the fourth year in 2026, even as its revenue drops 32%",
+    "summary": "<p>Samsung Display is set to lead the automotive OLED market in 2026 for the fourth year in a row, according to new data from Omdia. But it is a weak year for the company. Omdia expects its automotive",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/samsung-display-lead-automotive-oled-market-fourth-year-2026-even-its-revenue",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-003",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "positive",
+    "title": "Goerpixel lights up its first OLED microdisplays, says its 12-inch production line is entering mass production",
+    "summary": "<p>China-based microdisplay developer <a href=\"https://www.oled-info.com/goerpixel\">Goerpixel</a> has lit up its first OLED microdisplays, at an event in Jinan, China, on December 24. The company, an ",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/goerpixel-lights-its-first-oled-microdisplays-says-its-12-inch-production-line",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-004",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "TSMC widens foundry lead as AI boom lifts rivals",
+    "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) widened its lead over rivals in the third quarter of 2026, with revenue growing nearly twice as fast as that of other pure-play foundries as spending ",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tcl-2026-12-25-005",
+    "date": "2026-12-25",
+    "companies": [
+      "tcl"
+    ],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "TCL confirms world’s first SQD-Mini LED monitor for CES 2027 - VideoCardz.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNX1VDUFhCWTdKc2FaX0lqakx6ZWc0aGhMRUM4YS1XWF8wMnFRYmcyREFBZG1neXo1OW5IeWk5OGs2cmE5YURRMUM5YmtXdWhFZE1wZTFHYThrdzFZYUhnZGptLU1GTTNVOC0yaFhfQV",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX1VDUFhCWTdKc2FaX0lqakx6ZWc0aGhMRUM4YS1XWF8wMnFRYmcyREFBZG1neXo1OW5IeWk5OGs2cmE5YURRMUM5YmtXdWhFZE1wZTFHYThrdzFZYUhnZGptLU1GTTNVOC0yaFhfQVhrVUxpUXl1dzB0VVUwVTNGUElaaHVZT216bHU2ZFBhdnc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-006",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "Ranked Comparison of Five Chinese COB Fine Pitch LED Display Makers - EIN News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOdkJFTGV2eDBzV3RMeUFCYlQ1VUhUaHExTFVWa2JhVmVKSzNsR0ZGU0FZSGE4OGpTeHFZa2x5anBGRTdSZEF5dFdIcVh4S3B0TmFlanBYaHNHbFg1YTdhV25aamVVa2NqN1lXNF9JYW",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdkJFTGV2eDBzV3RMeUFCYlQ1VUhUaHExTFVWa2JhVmVKSzNsR0ZGU0FZSGE4OGpTeHFZa2x5anBGRTdSZEF5dFdIcVh4S3B0TmFlanBYaHNHbFg1YTdhV25aamVVa2NqN1lXNF9JYWRGT2lobFlUM0lkU2ZzclVtYVVwNWFZYzJrZmdMcmNQUnMybkZuME9RLVNiMWxsU1BkaHpPQ2hfWElpcE1XMVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "himax-2026-12-24-001",
     "date": "2026-12-24",
     "companies": [
@@ -305,6 +426,100 @@
       {
         "name": "google_news_mini_led",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdmJscWROWUNMbE56TTR2SlZwNlE2akljY01XMGVjRWMtRUhMcWhFLVlIa3pSWVp4aTNkc0N3QUxRV2tyLWRteTNTNExZSWMyMXNlQzBHVDhoYkw1b3h4ZVdDN1BwRU4yTnNqTG81RUpfVDJSZ1NnQUtsVlhXTnVXNQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "innolux-2026-12-24-017",
+    "date": "2026-12-24",
+    "companies": [
+      "innolux"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Innolux Moves to Monetize Assets: Sells Tainan Plant to ASE Technology for NT$6.33 Billion to Capture AI Packaging Demand - finance.biggo.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fMVVMMWhlb2F2Ylh5N3pFQWFwQWxRb1U3cHE1dVN4NUZTQkVmdDIxX3VFN2REbVB5QlNLbk1rbWVDMktjSC1XQzdtbkdUUUpxdVAzcmhGVmVCazJnNFFkUg?oc=5\" target=\"_blan",
+    "sources": [
+      {
+        "name": "innolux",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fMVVMMWhlb2F2Ylh5N3pFQWFwQWxRb1U3cHE1dVN4NUZTQkVmdDIxX3VFN2REbVB5QlNLbk1rbWVDMktjSC1XQzdtbkdUUUpxdVAzcmhGVmVCazJnNFFkUg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-24-018",
+    "date": "2026-12-24",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Samsung Display Is Set to Lead Automotive OLED Market for Fourth Straight Year - SammyGuru",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNZEU1RF9sOU5VdTJTZGdfOHgzbUFKa2JMeHgtNHAzZGhJMUNOM1dsZlVuUG5hR1lQY2hqeXMteEthZzFhZE5Ob2tSMGV1UTIyY3otNkJzdXJ2OTh6Y0N3cFVBM2JHOTF0SEx6Z1pwMl",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZEU1RF9sOU5VdTJTZGdfOHgzbUFKa2JMeHgtNHAzZGhJMUNOM1dsZlVuUG5hR1lQY2hqeXMteEthZzFhZE5Ob2tSMGV1UTIyY3otNkJzdXJ2OTh6Y0N3cFVBM2JHOTF0SEx6Z1pwMlZLNGZDVHZvTktXME5BTE55VUhLbC1PQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "boe-2026-12-24-019",
+    "date": "2026-12-24",
+    "companies": [
+      "boe"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "BOE Technology Group Co., Ltd. Class A Market Cap – SZSE:000725 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5RXzBEVVhCY1hPTnZER3BkUUhUR1RfbFJySU96T0FBRU00ai1EUmhaTUlmMmQ2V19VWWtTNWRJbEpoV1pZZEM0LXFrSnBsLW8tREpPcGRtengxWEU5VW85U3EzSVBkMUcwcUZvZnUyUX",
+    "sources": [
+      {
+        "name": "boe",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RXzBEVVhCY1hPTnZER3BkUUhUR1RfbFJySU96T0FBRU00ai1EUmhaTUlmMmQ2V19VWWtTNWRJbEpoV1pZZEM0LXFrSnBsLW8tREpPcGRtengxWEU5VW85U3EzSVBkMUcwcUZvZnUyUXhRcGUwdGpJOG9B?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "boe-2026-12-24-020",
+    "date": "2026-12-24",
+    "companies": [
+      "boe"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "BOE reportedly wins Apple's approval to supply iPad Air OLED panels - digitimes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOUWpDVF9MMzZRU1FYVDRVekFQZ2RFVDBGNUp1RmQ1MEJud3dLOXBNdFo2VE1mNEVzSWdqV3VpRjdoN255M2FiLXpmSG1BbDUzWFNldE82aGVHb1BrS0p3SlBlenEzbDNrUFBQTFBHZT",
+    "sources": [
+      {
+        "name": "boe",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUWpDVF9MMzZRU1FYVDRVekFQZ2RFVDBGNUp1RmQ1MEJud3dLOXBNdFo2VE1mNEVzSWdqV3VpRjdoN255M2FiLXpmSG1BbDUzWFNldE82aGVHb1BrS0p3SlBlenEzbDNrUFBQTFBHZTFwcmNhazZlMHE2YlV2YzMxX1puZ2g0V29qQzZHY0RTVk0tUjg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-021",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "Hisense Four-Colour RGB Mini LED TVs at CES 2027 - Tbreak UAE",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE93RDM0YndMbFRzT0xodmhIOUpBeWdLQkVueGhrTVgzTHYxRUxkODllWkN6LXJHZTVrR05nazVLOXlaaktmeFFqTmxXQV9NUGhhdDhXZVk2V1lLM0ZiemFIaDVkNUtwUVZZVDdlLWVZYX",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93RDM0YndMbFRzT0xodmhIOUpBeWdLQkVueGhrTVgzTHYxRUxkODllWkN6LXJHZTVrR05nazVLOXlaaktmeFFqTmxXQV9NUGhhdDhXZVk2V1lLM0ZiemFIaDVkNUtwUVZZVDdlLWVZYXg?oc=5",
         "type": "rss"
       }
     ]
@@ -1501,6 +1716,28 @@
       {
         "name": "google_news_mini_led",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcTlGR0xGQkJQR19zXzVYbDkxbnU5c2Rhd0JLQ2FaR29yTzU0bGR1bmE5eVFGSE8tbFJlbmt3RnRjOW1ZYmJWRlowbEZtYWZmV01QNXBuZ1NnYjNKNG9LSExPMjh0Y2dqdTVybnZ3d2pLOFI0aTBzbTYyT1BlNUZWc1gyUk03ZUd3bkVEU1NlN0ZFWF9SazdLZG42YWtlSl9WcGZCZld6OEZFdlkyNndRYjJUeWpmWnMwTHV2NFRUa3lNMWNZTVFUZQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_display-2026-12-22-040",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_display",
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display to Unveil World’s Largest 97-inch OLED TV Panel with Enhanced Brightness at CES 2027 - LG Display Newsroom",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSN1BIVk5xRFdacm5mblNXOGt2dVp1ZjFWcTJTeVFJTVBfLXBneFFuSWFEUGFSUlQtaGhfajhLM3JGanR6S1BIVUZZVW13dTFvcm1nOEI4eEk?oc=5\" target=\"_blank\">LG Displ",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSN1BIVk5xRFdacm5mblNXOGt2dVp1ZjFWcTJTeVFJTVBfLXBneFFuSWFEUGFSUlQtaGhfajhLM3JGanR6S1BIVUZZVW13dTFvcm1nOEI4eEk?oc=5",
         "type": "rss"
       }
     ]

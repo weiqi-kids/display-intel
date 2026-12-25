@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:29:22.722216Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lg_display-2026-12-25-002",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "情緒極端",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Omdia: Samsung Display to lead the automotive OLED market for the fourth year in 2026, even as its revenue drops 32%",
+      "companies": [
+        "lg_display",
+        "samsung_elec",
+        "boe",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec",
+          "samsung_elec"
+        ],
+        "suppliers": [
+          "lg_display",
+          "boe"
+        ]
+      },
+      "topics": [
+        "panel_price",
+        "oled_penetration",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.75
+      },
+      "source_url": "https://www.oled-info.com/samsung-display-lead-automotive-oled-market-fourth-year-2026-even-its-revenue"
+    },
+    {
+      "rank": 2,
+      "event_id": "samsung_elec-2026-12-25-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Omdia: Samsung Display to lead the automotive OLED market for the fourth year in 2026, even as its revenue drops 32% - OLED-Info",
+      "companies": [
+        "samsung_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "panel_price",
+        "oled_penetration",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdWZ0STJEZlQ1VHdCbmVtX0pSdDNHOWpOTVRFelIwaFZsY3MzTlgzNXBldy0yWkNidGtfVV9zZjR2MUVxSW9FanM1anFuSzlaamVLOHQyVjZWaEF5X0dYLTU3VWU1OWpKaEhpQnA2NkdCaEliZklYb2EyZnc2SlhGcEFfOEx2X041ZWF1dXFrQklpZUZseDIyb0tOSnE1ZnBnLUN3V3dB?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-25-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "TSMC widens foundry lead as AI boom lifts rivals",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-25-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Goerpixel lights up its first OLED microdisplays, says its 12-inch production line is entering mass production",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.oled-info.com/goerpixel-lights-its-first-oled-microdisplays-says-its-12-inch-production-line"
+    },
+    {
+      "rank": 5,
+      "event_id": "tcl-2026-12-25-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "TCL confirms world’s first SQD-Mini LED monitor for CES 2027 - VideoCardz.com",
+      "companies": [
+        "tcl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "mini_led"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX1VDUFhCWTdKc2FaX0lqakx6ZWc0aGhMRUM4YS1XWF8wMnFRYmcyREFBZG1neXo1OW5IeWk5OGs2cmE5YURRMUM5YmtXdWhFZE1wZTFHYThrdzFZYUhnZGptLU1GTTNVOC0yaFhfQVhrVUxpUXl1dzB0VVUwVTNGUElaaHVZT216bHU2ZFBhdnc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "panel_price": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.38,
+      "sentiment_7d_avg": null
+    },
+    "oled_penetration": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.08,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.25,
+      "sentiment_7d_avg": null
+    },
+    "mini_led": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 4,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "samsung_elec",
+        "count": 2
+      },
+      {
+        "id": "lg_display",
+        "count": 1
+      },
+      {
+        "id": "boe",
+        "count": 1
+      },
+      {
+        "id": "lg_elec",
+        "count": 1
+      },
+      {
+        "id": "tcl",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "oled_penetration",
+        "count": 3
+      },
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "panel_price",
+        "count": 2
+      },
+      {
+        "id": "mini_led",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 370,
+    "dup_title": 146,
+    "too_old": 159,
+    "gate1_blocked": 35,
+    "gate2_blocked": 18,
+    "passed": 12,
+    "pass_rate": "5.4%",
+    "gate2_block_rate": "8.0%",
+    "gate2_samples": [
+      "Corning Rides on AI Infrastructure Strength: Will it Sustain? - The Globe and Mail",
+      "Corning Incorporated Market Cap – NYSE:GLW - TradingView",
+      "Corning: AI Giants Are Paying Upfront, But I'm Not Buying Yet (NYSE:GLW) - Seeking Alpha",
+      "Form 144 Corning Incorporated For: 21 December By Investing.com - Investing.com Australia",
+      "Canon U.S.A., Inc. Celebrates 20 Years of Inspiring Young Writers Through Future Authors Project - Y"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為三星電子、LGD、BOE Technology相關動態：「Omdia: Samsung Display to lead the automotive OLED market...」。主要關注主題為OLED 滲透率、法說會、面板價格，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Omdia: Samsung Display to lead the automotive OLED market for the fourth year...（面板價格、OLED 滲透率、法說會）",
+        "level": "red"
+      },
+      {
+        "text": "Omdia: Samsung Display to lead the automotive OLED market for the fourth year...（面板價格、OLED 滲透率、法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "面板價格話題出現 2 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
