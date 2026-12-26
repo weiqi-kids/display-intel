@@ -1,5 +1,62 @@
 [
   {
+    "id": "lg_elec-2026-12-26-001",
+    "date": "2026-12-26",
+    "companies": [
+      "lg_elec",
+      "lg_display"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Korean appeal court raises the prison sentences of three former LG Display employees who leaked OLED technology to China",
+    "summary": "<p>In July we reported that <a href=\"https://www.oled-info.com/three-lgd-employees-sentenced-jail-after-found-guilty-transferring-confidential\">three former LG Display employees were found guilty</a> ",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/korean-appeal-court-raises-prison-sentences-three-former-lg-display-employees",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-26-002",
+    "date": "2026-12-26",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up",
+    "summary": "Samsung Electronics sharply narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market in 2026 as shipments of its HBM4 chips accelerated. Competition is shifting to HBM4E, with all thr",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-26-003",
+    "date": "2026-12-26",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory",
+    "summary": "Samsung Electronics and SK Hynix are targeting Southeast Asia for additional back-end manufacturing capacity. The region's location and labor cost advantages make it an important investment destinatio",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261224PD226/samsung-sk-hynix-asia-capacity-high-end.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "samsung_elec-2026-12-25-001",
     "date": "2026-12-25",
     "companies": [

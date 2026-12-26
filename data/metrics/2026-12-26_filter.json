@@ -1,0 +1,16 @@
+{
+  "total_raw": 310,
+  "dup_title": 121,
+  "no_date": 0,
+  "too_old": 143,
+  "gate1_fail": 33,
+  "gate2_fail": 10,
+  "passed": 3,
+  "gate2_samples": [
+    "Canon U.S.A., Inc. Celebrates 20 Years of Inspiring Young Writers Through Future Authors Project - Y",
+    "Canon Inc. Market Cap – VIE:CNN1 - TradingView",
+    "Novatek Microelectronics Corp. Market Cap – TWSE:3034 - TradingView",
+    "Raydium Semiconductor Corp. Market Cap – TWSE:3592 - TradingView",
+    "China's TURVO International opens subscription at 7.23 yuan; BOE supplier debuts on ChiNext with rel"
+  ]
+}
