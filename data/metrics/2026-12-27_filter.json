@@ -1,0 +1,16 @@
+{
+  "total_raw": 369,
+  "dup_title": 145,
+  "no_date": 0,
+  "too_old": 158,
+  "gate1_fail": 34,
+  "gate2_fail": 19,
+  "passed": 13,
+  "gate2_samples": [
+    "Corning Incorporated Market Cap – NYSE:GLW - TradingView",
+    "Corning Rides on AI Infrastructure Strength: Will it Sustain? - The Globe and Mail",
+    "Corning: AI Giants Are Paying Upfront, But I'm Not Buying Yet (NYSE:GLW) - Seeking Alpha",
+    "Canon U.S.A., Inc. Celebrates 20 Years of Inspiring Young Writers Through Future Authors Project - Y",
+    "Canon Inc. Market Cap – VIE:CNN1 - TradingView"
+  ]
+}
