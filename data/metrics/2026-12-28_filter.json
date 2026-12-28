@@ -1,0 +1,16 @@
+{
+  "total_raw": 351,
+  "dup_title": 132,
+  "no_date": 0,
+  "too_old": 154,
+  "gate1_fail": 40,
+  "gate2_fail": 19,
+  "passed": 6,
+  "gate2_samples": [
+    "Corning Incorporated Market Cap – NYSE:GLW - TradingView",
+    "Corning Rides on AI Infrastructure Strength: Will it Sustain? - The Globe and Mail",
+    "Corning: AI Giants Are Paying Upfront, But I'm Not Buying Yet (NYSE:GLW) - Seeking Alpha",
+    "Canon Inc. (CAJPY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Canon Inc. Market Cap – TSE:7751 - TradingView"
+  ]
+}

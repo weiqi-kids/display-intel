@@ -1,5 +1,85 @@
 [
   {
+    "id": "samsung_elec-2026-12-28-001",
+    "date": "2026-12-28",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung To Showcase Diverse HVAC Solutions at CES 2027",
+    "summary": "Samsung Electronics today announced that it will showcase heating, ventilation, and air conditioning (HVAC) solutions designed to enhance energy efficiency and indoor comfort at CES 2027 in Las Vegas,",
+    "sources": [
+      {
+        "name": "samsung_elec",
+        "url": "https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-28-002",
+    "date": "2026-12-28",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Samsung Display reorganizes its next-generation display R&D, moving its inkjet printing and QD-EL teams to its display research center",
+    "summary": "<p>Samsung Display's CTO, Changhee Lee, has stepped down, according to industry sources in Korea. Following a reorganization in November, most of the R&amp;D units that reported directly to the CTO ar",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/samsung-displays-cto-steps-down-company-reorganizes-its-next-generation-display",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tcl-2026-12-28-003",
+    "date": "2026-12-28",
+    "companies": [
+      "tcl",
+      "boe",
+      "csot",
+      "lg_elec"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Multi-primary displays are back: what a fourth color could mean for OLED displays and material makers",
+    "summary": "<p>In recent months, several display makers have started to look beyond red, green and blue. BOE, TCL CSOT, Hisense and LG have all unveiled LCD TVs or TV panels that add a fourth color, cyan, and adv",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/multi-primary-displays-are-back-what-fourth-color-could-mean-oled-displays-and",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-28-004",
+    "date": "2026-12-28",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung Display patent filing proposes replacing cover glass with dual-layer films",
+    "summary": "Samsung Display (SDC) is exploring a new panel structure that uses dual-layer protective films instead of traditional cover glass, aiming to combine impact resistance with a thinner design. As the pan",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261228PD225/sdc-cover-glass-patent-panel-technology.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "samsung_elec-2026-12-27-001",
     "date": "2026-12-27",
     "companies": [
@@ -81,6 +161,26 @@
       {
         "name": "digitimes_display",
         "url": "https://www.digitimes.com/news/a20261224PD209/adoption-chipmakers-revenue-security-2027.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tcl-2026-12-27-005",
+    "date": "2026-12-27",
+    "companies": [
+      "tcl"
+    ],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "TCL to showcase world’s first SQD-Mini LED monitor at CES 2027 - KitGuru",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQOHRKZ080UkQ3dlQ5enhDZy1YemdpVUp1bjJWcTNrTWMzV1JUNUhzNklad20yRTZwMUJEN1gwMjVpbnhtSjZMV1ZOMUI3cDFRbUU3MkZfUU1CT0syTkRUdHRZRmNQaEN2U0VpRk43Rl",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOHRKZ080UkQ3dlQ5enhDZy1YemdpVUp1bjJWcTNrTWMzV1JUNUhzNklad20yRTZwMUJEN1gwMjVpbnhtSjZMV1ZOMUI3cDFRbUU3MkZfUU1CT0syTkRUdHRZRmNQaEN2U0VpRk43RlN3MUlyam1RNmFGLWRmN2xmQ3VDZlVKMHgzejYwUEFjb3hVLWcxWTNzbWZLNzJabFN2cmtxanRNcllza2hLQzBXT0hEX2RvSEtrVUE?oc=5",
         "type": "rss"
       }
     ]
@@ -2062,6 +2162,28 @@
       {
         "name": "lg_display",
         "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNSS1IVV9jQWNPR2haSDdsM0lodjZmd0pWREM2aXBzcUg1b1FqaW92WmRiZUNCTVpTMGZpd2VJXzZ4WlZMZDVyYUtIUDdDZHZQTWJfZ1NORHVvbHFEYkRORTFWQ2ZFZXJHcDJlMDg1c0hMcF9UZldFc2JpZ0dxQnZWSWEtZ192ZThfbUo5NnBEeUQ1WUFWdXpxWVo3TmFyamh6SGNNeHBtS0RzNXJfa0hDeTVET2NKanZ0cGpoX2g3ZDFHZE1HV0Q1aXh2bzdKUmYyTFZoWWJ5SHhVVnRMMTN4U01uWGNZRkt4T3Baem9fbkNZX3JpUUl3X2lTTS1lbzVIbjNWWnJWM0IzOHJEV25TQm03MnFzWjd6clVNeXlDcnFiaTg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-22-042",
+    "date": "2026-12-22",
+    "companies": [
+      "lg_elec",
+      "lg_display"
+    ],
+    "topics": [
+      "panel_price",
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display to Unveil World's Largest 97-inch OLED TV Panel with Enhanced Brightness at CES 2027 - Eastern Progress",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSkZaZmMxbTRreklud3lTVC1aejRnbThDSjVmVzdVb19RY2tCVGFJZGVWaE1lQllZSGZSSW41R3FyODJzcDB3TTRmQm42MEdBV2x5YkdiTUpIdzJNeEp6Nms4MGtCdE5LME01ZF93Ym",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSkZaZmMxbTRreklud3lTVC1aejRnbThDSjVmVzdVb19RY2tCVGFJZGVWaE1lQllZSGZSSW41R3FyODJzcDB3TTRmQm42MEdBV2x5YkdiTUpIdzJNeEp6Nms4MGtCdE5LME01ZF93YmpfTVhqa213dk1nUWk0ZzRfNzRla1BlWVFGcDhIZ1A2Z3lkX1NndGI0QldjQXNRcjM0Tkdkd3ljMlBWUXN0U1VQaHdCQWN6d0RFcGR4amtoaDZjQml2eEtXV2tQWVNkUWRoR3I3eE55SWRCaW5lVlQ2cUZsQkxYWmdYN2NSWURfX0FfYkNoSXpMY3o5cw?oc=5",
         "type": "rss"
       }
     ]
