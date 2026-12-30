@@ -1,0 +1,16 @@
+{
+  "total_raw": 350,
+  "dup_title": 136,
+  "no_date": 0,
+  "too_old": 141,
+  "gate1_fail": 40,
+  "gate2_fail": 12,
+  "passed": 21,
+  "gate2_samples": [
+    "Corning Incorporated Market Cap – NYSE:GLW - TradingView",
+    "Corning Rides on AI Infrastructure Strength: Will it Sustain? - The Globe and Mail",
+    "CANON INC S/ADR (CAJPY) Stock Price and Data - Business Insider",
+    "Novatek Microelectronics Corp. Market Cap – TWSE:3034 - TradingView",
+    "Himax Technologies Introduces New Microdisplay Offering for AR Glasses - marketscreener.com"
+  ]
+}

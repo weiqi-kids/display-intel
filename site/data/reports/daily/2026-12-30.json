@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T15:46:59.974497Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lg_elec-2026-12-30-004",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "LG Display’s smartphone OLED share tops 20% for first time - 매일경제",
+      "companies": [
+        "lg_elec",
+        "lg_display"
+      ],
+      "related": {
+        "customers": [
+          "lg_elec"
+        ],
+        "suppliers": [
+          "lg_display"
+        ]
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vank0UXpKWDViZnk5dzZ0YnA0MEVjdVRQRHFqMGtKcUEtTmplbVZidEw3cWdDSHFKYzNFQlNTNTdXcGFQV0VvVHlPOXNicFVPT3JlQVBaUQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "boe-2026-12-30-009",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Recent OLED Industry News - December 2026",
+      "companies": [
+        "boe",
+        "samsung_elec"
+      ],
+      "related": {
+        "customers": [
+          "samsung_elec"
+        ],
+        "suppliers": [
+          "boe"
+        ]
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.oled-info.com/recent-oled-industry-news-december-2026"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-30-013",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Synic targets profit recovery as South Korean brand prepares to adopt new RFIC in 2Q27",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.75
+      },
+      "source_url": "https://www.digitimes.com/news/a20261229PD223/wireless-audio-ic-design-brand-recovery.html"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-30-012",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Jochu bets on AI server racks to drive 2027 growth",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.digitimes.com/news/a20261229PD231/2027-growth-component-revenue-production.html"
+    },
+    {
+      "rank": 5,
+      "event_id": "lg_elec-2026-12-30-003",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "iPhone Air 2 May Keep 120Hz OLED as LG Joins Samsung - shattered.io",
+      "companies": [
+        "lg_elec",
+        "samsung_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0d5azVWSXluTWlYUlZhYWNMSUJrUU9yWlN6dk02ak43S1Zsb2hBVllrdHljVnVuanNmdjhzRXcycmRIVkEzSUZwTTdETnhGMHdNQXFCX1UxdG5IajZjYUNvczVVMDk1SVFWRHpYYkk3NVNfME00QlpqVmFscWdkQ3RzcXVpVlRlM25TQjBSckF4NGRCclE5Tg?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "oled_penetration": {
+      "today": 9,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.38,
+      "sentiment_7d_avg": null
+    },
+    "mini_led": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 17,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 13,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "samsung_elec",
+        "count": 6
+      },
+      {
+        "id": "boe",
+        "count": 3
+      },
+      {
+        "id": "lg_elec",
+        "count": 2
+      },
+      {
+        "id": "himax",
+        "count": 1
+      },
+      {
+        "id": "lg_display",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "oled_penetration",
+        "count": 9
+      },
+      {
+        "id": "mini_led",
+        "count": 3
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 350,
+    "dup_title": 136,
+    "too_old": 141,
+    "gate1_blocked": 40,
+    "gate2_blocked": 12,
+    "passed": 21,
+    "pass_rate": "9.8%",
+    "gate2_block_rate": "5.6%",
+    "gate2_samples": [
+      "Corning Incorporated Market Cap – NYSE:GLW - TradingView",
+      "Corning Rides on AI Infrastructure Strength: Will it Sustain? - The Globe and Mail",
+      "CANON INC S/ADR (CAJPY) Stock Price and Data - Business Insider",
+      "Novatek Microelectronics Corp. Market Cap – TWSE:3034 - TradingView",
+      "Himax Technologies Introduces New Microdisplay Offering for AR Glasses - marketscreener.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 17 則事件，焦點為三星電子、BOE Technology、LG電子相關動態：「LG Display’s smartphone OLED share tops 20% for first tim...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "LG Display’s smartphone OLED share tops 20% for first time - 매일경제（OLED 滲透率）",
+        "level": "red"
+      },
+      {
+        "text": "Recent OLED Industry News - December 2026（OLED 滲透率）",
+        "level": "red"
+      },
+      {
+        "text": "OLED 滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

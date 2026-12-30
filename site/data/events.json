@@ -1,5 +1,330 @@
 [
   {
+    "id": "himax-2026-12-30-001",
+    "date": "2026-12-30",
+    "companies": [
+      "himax"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Himax Technologies, Inc. (HIMX) Unveils AR Display With 350,000-Nit Brightness - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxON05XSUxRN2RKZVVEamdFUmhnWmN3b013S0wtZTN6UTRZRVltX1pSUTNVRnJJMm1wQWJnMHN6TnF0NmF1TDROQlotZWxwWlhpQ2lIZklQNzRDcmN0WWFVcjhnNkplbGV4VDY5NGltaW",
+    "sources": [
+      {
+        "name": "himax",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON05XSUxRN2RKZVVEamdFUmhnWmN3b013S0wtZTN6UTRZRVltX1pSUTNVRnJJMm1wQWJnMHN6TnF0NmF1TDROQlotZWxwWlhpQ2lIZklQNzRDcmN0WWFVcjhnNkplbGV4VDY5NGltaWYzWGFwNWhKZ1NUUy1hRWJqbkpUT2lIbXE0cDRobzRqSzYzRGtSS3gycUozZGptR2VQZXc4QVJoY3hFTFFERHV6Sk4yVHRxTTVfOGUxUVdMNzlOdmtDdWVyUVI1Sm01cVRQU1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-002",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "iPhone Air 2 Could Retain 6.5-Inch OLED Display With 120Hz ProMotion - The Mac Observer",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPY1gzUXQtbnhEM1FrVVM4VlF2TjdQUHhfendZdmNaUlpjU3dsSC1RQ20zSm04T2JnUU12NHZ4SWM2NHlkeFlkS2JzU3NBWmJOaTRud2R2b005VlpmNDhCSVJHaXZsZGE3bjZuVG55d3",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY1gzUXQtbnhEM1FrVVM4VlF2TjdQUHhfendZdmNaUlpjU3dsSC1RQ20zSm04T2JnUU12NHZ4SWM2NHlkeFlkS2JzU3NBWmJOaTRud2R2b005VlpmNDhCSVJHaXZsZGE3bjZuVG55d3JzQjNUbEFpaDdmTDh2YUhRenpWOVhxd3ZoSTIzV3Y5UUROME5NaVE3SWxlT3Z4a1FzNkhHVA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-30-003",
+    "date": "2026-12-30",
+    "companies": [
+      "lg_elec",
+      "samsung_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "iPhone Air 2 May Keep 120Hz OLED as LG Joins Samsung - shattered.io",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0d5azVWSXluTWlYUlZhYWNMSUJrUU9yWlN6dk02ak43S1Zsb2hBVllrdHljVnVuanNmdjhzRXcycmRIVkEzSUZwTTdETnhGMHdNQXFCX1UxdG5IajZjYUNvczVVMDk1SVFWRHpYYk",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0d5azVWSXluTWlYUlZhYWNMSUJrUU9yWlN6dk02ak43S1Zsb2hBVllrdHljVnVuanNmdjhzRXcycmRIVkEzSUZwTTdETnhGMHdNQXFCX1UxdG5IajZjYUNvczVVMDk1SVFWRHpYYkk3NVNfME00QlpqVmFscWdkQ3RzcXVpVlRlM25TQjBSckF4NGRCclE5Tg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-30-004",
+    "date": "2026-12-30",
+    "companies": [
+      "lg_elec",
+      "lg_display"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "LG Display’s smartphone OLED share tops 20% for first time - 매일경제",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vank0UXpKWDViZnk5dzZ0YnA0MEVjdVRQRHFqMGtKcUEtTmplbVZidEw3cWdDSHFKYzNFQlNTNTdXcGFQV0VvVHlPOXNicFVPT3JlQVBaUQ?oc=5\" target=\"_blank\">LG Displa",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vank0UXpKWDViZnk5dzZ0YnA0MEVjdVRQRHFqMGtKcUEtTmplbVZidEw3cWdDSHFKYzNFQlNTNTdXcGFQV0VvVHlPOXNicFVPT3JlQVBaUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "boe-2026-12-30-005",
+    "date": "2026-12-30",
+    "companies": [
+      "boe"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "BOE Technology Estimates Up to $65 Million in Direct Losses From Mexico Plant Fire - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNT05EbEFWV1JRQ29meWVXeUZOUlhXS1JHZC1jTzloSHViaEtwVEhzb2FsSm42V25wS2ZUWlUxUmlNUnF3aU9hSU5uakZobnRZaWFfZ2E2bDM4YlN1SEZHb3JzM1Q3R1dqV2stc2kyWV",
+    "sources": [
+      {
+        "name": "boe",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT05EbEFWV1JRQ29meWVXeUZOUlhXS1JHZC1jTzloSHViaEtwVEhzb2FsSm42V25wS2ZUWlUxUmlNUnF3aU9hSU5uakZobnRZaWFfZ2E2bDM4YlN1SEZHb3JzM1Q3R1dqV2stc2kyWVdRMkZUUmY2QVFiSGxKU3ZvZVhmWFJJWlNwLUJsNVpCVW9Xa2MtTVpOVllBSU50NzQzd1V5YVhTQXd4aXpuNDZDdlR1LXFWRlhiX2JrRVFwU19idmVhajB5WXpvcnphZWM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "boe-2026-12-30-006",
+    "date": "2026-12-30",
+    "companies": [
+      "boe"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "BOE Puts Out Fire at Chinese Display Giant's Mexican Plant - Yicai Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPaW9WRkcwak1WUGFwZWNIMEFMdmRYb0g1Vzg1M2NaN2hXVzQ2X2wzNWFYU01ZUjZRWkFpcVEzQ2VkczlhMzZVblo5cGRRUTU5ZW14Z3BMeVdLcFRFd0kzY2hma2E0UTNpbVlCVXkydE",
+    "sources": [
+      {
+        "name": "boe",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaW9WRkcwak1WUGFwZWNIMEFMdmRYb0g1Vzg1M2NaN2hXVzQ2X2wzNWFYU01ZUjZRWkFpcVEzQ2VkczlhMzZVblo5cGRRUTU5ZW14Z3BMeVdLcFRFd0kzY2hma2E0UTNpbVlCVXkydE15YklfcWlLQnJLa1NTTG05RXRHNWFMWFN4cW1yZFAySmg5QXgx?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-30-007",
+    "date": "2026-12-30",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027",
+    "summary": "Samsung Electronics today announced that it will showcase its 2027 Odyssey gaming monitor lineup, featuring six models designed for a wide range of games and play styles, at CES® 2027. The lineup incl",
+    "sources": [
+      {
+        "name": "samsung_elec",
+        "url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-30-008",
+    "date": "2026-12-30",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "positive",
+    "title": "Samsung Display-funded researchers develop a mirror-like capping layer that improves RGB OLED efficiency by up to 42%",
+    "summary": "<p>Researchers from Korea University have developed a new type of OLED capping layer that improves both the efficiency and the color purity of top-emitting blue, green and red devices. Instead of a si",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/samsung-display-funded-researchers-develop-mirror-capping-layer-improves-rgb",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "boe-2026-12-30-009",
+    "date": "2026-12-30",
+    "companies": [
+      "boe",
+      "samsung_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Recent OLED Industry News - December 2026",
+    "summary": "<p>Here are some recent and popular OLED stories featured at OLED-Info, in case you missed it:</p>\n\n<ul>\n\t<li><a href=\"https://www.oled-info.com/apple-reportedly-approves-samsungs-m17-oled-material-se",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/recent-oled-industry-news-december-2026",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-30-010",
+    "date": "2026-12-30",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Apple reportedly approves Samsung's M17 OLED material set, with PSF green emitters, for its 20th-anniversary iPhone",
+    "summary": "<p>According to reports from Korea, Apple has approved <a href=\"https://www.oled-info.com/samsung-oled\">Samsung Display</a>'s newest OLED material set, M17, for the iPhone that will mark the iPhone's ",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/apple-reportedly-approves-samsungs-m17-oled-material-set-psf-green-emitters-its",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-011",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "positive",
+    "title": "The OLED Library keeps growing, OLED-Info Pro customers now have access to over 280 documents",
+    "summary": "<p>The OLED industry moves fast, and keeping track of every new presentation, datasheet and company report can be a challenge. That's why we created the <a href=\"https://www.oled-info.com/oled-library",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/oled-library-keeps-growing-oled-info-pro-customers-now-have-access-over-280",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-012",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Jochu bets on AI server racks to drive 2027 growth",
+    "summary": "Taiwanese component manufacturer Jochu Technology expects its server rack business to drive revenue and earnings growth in 2027 as it expands production capacity in Vietnam and converts a home furnish",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261229PD231/2027-growth-component-revenue-production.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-013",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Synic targets profit recovery as South Korean brand prepares to adopt new RFIC in 2Q27",
+    "summary": "Taiwanese wireless audio IC design firm Syncomm Technology (Synic) held an investor conference on December 28 and set a return to profitability as its 2027 operating target. The company's new radio-fr",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261229PD223/wireless-audio-ic-design-brand-recovery.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2026-12-30-014",
+    "date": "2026-12-30",
+    "companies": [
+      "samsung_elec"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Samsung Display teams with Everysight on OLEDoS displays for AR glasses",
+    "summary": "Samsung Display has signed a memorandum of understanding (MOU) with augmented reality glasses specialist Everysight to jointly develop and market displays for AR glasses, <em>The Elec</em> reported. T",
+    "sources": [
+      {
+        "name": "digitimes_display",
+        "url": "https://www.digitimes.com/news/a20261230VL215/sdc-oledos-ar-glasses-market-ar.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-015",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "Fuyao launches automotive full-color light interaction products, builds AM Mini LED display film production line - Gasgoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgJBVV95cUxQU0VHclFEU2N3Sk1vWlphN0Nxc3BYZzRYaWZubWVoekNPT2VrZVc2dzczVE9zQkQ4ZHVGTVYxMXRPVXJoYmk4cG1wUFlIYTRfT2tPZDB2WlNMeVVPYmJWd1YzM3U0RVcyMmtZZ1BxZU",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQU0VHclFEU2N3Sk1vWlphN0Nxc3BYZzRYaWZubWVoekNPT2VrZVc2dzczVE9zQkQ4ZHVGTVYxMXRPVXJoYmk4cG1wUFlIYTRfT2tPZDB2WlNMeVVPYmJWd1YzM3U0RVcyMmtZZ1BxZU9WZlVuMFdoWkFLVG1JWmtnN01RdTBRS1lXRmZ3c1FQNGJQcVQyRkY0UzVfZW9CRUd6V0gtUW05YjBQQ2lmX01QMzF6cDU0TjlaeS1YUktWTmlwVldvamZIOXFVb0QzOG9meHhOUFV0WjdGTV9LZHJFTFVwUnNWcGhEMVoxdVE0N1p5ZnprTlJDeWxjcUtQMVNJRnJ6MFB1VDZnZGw2Tkd2alZR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-016",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "2026 Premium TV Buying Guide: In-Depth Analysis of RGB-Mini LED vs. SQD-Mini LED Technologies - Baidu AI Cloud",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aSW16N1pzMWoxMTRqakJFLW9EakMzQU5uZWRRMUliblBRQ3hTRENFaEdrQVZqNDlrSHY1bk1iR3MzLVJnOGNvSG9jTXFtNzRGVHphR1NWcw?oc=5\" target=\"_blank\">2026 Prem",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aSW16N1pzMWoxMTRqakJFLW9EakMzQU5uZWRRMUliblBRQ3hTRENFaEdrQVZqNDlrSHY1bk1iR3MzLVJnOGNvSG9jTXFtNzRGVHphR1NWcw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tcl-2026-12-30-017",
+    "date": "2026-12-30",
+    "companies": [
+      "tcl"
+    ],
+    "topics": [
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "TCL Set to Transform the 2027 TV Market with Real QD-Mini LED - Independent Observer",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOZlVSeDYzcDZiRW1MRkRVNEVuQ1BsVnlzdkU5TXFZUkk0TnpUNzlxWFZtakNESW85d3hVZnlnejFVLXcwYUJ3S3J4Uk1UTXZmTjBYYVZTRERZcXJJVFNqUElMYnpKRmhEeldDcTlxcX",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZlVSeDYzcDZiRW1MRkRVNEVuQ1BsVnlzdkU5TXFZUkk0TnpUNzlxWFZtakNESW85d3hVZnlnejFVLXcwYUJ3S3J4Uk1UTXZmTjBYYVZTRERZcXJJVFNqUElMYnpKRmhEeldDcTlxcXFvSTFpTnc4bmZ4cXlJWTRVQV92MWZKYTBkdWp0Qw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "lg_elec-2026-12-29-001",
     "date": "2026-12-29",
     "companies": [
@@ -246,6 +571,81 @@
       {
         "name": "digitimes_display",
         "url": "https://www.digitimes.com/news/a20261229VL210/sumitomo-chemical-battery-storage-system-business-revenue.html",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "canon-2026-12-29-014",
+    "date": "2026-12-29",
+    "companies": [
+      "canon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "canon-inc-imageclass-x-mf1238-ii (Vendor products) vulnerabilities | OX.Radar - OX Security",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBqbzgxWDRFRVFsMWtJOFZ6X2tUNVBYZ0d1M0JQQzg1eGxicUZ1UG5JQXgyWmEweWY2amYyZnNPZzJVYlV3eDhvV0hVaENlMU5sQ21wbHh4b1FoQzFfZWtreTNHYlA2TE1BYW9IeFhxTn",
+    "sources": [
+      {
+        "name": "canon",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqbzgxWDRFRVFsMWtJOFZ6X2tUNVBYZ0d1M0JQQzg1eGxicUZ1UG5JQXgyWmEweWY2amYyZnNPZzJVYlV3eDhvV0hVaENlMU5sQ21wbHh4b1FoQzFfZWtreTNHYlA2TE1BYW9IeFhxTnVQMWxvblREU2xCNWdidw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lg_elec-2026-12-29-015",
+    "date": "2026-12-29",
+    "companies": [
+      "lg_elec",
+      "samsung_elec",
+      "lg_display"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Can you tell if your iPhone has a Samsung or LG display? - The Apple Post",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQaHlhQjVMbW1Pc1ZCZDRTenR4M1NFSHJwVkFlN191SDRCa09CV0xfdE5WcTZLT0RqbTNEblFUZU1HOHJZbkZUOHRMTmdrenBqOERYYnJQeXJEVnR0LS1ReDhpaDE3elBiZEJhSGc4c3",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaHlhQjVMbW1Pc1ZCZDRTenR4M1NFSHJwVkFlN191SDRCa09CV0xfdE5WcTZLT0RqbTNEblFUZU1HOHJZbkZUOHRMTmdrenBqOERYYnJQeXJEVnR0LS1ReDhpaDE3elBiZEJhSGc4c3JBdWJFMVBVN24tRU9qal9KWjJxS1NoRW96d25iZ1FJd3Q1Z1dvVFRxUHF6S1FWc1JJN21JVNIBqgFBVV95cUxOTGJuejFmNlU5QWEwQ25vZHo5OGZYUXN5d09jUFdNT2Zzc1ZyWWp0dlpkaXZrd0tPenRVSjViOXFWSUMtbGg4d1hPbHlNM05heHpiWTZaWjY3OVZnZ3VTeDB1OGpWZEFZWlZCdHR6Wkc1U1RPUUZYRS1FZXFXbW9nNEtCT3ZfY0xUYUl3bTlid2tmejRXQmhnVGJ4RDNYaXV6RDZIRnN2RE9aZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "boe-2026-12-29-016",
+    "date": "2026-12-29",
+    "companies": [
+      "boe"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Fire Breaks Out at BOE's Phase II Finished-Product Plant in Mexico; Direct Property Loss Estimated at No More Than $65 Million - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBjRlpNVW0wLTZPT1E1LW00SVpISWV0YWxqbHFIX0ZHRmFnVkYxc2pfMHhkNTZHZ241T016N2c4MExSZWU1YWlZTm1mdzRUbW1TaEZjN3hkY2NXZ2xrMG5POHQ1a0lCNHM1eDhPd051cV",
+    "sources": [
+      {
+        "name": "boe",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjRlpNVW0wLTZPT1E1LW00SVpISWV0YWxqbHFIX0ZHRmFnVkYxc2pfMHhkNTZHZ241T016N2c4MExSZWU1YWlZTm1mdzRUbW1TaEZjN3hkY2NXZ2xrMG5POHQ1a0lCNHM1eDhPd051cVVPMDdJS1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-29-017",
+    "date": "2026-12-29",
+    "companies": [],
+    "topics": [
+      "oled_penetration",
+      "mini_led"
+    ],
+    "impact": "neutral",
+    "title": "2026 proved that OLED TVs are still superior to RGB Mini LED - Trusted Reviews",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOOWpXc2lnNjd5LTFSc1dUR3lzYlNIWHlxcFZuNHdIYUU5dExFS01YT3BIYVR4ZVctYXNNOW1fRW5RQ2dRSWl5aEtoRWEtdHppbURDQXdmZnR0VzZuY3ZqeHN2cmVfSXZxNFRlMFVzX1",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOWpXc2lnNjd5LTFSc1dUR3lzYlNIWHlxcFZuNHdIYUU5dExFS01YT3BIYVR4ZVctYXNNOW1fRW5RQ2dRSWl5aEtoRWEtdHppbURDQXdmZnR0VzZuY3ZqeHN2cmVfSXZxNFRlMFVzX1V6d21wMHdIZDVzdFRSdVlpUEg3WV9MSXY1RC1zcUZqaVRHbTlFdG1jX0RnWEljTV9I?oc=5",
         "type": "rss"
       }
     ]
