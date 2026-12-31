@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T15:59:25.368816Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "samsung_elec-2026-12-31-006",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Samsung, MSI, Asus, Gigabyte and others announce new OLED monitors ahead of CES 2027",
+      "companies": [
+        "samsung_elec",
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.oled-info.com/samsung-msi-asus-gigabyte-and-others-announce-new-oled-monitors-ahead-ces-2027"
+    },
+    {
+      "rank": 2,
+      "event_id": "lg_elec-2026-12-31-002",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "LG OLED breakthrough could lead to affordable supersized TVs in 2027 – new panel technology could mean that 97-inch OLED TV you've been dreaming about is within reach - T3",
+      "companies": [
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNNFVjR2dITHJkclhVSUU0TjdKaUk0WkU1cVlxaW9pN0tSU2xLRUNXMUJXbFBjVVAxRktwNWl6M05fS0pzbjNoYzVKU1pCUlFnU0RGbUwyenBETFJpVFlCMXBzRVdWb3pCN2FjTHdUZkp3SmtqbjZoSHFwaENOdVc2YzRLV3RSX2EtVE04WVh0QVJzUHphNHJIcVNZTERkSEI2OHVYMzV0SWl0Nk1rclZjRjRwdHhWNmNQVUFsZzU5SWRKR1A0ZHNKNDJ3THhpTk4zNDVrWHFWQi1KTmZaa0pDRDBLTWd6Qnh5aG5SWF9PQ09OSUtXdWh5dlhnc0ZpYVVId0V4RHNmdFRXWmZObExZOU9TSFp2YTBMcHBn?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "corning-2026-12-31-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "David Huber Obituary (2026) - Corning, NY - Haughey Funeral Home, Inc. - Legacy | Obituary",
+      "companies": [
+        "corning"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nbU5LZE1pRmFZZDFKQzJHSnU2dzVkM0tqenlscXpzc3RpLTdzYl9uc1pSWjFNakd5VjZjV3l0SHA0bmFHbVdTcXZ0dHFQT1JWRjZ5ZnNpSDNpSTA4dkgyRmhURU53YmhSR2luQUJ2bTlPQktpYS13QkpIUVdIY00?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "lg_elec-2026-12-31-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "AOC launches 26.5-inch 280Hz gaming monitor with LG's tandem WOLED panel - Gagadget.com",
+      "companies": [
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORkpCcFRvSW00RXdiOEpwVk1mRndkdGlfZ3ZvQlBVbHRyVkdMdHN5c3l4WHFWQlFpcHhRT0RvS0pqMzF0T3p6VUVmYWtrMjBtSDJIYjhWa1kzc1hGVkJvMXpJVE10SVE1MzFXMXZUbWZUVW16M1lLWUFvVk5CT0JUMjNFVEFRNjJOOW92ZmR6MnAxQklNalJUQk1STWdNX0pHYkxJZtIBqgFBVV95cUxQbzhpLXpvMmM0aFM5ZGtVUkZIZDA4X041b3V6ekZuRGlFVXVlX2FySGFUNVE0cFRWTHk3QnZ1X09Ma3RmVzVSZDc3Z1hfRGJNMEJDUWVWeU5jZTdJbTI1d1lPamNqUTV2a0l1NGpVajNoeTNxYUNfUHhhRXFnNmsyNzBqeEhKcjV2UXR4QnJqT3I5d3o3WlFxcE9kRElqcGtNb0ozMGpYLWNDdw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "boe-2026-12-31-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "BOE Technology Group Controlling Shareholder Plans Additional Share Purchase - www.marketscreener.com",
+      "companies": [
+        "boe"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWXctb2dNQVczQmwzUFQ0dEEydVNXUzFsSWo5NVNoWlBBR0FJTHJaUzQ1MG5Ld3c0ZDZkVTZPanlhenBBeTB0emJoU0plM2JQSTRvbzR3dzJTRmdGRnBlV1Y0enplSXo5SWxkSzJBLWJIUVlOTmM0c0FjMDU2V1hsWDhmWnNvSjRfUllpQTlJYjdNbWdEM0pXekVmM2JIOThqUkNtd3hGaG5sQ0gzNmxTLVl0R2N4ZW5jQ0JBWXNuUzJKRTJrY2I0NA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "oled_penetration": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.2,
+      "sentiment_7d_avg": null
+    },
+    "mini_led": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 10,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 9,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "lg_elec",
+        "count": 3
+      },
+      {
+        "id": "corning",
+        "count": 1
+      },
+      {
+        "id": "boe",
+        "count": 1
+      },
+      {
+        "id": "samsung_elec",
+        "count": 1
+      },
+      {
+        "id": "tcl",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "oled_penetration",
+        "count": 5
+      },
+      {
+        "id": "mini_led",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 350,
+    "dup_title": 123,
+    "too_old": 154,
+    "gate1_blocked": 43,
+    "gate2_blocked": 11,
+    "passed": 19,
+    "pass_rate": "8.4%",
+    "gate2_block_rate": "4.8%",
+    "gate2_samples": [
+      "Corning Incorporated Market Cap – NYSE:GLW - TradingView",
+      "Corning Rides on AI Infrastructure Strength: Will it Sustain? - Nasdaq",
+      "CANON INC S/ADR (CAJPY) Stock Price and Data - Business Insider",
+      "Novatek Microelectronics Corp. Market Cap – TWSE:3034 - TradingView",
+      "Himax Technologies Introduces New Microdisplay Offering for AR Glasses - marketscreener.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 10 則事件，焦點為LG電子、康寧、BOE Technology相關動態：「Samsung, MSI, Asus, Gigabyte and others announce new OLED...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Samsung, MSI, Asus, Gigabyte and others announce new OLED monitors ahead of C...（OLED 滲透率）",
+        "level": "yellow"
+      },
+      {
+        "text": "LG OLED breakthrough could lead to affordable supersized TVs in 2027 – new pa...（OLED 滲透率）",
+        "level": "green"
+      },
+      {
+        "text": "OLED 滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

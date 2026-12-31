@@ -1,20 +1,14 @@
 {
-  "updated_at": "2026-12-30T15:46:57",
+  "updated_at": "2026-12-31T15:59:22",
   "etfs": {
     "SMH": {
       "name": "VanEck Semiconductor ETF",
-      "latest_price": 440.27,
-      "daily_change_pct": -0.85,
-      "flow_5d": 23585846,
-      "flow_20d": -14922513,
-      "flow_trend": "inflow",
+      "latest_price": 432.41,
+      "daily_change_pct": -1.08,
+      "flow_5d": -79161741,
+      "flow_20d": 39007639,
+      "flow_trend": "outflow",
       "daily_flow": [
-        {
-          "date": "2026-11-17",
-          "flow": -22051980,
-          "volume": 12251100,
-          "change_pct": -0.39
-        },
         {
           "date": "2026-11-18",
           "flow": -4014304,
@@ -185,26 +179,26 @@
         },
         {
           "date": "2026-12-30",
-          "flow": -5114247,
-          "volume": 1360172,
-          "change_pct": -0.85
+          "flow": -45691724,
+          "volume": 6631600,
+          "change_pct": -1.55
+        },
+        {
+          "date": "2026-12-31",
+          "flow": -7677225,
+          "volume": 1623092,
+          "change_pct": -1.08
         }
       ]
     },
     "SOXX": {
       "name": "iShares Semiconductor ETF",
-      "latest_price": 138.51,
-      "daily_change_pct": -1.54,
-      "flow_5d": -4641862,
-      "flow_20d": -528860000,
+      "latest_price": 135.94,
+      "daily_change_pct": -1.86,
+      "flow_5d": -24901315,
+      "flow_20d": -426342507,
       "flow_trend": "outflow",
       "daily_flow": [
-        {
-          "date": "2026-11-17",
-          "flow": -36062864,
-          "volume": 20845586,
-          "change_pct": -1.21
-        },
         {
           "date": "2026-11-18",
           "flow": -39215090,
@@ -378,23 +372,23 @@
           "flow": -9081284,
           "volume": 4204298,
           "change_pct": -1.54
+        },
+        {
+          "date": "2026-12-31",
+          "flow": -15986107,
+          "volume": 6220275,
+          "change_pct": -1.86
         }
       ]
     },
     "SOXQ": {
       "name": "Invesco PHLX Semiconductor ETF",
-      "latest_price": 75.19,
-      "daily_change_pct": -0.88,
-      "flow_5d": 224061,
-      "flow_20d": 2712391,
-      "flow_trend": "inflow",
+      "latest_price": 73.72,
+      "daily_change_pct": -1.27,
+      "flow_5d": -4392939,
+      "flow_20d": 3886575,
+      "flow_trend": "outflow",
       "daily_flow": [
-        {
-          "date": "2026-11-17",
-          "flow": 366681,
-          "volume": 1746100,
-          "change_pct": 0.28
-        },
         {
           "date": "2026-11-18",
           "flow": 159576,
@@ -565,9 +559,15 @@
         },
         {
           "date": "2026-12-30",
-          "flow": -214261,
-          "volume": 319793,
-          "change_pct": -0.88
+          "flow": -2808043,
+          "volume": 2359700,
+          "change_pct": -1.57
+        },
+        {
+          "date": "2026-12-31",
+          "flow": -240434,
+          "volume": 253088,
+          "change_pct": -1.27
         }
       ]
     }
