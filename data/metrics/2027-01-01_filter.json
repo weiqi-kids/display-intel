@@ -1,0 +1,16 @@
+{
+  "total_raw": 360,
+  "dup_title": 124,
+  "no_date": 0,
+  "too_old": 171,
+  "gate1_fail": 43,
+  "gate2_fail": 9,
+  "passed": 13,
+  "gate2_samples": [
+    "CANON INC S/ADR (CAJPY) Stock Price and Data - Business Insider",
+    "Novatek Microelectronics Corp. Market Cap – TWSE:3034 - TradingView",
+    "HIMX Stock Price and Chart — NASDAQ:HIMX - TradingView",
+    "Himax Technologies Introduces New Microdisplay Offering for AR Glasses - marketscreener.com",
+    "Himax Technologies to Showcase Front-lit LCoS Microdisplay and Integrated Tcon Solution for AR Glass"
+  ]
+}

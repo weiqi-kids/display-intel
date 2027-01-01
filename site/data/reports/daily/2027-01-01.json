@@ -1,0 +1,156 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:22:07.303102Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2027-01-01-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Own an OLED TV? A New Longevity Test Reveals a Concerning Issue Called ‘Edge Rot’ - Clarín",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "oled_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUWx5dFVGN2U4a3R4b2x2WGt3YjdFR3oxV09xa0VPVVg5ck1RU2R0X0dEOUZCS3ZZM3FRNzlXb2xzcDJRb1hWYmpSV0J0ZWxNdHRPT2dnYWxkNVd5OXBjVkYyRzkxMDNNMElkbmNId2hMQnNHaTBYekhkNHBtVmdwX2tiR01CSGc0cHZCNVJrQ3VIZHhjVTV4blBMRjlReWhFZWJMNnItZkxkQXJXMi1ScGp6N1NWT3pmQ1VkZTRnQnfSAcYBQVVfeXFMTXowMlhrWnF1eVFDSGNSdVZnRzBaTGlJRmtROHctLXNGM3BtQmdwcVEyNkMwNFhZRmxRS0hlSDE3bS02VnJ0eTV0TGpNTjd3UW9meXZKX1VyaEVNSGYzamVxNzlQLXRvZExHa1NJOVUzRGdfcVFISlZaWnh0eW9xZ25NOUxiaC1mbnVOV1hOSldtTWlzNWxyZlJkeTAtZHo5cnJHTVRTLXJsZkVyTHA5aGJtU2dTb3NSYjhxZjZFZWVjRi05MjR3?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "samsung_elec-2027-01-01-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaintell says",
+      "companies": [
+        "samsung_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.digitimes.com/news/a20261231VL221/apple-samsung-price-dram-mobile-dram.html"
+    },
+    {
+      "rank": 3,
+      "event_id": "tcl-2027-01-01-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "TCL’s SQD-Mini LED TV built on years of display innovation and manufacturing investment - CitiNewsroom.com",
+      "companies": [
+        "tcl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "mini_led"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRlFGemZaX3F0dmNwVG03em9mclktUzdBdVhKUXkyWGtReDkwNWxIRlFKd19raENyREpwaHdVU2VPcllfNXNON21pSTA0UlVRWkd2Z2ZETzdMM1BGOVdMcFAzWGpkZ3BLb0dXQVJvZHhtUW5QUGdseWNZRlB0akhNZzBSdElqblplYXNLRGt5Wmg1THJGb1hlM0EwblZyYkRuVnJQTDBVbVB0bkhUNTJmN2pNc3RuOXliYXdIVXFQT2VJZw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "oled_penetration": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "mini_led": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "samsung_elec",
+        "count": 1
+      },
+      {
+        "id": "tcl",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "oled_penetration",
+        "count": 1
+      },
+      {
+        "id": "mini_led",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 360,
+    "dup_title": 124,
+    "too_old": 171,
+    "gate1_blocked": 43,
+    "gate2_blocked": 9,
+    "passed": 13,
+    "pass_rate": "5.5%",
+    "gate2_block_rate": "3.8%",
+    "gate2_samples": [
+      "CANON INC S/ADR (CAJPY) Stock Price and Data - Business Insider",
+      "Novatek Microelectronics Corp. Market Cap – TWSE:3034 - TradingView",
+      "HIMX Stock Price and Chart — NASDAQ:HIMX - TradingView",
+      "Himax Technologies Introduces New Microdisplay Offering for AR Glasses - marketscreener.com",
+      "Himax Technologies to Showcase Front-lit LCoS Microdisplay and Integrated Tcon Solution for AR Glass"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為三星電子、TCL Technology相關動態：「Own an OLED TV? A New Longevity Test Reveals a Concerning...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Own an OLED TV? A New Longevity Test Reveals a Concerning Issue Called ‘Edge ...（OLED 滲透率）",
+        "level": "green"
+      },
+      {
+        "text": "Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaint...",
+        "level": "green"
+      },
+      {
+        "text": "OLED 滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

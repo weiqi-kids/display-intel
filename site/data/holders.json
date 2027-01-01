@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:59:24.708830+00:00",
+  "updated_at": "2027-01-01T16:22:06.855788+00:00",
   "companies": {
     "corning": {
       "name": "Corning Incorporated",
@@ -10,61 +10,61 @@
           "holder": "Blackrock Inc.",
           "shares": 62934009,
           "pct_held": 7.31,
-          "value": 6460490617
+          "value": 6446960035
         },
         {
           "holder": "Vanguard Capital Management LLC",
           "shares": 51326128,
           "pct_held": 5.96,
-          "value": 5268883607
+          "value": 5257848677
         },
         {
           "holder": "State Street Corporation",
           "shares": 40675106,
           "pct_held": 4.72,
-          "value": 4175502956
+          "value": 4166757957
         },
         {
           "holder": "Capital Research Global Investors",
           "shares": 35279642,
           "pct_held": 4.1,
-          "value": 3621631606
+          "value": 3614046612
         },
         {
           "holder": "JPMORGAN CHASE & CO",
           "shares": 28725211,
           "pct_held": 3.33,
-          "value": 2948786500
+          "value": 2942610684
         },
         {
           "holder": "FMR, LLC",
           "shares": 19771652,
           "pct_held": 2.3,
-          "value": 2029658911
+          "value": 2025408079
         },
         {
           "holder": "Vanguard Portfolio Management LLC",
           "shares": 19776280,
           "pct_held": 2.3,
-          "value": 2030133999
+          "value": 2025882171
         },
         {
           "holder": "Geode Capital Management, LLC",
           "shares": 18596705,
           "pct_held": 2.16,
-          "value": 1909044729
+          "value": 1905046505
         },
         {
           "holder": "Bank of America Corporation",
           "shares": 14069931,
           "pct_held": 1.63,
-          "value": 1444348749
+          "value": 1441323765
         },
         {
           "holder": "Morgan Stanley",
           "shares": 13790449,
           "pct_held": 1.6,
-          "value": 1415658525
+          "value": 1412693629
         }
       ]
     },
@@ -77,61 +77,61 @@
           "holder": "Blackrock Inc.",
           "shares": 81483073,
           "pct_held": 10.35,
-          "value": 23395419521
+          "value": 23323714019
         },
         {
           "holder": "Vanguard Capital Management LLC",
           "shares": 51959717,
           "pct_held": 6.6,
-          "value": 14918673691
+          "value": 14872948886
         },
         {
           "holder": "State Street Corporation",
           "shares": 38212599,
           "pct_held": 4.85,
-          "value": 10971601238
+          "value": 10937973964
         },
         {
           "holder": "Invesco Ltd.",
           "shares": 27263315,
           "pct_held": 3.46,
-          "value": 7827842869
+          "value": 7803851019
         },
         {
           "holder": "Geode Capital Management, LLC",
           "shares": 22551514,
           "pct_held": 2.87,
-          "value": 6474990589
+          "value": 6455145147
         },
         {
           "holder": "Vanguard Portfolio Management LLC",
           "shares": 18936430,
           "pct_held": 2.41,
-          "value": 5437027689
+          "value": 5420363538
         },
         {
           "holder": "Capital Research Global Investors",
           "shares": 15794125,
           "pct_held": 2.01,
-          "value": 4534809092
+          "value": 4520910185
         },
         {
           "holder": "Morgan Stanley",
           "shares": 13111840,
           "pct_held": 1.67,
-          "value": 3764671436
+          "value": 3753132953
         },
         {
           "holder": "UBS AM, a distinct business unit of UBS ASSET MANAGEMENT AMERICAS LLC",
           "shares": 11747279,
           "pct_held": 1.49,
-          "value": 3372878689
+          "value": 3362541026
         },
         {
           "holder": "Price (T.Rowe) Associates Inc",
           "shares": 11485921,
           "pct_held": 1.46,
-          "value": 3297837581
+          "value": 3287729914
         }
       ]
     },
@@ -157,61 +157,61 @@
           "holder": "Acadian Asset Management. LLC",
           "shares": 6543749,
           "pct_held": 3.75,
-          "value": 49208992
+          "value": 49339867
         },
         {
           "holder": "Lazard Asset Management LLC",
           "shares": 6442756,
           "pct_held": 3.69,
-          "value": 48449524
+          "value": 48578379
         },
         {
           "holder": "Robeco Institutional Asset Management B.V.",
           "shares": 4447022,
           "pct_held": 2.55,
-          "value": 33441605
+          "value": 33530545
         },
         {
           "holder": "State Street Corporation",
           "shares": 2235720,
           "pct_held": 1.28,
-          "value": 16812614
+          "value": 16857328
         },
         {
           "holder": "Renaissance Technologies, LLC",
           "shares": 1876882,
           "pct_held": 1.08,
-          "value": 14114152
+          "value": 14151690
         },
         {
           "holder": "Two Sigma Investments, LP",
           "shares": 1672264,
           "pct_held": 0.96,
-          "value": 12575425
+          "value": 12608870
         },
         {
           "holder": "Allianz Asset Management GmbH",
           "shares": 1575000,
           "pct_held": 0.9,
-          "value": 11843999
+          "value": 11875499
         },
         {
           "holder": "Shaw D.E. & Co., Inc.",
           "shares": 1229907,
           "pct_held": 0.71,
-          "value": 9248900
+          "value": 9273498
         },
         {
           "holder": "Morgan Stanley",
           "shares": 1019061,
           "pct_held": 0.58,
-          "value": 7663338
+          "value": 7683719
         },
         {
           "holder": "Qube Research & Technologies Ltd",
           "shares": 750690,
           "pct_held": 0.43,
-          "value": 5645188
+          "value": 5660202
         }
       ]
     },
