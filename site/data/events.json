@@ -1,5 +1,23 @@
 [
   {
+    "id": "lg_elec-2027-01-02-001",
+    "date": "2027-01-02",
+    "companies": [
+      "lg_elec"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "LG Electronics Partners with Gaming on the Go to Unveil UltraGear™ Gaming Monitors, Elevate Gaming Experience in Nigeria - Realnews Magazine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxOejlhdzg4Yi1sNlZHZ2doX0UzWlptazZJS1g4VlZTY2pRMkZmakF4Zm9PeXZOZDRDbmlMcWpVRlN5N002N3Y1YWR5ZWU2cXhzbXBvRzF5X3R3b0NSdkhYS0dIT1ZCRXVLb2gxTGM5X1",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOejlhdzg4Yi1sNlZHZ2doX0UzWlptazZJS1g4VlZTY2pRMkZmakF4Zm9PeXZOZDRDbmlMcWpVRlN5N002N3Y1YWR5ZWU2cXhzbXBvRzF5X3R3b0NSdkhYS0dIT1ZCRXVLb2gxTGM5X1hHMGVVZ21OUllMN2Jka1FnVlpaVGVqaUxJNGxlUzF5WjZabHpzOXZDazJlUlhyYkwxSW1OekpWTERvS2tlbFZBTG1vdk92b1RfckZCTE1zY2wzeC1HWjI5NUs0SDBMaE45M1FNd1dRU0F3czk4Y3NMaXFR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2027-01-01-001",
     "date": "2027-01-01",
     "companies": [],
@@ -51,6 +69,118 @@
       {
         "name": "google_news_mini_led",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRlFGemZaX3F0dmNwVG03em9mclktUzdBdVhKUXkyWGtReDkwNWxIRlFKd19raENyREpwaHdVU2VPcllfNXNON21pSTA0UlVRWkd2Z2ZETzdMM1BGOVdMcFAzWGpkZ3BLb0dXQVJvZHhtUW5QUGdseWNZRlB0akhNZzBSdElqblplYXNLRGt5Wmg1THJGb1hlM0EwblZyYkRuVnJQTDBVbVB0bkhUNTJmN2pNc3RuOXliYXdIVXFQT2VJZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-004",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "Own an OLED TV? A New Longevity Test Reveals a Concerning Issue Called ‘Edge Rot’ - Clarin.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUWx5dFVGN2U4a3R4b2x2WGt3YjdFR3oxV09xa0VPVVg5ck1RU2R0X0dEOUZCS3ZZM3FRNzlXb2xzcDJRb1hWYmpSV0J0ZWxNdHRPT2dnYWxkNVd5OXBjVkYyRzkxMDNNMElkbmNId2",
+    "sources": [
+      {
+        "name": "lg_display",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUWx5dFVGN2U4a3R4b2x2WGt3YjdFR3oxV09xa0VPVVg5ck1RU2R0X0dEOUZCS3ZZM3FRNzlXb2xzcDJRb1hWYmpSV0J0ZWxNdHRPT2dnYWxkNVd5OXBjVkYyRzkxMDNNMElkbmNId2hMQnNHaTBYekhkNHBtVmdwX2tiR01CSGc0cHZCNVJrQ3VIZHhjVTV4blBMRjlReWhFZWJMNnItZkxkQXJXMi1ScGp6N1NWT3pmQ1VkZTRnQnfSAcYBQVVfeXFMTXowMlhrWnF1eVFDSGNSdVZnRzBaTGlJRmtROHctLXNGM3BtQmdwcVEyNkMwNFhZRmxRS0hlSDE3bS02VnJ0eTV0TGpNTjd3UW9meXZKX1VyaEVNSGYzamVxNzlQLXRvZExHa1NJOVUzRGdfcVFISlZaWnh0eW9xZ25NOUxiaC1mbnVOV1hOSldtTWlzNWxyZlJkeTAtZHo5cnJHTVRTLXJsZkVyTHA5aGJtU2dTb3NSYjhxZjZFZWVjRi05MjR3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "boe-2027-01-01-005",
+    "date": "2027-01-01",
+    "companies": [
+      "boe",
+      "lg_elec"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "BOE Declines to Comment on Alleged Talks With LG Over TV Business Outsourcing, Joint Operations - Yicai Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNWk1GOEk2dzRRTjRoZ0dZZkc4X3BVQlRMUWRMVTF3OE94NHFUamlhWFVReXhxTS1DNW1WN051eTMzRU05MlAzSXBMNS0tUzRnZTJsSzk5Q3drN0FwdGthWjVUVFJwdE9NTTFzcnBSYV",
+    "sources": [
+      {
+        "name": "boe",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWk1GOEk2dzRRTjRoZ0dZZkc4X3BVQlRMUWRMVTF3OE94NHFUamlhWFVReXhxTS1DNW1WN051eTMzRU05MlAzSXBMNS0tUzRnZTJsSzk5Q3drN0FwdGthWjVUVFJwdE9NTTFzcnBSYV9WYTkwdGNMblJ5eHNrNklxakh6NHUtWW5SaWpPb0RUaWdCM29zc3p6UWdCVjFmSGQtX1pMVmFLcXB2LXUzY3lqTnZfMW4xUVJYZk9ORnRkTHBoWnZzN2c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-006",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "positive",
+    "title": "Display chip maker Chipone files for a $750 million IPO in Shanghai, plans to expand its OLED driver business",
+    "summary": "<p>China-based display chip designer <a href=\"https://www.oled-info.com/chipone\">Chipone Technology</a> has applied to go public on the Shanghai Stock Exchange, and hopes to raise around $750 million.",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/display-chip-maker-chipone-files-750-million-ipo-shanghai-plans-expand-its-oled",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-007",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "New on OLED-Info: the OLED Market Recap, a monthly video of the top OLED stories",
+    "summary": "<p>You can now watch the OLED news in a short video. The <a href=\"https://www.oled-info.com/oled-market-recap\">OLED Market Recap</a> is a new monthly video that covers the top OLED stories of the mont",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/new-oled-info-oled-market-recap-monthly-video-top-oled-stories",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_elec-2027-01-01-008",
+    "date": "2027-01-01",
+    "companies": [
+      "samsung_elec",
+      "boe"
+    ],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "What if Apple takes OLED laptops and foldables mainstream? A scenario for the OLED materials market",
+    "summary": "<p>At the end of December came reports that Apple <a href=\"https://www.oled-info.com/apple-reportedly-approves-samsungs-m17-oled-material-set-psf-green-emitters-its\">approved Samsung Display's M17 mat",
+    "sources": [
+      {
+        "name": "oled_info",
+        "url": "https://www.oled-info.com/what-if-apple-takes-oled-laptops-and-foldables-mainstream-scenario-oled",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-009",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "oled_penetration"
+    ],
+    "impact": "neutral",
+    "title": "TVs in 2026: 4 winners and 3 losers from a year of OLED enhancements, RGB rivalry and privacy worries - TechRadar",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdVMxVm9FTnJpWHVmZXVoZkZNQ2N2cVJOeDZldl9YMWdmWEl4Y01ZaWhXNnEteFdoUE1UelNWbXlpYlc0bTdRSW41Ym1wYW0za2l1R2pmRHBmOG50RzdQM1hIRURsUmNBOWN1OU5jen",
+    "sources": [
+      {
+        "name": "google_news_mini_led",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdVMxVm9FTnJpWHVmZXVoZkZNQ2N2cVJOeDZldl9YMWdmWEl4Y01ZaWhXNnEteFdoUE1UelNWbXlpYlc0bTdRSW41Ym1wYW0za2l1R2pmRHBmOG50RzdQM1hIRURsUmNBOWN1OU5jendWYjl2RmFCc0swTDB4RFBaSHZhUlNRV3prRFJzeE41NXZXWE44Y1draUpTN3NRZm1SdjRTb3VmTm9ESXFENXVDNWRNclMxVy1qSnF3VlFQZi05NDdta213NS14Z210bGJCVnVEMnNDQXZaSkxPMUE?oc=5",
         "type": "rss"
       }
     ]
@@ -879,6 +1009,24 @@
     ]
   },
   {
+    "id": "boe-2026-12-30-026",
+    "date": "2026-12-30",
+    "companies": [
+      "boe"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "BOE Puts Out Fire at Chinese Display Giant's Mexican Plant - 一财全球Yicai Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPaW9WRkcwak1WUGFwZWNIMEFMdmRYb0g1Vzg1M2NaN2hXVzQ2X2wzNWFYU01ZUjZRWkFpcVEzQ2VkczlhMzZVblo5cGRRUTU5ZW14Z3BMeVdLcFRFd0kzY2hma2E0UTNpbVlCVXkydE",
+    "sources": [
+      {
+        "name": "boe",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaW9WRkcwak1WUGFwZWNIMEFMdmRYb0g1Vzg1M2NaN2hXVzQ2X2wzNWFYU01ZUjZRWkFpcVEzQ2VkczlhMzZVblo5cGRRUTU5ZW14Z3BMeVdLcFRFd0kzY2hma2E0UTNpbVlCVXkydE15YklfcWlLQnJLa1NTTG05RXRHNWFMWFN4cW1yZFAySmg5QXgx?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "lg_elec-2026-12-29-001",
     "date": "2026-12-29",
     "companies": [
@@ -1236,6 +1384,26 @@
       {
         "name": "auo",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XS2FQMzk4bUNESmU5bDJmWnZoMFFHMU1jVDBBUHlGSWVnczgzRllYV1ZjU3ZJN29STU1NSmtWUm9FRkcyRERQaU1BOEJjbkpLU2c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "boe-2026-12-29-020",
+    "date": "2026-12-29",
+    "companies": [
+      "boe"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Memory price hikes hit small- and mid-sized displays; BOE swings to a Q3 loss of over 1 billion yuan as large-size LCD becomes the profit anchor - finance.biggo.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBMbU9JemhSSmQwZ1dkSzdzc1NDam8wdXZCYW1MNjluM1laY0N5SThKTUs0SUxmUUN2b2VEMGNzTGZLMnM1Zno5aXljRkJGUkVUenJTYlVqN3BnQ2pReXA5X3ZlZXZ6M0V1RGpkZ0t5Wk",
+    "sources": [
+      {
+        "name": "boe",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMbU9JemhSSmQwZ1dkSzdzc1NDam8wdXZCYW1MNjluM1laY0N5SThKTUs0SUxmUUN2b2VEMGNzTGZLMnM1Zno5aXljRkJGUkVUenJTYlVqN3BnQ2pReXA5X3ZlZXZ6M0V1RGpkZ0t5WkpCLXZDd1E?oc=5",
         "type": "rss"
       }
     ]

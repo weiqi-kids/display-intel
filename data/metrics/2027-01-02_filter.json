@@ -1,0 +1,16 @@
+{
+  "total_raw": 370,
+  "dup_title": 151,
+  "no_date": 0,
+  "too_old": 161,
+  "gate1_fail": 42,
+  "gate2_fail": 7,
+  "passed": 9,
+  "gate2_samples": [
+    "Site Updates, Dark Mode & The Return of the Canon Rumors Photo Gallery - Canon Rumors",
+    "CANON INC S/ADR (CAJPY) Stock Price and Data - Business Insider",
+    "Himax Technologies Introduces New Microdisplay Offering for AR Glasses - marketscreener.com",
+    "Himax Technologies to Showcase Front-lit LCoS Microdisplay and Integrated Tcon Solution for AR Glass",
+    "LG Display Joins Samsung to Build Screens for the iPhone Air 2 Starting in January - Android Headlin"
+  ]
+}

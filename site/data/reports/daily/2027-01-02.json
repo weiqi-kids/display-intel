@@ -1,0 +1,76 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T15:03:53.698714Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lg_elec-2027-01-02-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "LG Electronics Partners with Gaming on the Go to Unveil UltraGear™ Gaming Monitors, Elevate Gaming Experience in Nigeria - Realnews Magazine",
+      "companies": [
+        "lg_elec"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOejlhdzg4Yi1sNlZHZ2doX0UzWlptazZJS1g4VlZTY2pRMkZmakF4Zm9PeXZOZDRDbmlMcWpVRlN5N002N3Y1YWR5ZWU2cXhzbXBvRzF5X3R3b0NSdkhYS0dIT1ZCRXVLb2gxTGM5X1hHMGVVZ21OUllMN2Jka1FnVlpaVGVqaUxJNGxlUzF5WjZabHpzOXZDazJlUlhyYkwxSW1OekpWTERvS2tlbFZBTG1vdk92b1RfckZCTE1zY2wzeC1HWjI5NUs0SDBMaE45M1FNd1dRU0F3czk4Y3NMaXFR?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "lg_elec",
+        "count": 1
+      }
+    ],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 370,
+    "dup_title": 151,
+    "too_old": 161,
+    "gate1_blocked": 42,
+    "gate2_blocked": 7,
+    "passed": 9,
+    "pass_rate": "4.1%",
+    "gate2_block_rate": "3.2%",
+    "gate2_samples": [
+      "Site Updates, Dark Mode & The Return of the Canon Rumors Photo Gallery - Canon Rumors",
+      "CANON INC S/ADR (CAJPY) Stock Price and Data - Business Insider",
+      "Himax Technologies Introduces New Microdisplay Offering for AR Glasses - marketscreener.com",
+      "Himax Technologies to Showcase Front-lit LCoS Microdisplay and Integrated Tcon Solution for AR Glass",
+      "LG Display Joins Samsung to Build Screens for the iPhone Air 2 Starting in January - Android Headlin"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為LG電子相關動態：「LG Electronics Partners with Gaming on the Go to Unveil U...」。市場情緒中性，暫無明顯方向。",
+    "signals": [
+      {
+        "text": "LG Electronics Partners with Gaming on the Go to Unveil UltraGear™ Gaming Mon...",
+        "level": "green"
+      },
+      {
+        "text": "LG電子為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
